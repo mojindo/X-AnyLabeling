@@ -9,6 +9,9 @@ from PyQt6.QtCore import QCoreApplication
 from PyQt6.QtWidgets import QMessageBox
 
 from anylabeling.views.labeling import utils
+from anylabeling.views.labeling.advanced.advanced_menu_i18n import (
+    bind_menu_action_i18n,
+)
 
 def install_canvas_hooks(canvas) -> None:
     """Install sticker + compare/inspector canvas helpers (idempotent)."""
@@ -78,6 +81,9 @@ def _install_widget_controllers(widget) -> None:
     widget._inspector_worker = None
     widget._sticker_dock = None
     widget._label_jump_dialog = None
+    widget._instance_occlusion_dialog = None
+    widget._instance_occlusion_active = False
+    widget._instance_occlusion_labels = set()
     widget._annotation_compare_active = False
     widget._annotation_compare_classes = []
     widget._review_marks_mode = "annotation"
@@ -189,6 +195,23 @@ def _open_clear_compare(widget) -> None:
     )
 
     run_clear_compare_results_ui(widget)
+
+
+def _open_instance_occlusion(widget) -> None:
+    if not getattr(widget, "filename", None) and not (
+        getattr(widget, "image_list", None) or []
+    ):
+        QMessageBox.information(
+            widget,
+            widget.tr("Instance Occlusion"),
+            widget.tr("Please open an image folder first."),
+        )
+        return
+    from anylabeling.views.labeling.advanced.ops.instance_mask_dialog import (
+        open_instance_occlusion_dialog,
+    )
+
+    open_instance_occlusion_dialog(widget)
 
 
 def _open_label_jump(widget) -> None:
@@ -379,6 +402,21 @@ def register_advanced_menu(widget: Any) -> None:
             "Select labels and jump to previous/next image containing any of them"
         ),
     )
+    _instance_occlusion_title = "Instance Occlusion…"
+    _instance_occlusion_tip = (
+        "Show semi-transparent masks only for selected instance labels"
+    )
+    instance_occlusion = action(
+        _instance_occlusion_title,
+        lambda: _open_instance_occlusion(widget),
+        tip=_instance_occlusion_tip,
+    )
+    bind_menu_action_i18n(
+        widget,
+        instance_occlusion,
+        _instance_occlusion_title,
+        _instance_occlusion_tip,
+    )
 
     try:
         widget.actions.batch_annotation_check = batch_check
@@ -404,5 +442,6 @@ def register_advanced_menu(widget: Any) -> None:
             dataset_augment,
             refined_matting,
             label_jump,
+            instance_occlusion,
         ),
     )

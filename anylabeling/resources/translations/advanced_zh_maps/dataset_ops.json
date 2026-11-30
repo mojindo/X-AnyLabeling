@@ -120,5 +120,9 @@
   "Copy failed:\n{err}": "复制失败：\n{err}",
   "Copied image and label to:\n{dir}\n• {img}\n• {label}": "已复制图片与标注到：\n{dir}\n• {img}\n• {label}",
   "Copied image to:\n{dir}\n• {img}\n(No annotation JSON found for this image.)": "已复制图片到：\n{dir}\n• {img}\n（未找到该图片的标注 JSON。）",
-  "No images left in the opened folder.": "已打开文件夹中已无图片。"
+  "No images left in the opened folder.": "已打开文件夹中已无图片。",
+  "Instance Occlusion": "实例遮挡",
+  "Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.": "选择一个或多个实例标签。仅勾选的标签在画布上显示半透明掩码（与「视图 → 显示掩码」相同）；未勾选的标签不显示掩码。",
+  "Reload labels from the open dataset.": "从当前打开的数据集重新加载标签。",
+  "{count} label(s) showing masks.": "已为 {count} 个标签显示掩码。"
 }

@@ -920,73 +920,73 @@ Example: person.car.bicycle</source>
 </context><context>
     <name>BatchInferDialog</name>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="426" />
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="320" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="428" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="322" />
         <source>Batch Infer</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="335" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="337" />
         <source>Select a local folder of images. YOLO will write one txt label per image (same stem) under the results folder. Annotated images are not saved.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="341" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="343" />
         <source> Remote: folder is uploaded first, then inferred.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="359" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="361" />
         <source>Weights:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="364" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="366" />
         <source>Local image folder…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="367" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="369" />
         <source>Browse</source>
         <translation type="unfinished">탐색</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="371" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="373" />
         <source>Image folder:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="378" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="380" />
         <source>Labels output:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="381" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="383" />
         <source>Image size:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="390" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="392" />
         <source>After finish, use "Download Batch Results" to save the labels folder.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="400" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="402" />
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="403" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="405" />
         <source>Start Batch Infer</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="412" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="414" />
         <source>Select image folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="427" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="429" />
         <source>Please select a valid local image folder.</source>
         <translation type="unfinished" />
     </message>
@@ -1259,99 +1259,99 @@ Example: person.car.bicycle</source>
 </context><context>
     <name>Canvas</name>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="283" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="287" />
         <source>Loading...</source>
         <translation>로딩 중...</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1692" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1696" />
         <source>Auto Labeling</source>
         <translation>자동 라벨링</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1695" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1699" />
         <source>Magic Wand</source>
         <translation>마술봉</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1696" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1700" />
         <source>Drawing</source>
         <translation>그리기</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1698" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1702" />
         <source>Editing</source>
         <translation>편집</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1700" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1704" />
         <source>Unknown</source>
         <translation>알 수 없음</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1784" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1788" />
         <source>Click &amp; drag to erase points of shape '%s'</source>
         <translation>도형 '%s'의 점을 지우려면 클릭한 채 드래그하세요</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1989" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1993" />
         <source>Click or drag to rotate shape '%s'</source>
         <translation>클릭하거나 드래그하여 도형 '%s' 회전</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2581" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2585" />
         <source>Click &amp; drag to adjust cuboid depth of shape '%s'</source>
         <translation>도형 '%s'의 직육면체 깊이를 조절하려면 클릭한 채 드래그하세요</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2588" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2592" />
         <source>Click &amp; drag to adjust rear edge of cuboid shape '%s'</source>
         <translation>도형 '%s'의 직육면체 뒤쪽 모서리를 조절하려면 클릭한 채 드래그하세요</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2665" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2595" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2669" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2599" />
         <source>Click &amp; drag to move point of shape '%s'</source>
         <translation>도형 '%s'의 점을 이동하려면 클릭한 채 드래그하세요</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2725" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2613" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2729" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2617" />
         <source>Click &amp; drag to move shape '%s'</source>
         <translation>도형 '%s'를 이동하려면 클릭한 채 드래그하세요</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2633" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2637" />
         <source>Click &amp; drag to adjust cuboid %s face of shape '%s'</source>
         <translation>도형 '%s'의 직육면체 %s 면을 조절하려면 클릭한 채 드래그하세요</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2687" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2691" />
         <source>Click to create point of shape '%s'</source>
         <translation>도형 '%s'에 점을 만들려면 클릭하세요</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2717" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2721" />
         <source>Locked shape '%s'</source>
         <translation>도형 '%s'이(가) 잠겨 있습니다</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2720" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2724" />
         <source>Click &amp; drag to move shape '%s %s'</source>
         <translation>클릭 후 드래그하여 도형 '%s %s' 이동</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3824" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3828" />
         <source>Group %s · %d shapes</source>
         <translation>그룹 %s · 도형 %d개</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3826" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3830" />
         <source>Locked %s</source>
         <translation>%s 잠김</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3828" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3832" />
         <source>Click &amp; drag to move %s</source>
         <translation>클릭하고 드래그하여 %s 이동</translation>
     </message>
@@ -2250,57 +2250,57 @@ Example: person.car.bicycle</source>
 </context><context>
     <name>CleanupProjectsDialog</name>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="363" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="459" />
         <source>Cleanup Projects</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="372" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="468" />
         <source>Select projects to delete. Training and free-inference projects are listed separately. Nothing is deleted until you confirm.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="381" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="477" />
         <source>Training projects</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="382" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="478" />
         <source>Free inference projects</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="385" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="481" />
         <source>Scope:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="401" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="497" />
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="403" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="499" />
         <source>Delete Selected</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="423" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="519" />
         <source>Cleanup</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="424" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="520" />
         <source>Please select at least one project.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="433" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="529" />
         <source>Confirm delete</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="434" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="530" />
         <source>Permanently delete the following project(s)?
 
 {names}</source>
@@ -3091,15 +3091,14 @@ pip install "x-anylabeling-cvhub[advance]"</source>
 </context><context>
     <name>DatasetDedupDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="665" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="657" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="635" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="659" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="651" />
         <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="629" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="597" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="522" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="502" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="494" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="487" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="623" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="591" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="516" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="496" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="488" />
         <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="128" />
         <source>Dataset Dedup</source>
         <translation type="unfinished" />
@@ -3110,7 +3109,7 @@ pip install "x-anylabeling-cvhub[advance]"</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="387" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="388" />
         <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="159" />
         <source>Collapse settings</source>
         <translation type="unfinished" />
@@ -3292,278 +3291,331 @@ pip install "x-anylabeling-cvhub[advance]"</source>
         <translation>라벨 관리자에서 불러옵니다. 선택 없음이면 장면 변화와 화질만으로 중복을 판단합니다. 선택한 라벨은 인스턴스 검사에 사용됩니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="344" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="345" />
         <source>Select All</source>
         <translation type="unfinished">전체 선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="346" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="347" />
         <source>Deselect All</source>
         <translation type="unfinished">모두 선택 해제</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="357" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="358" />
         <source>Scan</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="360" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="361" />
         <source>Default dedup</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="363" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="364" />
         <source>Confirm reviewed dedup</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="372" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="373" />
         <source>No scan yet.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="387" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="388" />
         <source>Expand settings</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="470" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="471" />
         <source>No labels in Label Manager.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="488" />
-        <source>Select at least one label.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="495" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="489" />
         <source>Open a folder with at least two images first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="503" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="497" />
         <source>Scanning…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="531" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="525" />
         <source>Images: {images}. Exact groups: {exact}. Candidates: {candidates}. Scene matches: {scene}. Small camera motion: {view}. Same instance: {instance}. Both without boxes (passed instance): {nobox}. Groups to review: {groups}.</source>
         <translation>이미지: {images}. 완전 일치 그룹: {exact}. 후보 쌍: {candidates}. 장면 일치: {scene}. 미세 카메라 이동: {view}. 동일 인스턴스: {instance}. 양쪽 모두 박스 없음(인스턴스 통과): {nobox}. 검토 그룹: {groups}.</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="561" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="555" />
         <source>No duplicate groups with 2 or more images.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="565" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="559" />
         <source>Group {index} ({count})</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="598" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="592" />
         <source>Each group must keep at least one checked image.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="630" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="624" />
         <source>Nothing to delete.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="636" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="630" />
         <source>Delete {count} image(s) and their annotation files? This cannot be undone.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="658" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="652" />
         <source>Deleted {count}. Some files could not be removed:
 {errors}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="666" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="660" />
         <source>Deleted {count} image(s).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="672" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="666" />
         <source>Dedup finished. Scan again if the folder changed.</source>
         <translation type="unfinished" />
     </message>
 </context><context>
     <name>DatasetFilterDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="489" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="480" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="419" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="409" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="391" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="376" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="366" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="354" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="343" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="595" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="581" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="521" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="508" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="471" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="456" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="446" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="432" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="421" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="110" />
         <source>Dataset Filter</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="120" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="129" />
         <source>OR within each group. Category and suspect groups use AND with each other; per-shape suspect types (excluding Normal) need one shape matching both. Normal means no suspect marks on the image. Strict empty is OR with all other selected groups.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="130" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="139" />
         <source>Category labels (normal annotations)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="134" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="143" />
         <source>Search:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="137" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="146" />
         <source>Fuzzy filter labels…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="153" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="162" />
         <source>Select All</source>
         <translation type="unfinished">모두 선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="156" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="165" />
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="159" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="168" />
         <source>Refresh Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="169" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="178" />
         <source>Suspect attributes</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="173" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="182" />
         <source>Normal (no suspect marks on image)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="174" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="183" />
         <source>Suspect false alarm</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="175" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="184" />
         <source>Suspect missed detection</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="176" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="185" />
         <source>Suspect false label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="177" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="186" />
         <source>Suspect missed label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="185" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="194" />
         <source>Empty images</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="188" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="197" />
         <source>Include strict empty images only</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="191" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="200" />
         <source>Empty means no normal annotation and no suspect-tagged shapes on the image (ignore JSON with only suspect marks).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="200" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="209" />
         <source>Output folder:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="203" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="212" />
         <source>Select a folder to copy/move files into</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="207" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="216" />
         <source>Browse…</source>
         <translation type="unfinished">찾아보기…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="215" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="224" />
         <source>Mode:</source>
         <translation>모드:</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="216" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="225" />
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="217" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="226" />
         <source>Move</source>
         <translation type="unfinished" />
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="227" />
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="229" />
         <source>Delete the matched images and their annotation files. No output folder is used.</source>
         <translation>일치한 이미지와 주석 파일을 삭제합니다. 출력 폴더는 사용하지 않습니다.</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="254" />
+        <source>Close</source>
+        <translation type="unfinished">닫기</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="257" />
+        <source>Run</source>
+        <translation>실행</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="307" />
+        <source>Loaded %d label(s) from %d image(s).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="372" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="366" />
         <source>(none)</source>
         <translation>(없음)</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="373" />
         <source>Yes</source>
         <translation>예</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="373" />
         <source>No</source>
         <translation>아니오</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="376" />
         <source>Category labels: %s</source>
         <translation>범주 라벨: %s</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="377" />
         <source>Suspect attributes: %s</source>
         <translation>의심 속성: %s</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="378" />
         <source>Strict empty images: %s</source>
         <translation>엄격한 빈 이미지: %s</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="392" />
         <source>Matched positions: unknown.</source>
         <translation>일치 위치: 알 수 없음.</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="398" />
         <source>Matched positions: %d-%d (continuous, %d selected).</source>
         <translation>일치 위치: %d-%d (연속, %d장 선택).</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="401" />
         <source>Matched positions: %d-%d (%d selected, not continuous).</source>
         <translation>일치 위치: %d-%d (%d장 선택, 연속 아님).</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="408" />
+        <source>Select output folder</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="422" />
+        <source>No images loaded.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="433" />
+        <source>Select at least one category label, suspect attribute, or strict empty images.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="447" />
+        <source>Please select an output folder.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="457" />
+        <source>Cannot create output folder: %s</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="472" />
+        <source>No matching images found.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="480" />
         <source>About to delete %d image(s) and %d annotation file(s).
 Opened set: %d image(s).
 %s
@@ -3580,56 +3632,7 @@ This cannot be undone. Continue?</source>
 이 작업은 취소할 수 없습니다. 계속할까요?</translation>
     </message>
     <message>
-        <source>Deleted</source>
-        <translation>삭제함</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="233" />
-        <source>Close</source>
-        <translation type="unfinished">닫기</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="236" />
-        <source>Run</source>
-        <translation>실행</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="286" />
-        <source>Loaded %d label(s) from %d image(s).</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="330" />
-        <source>Select output folder</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="344" />
-        <source>No images loaded.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="355" />
-        <source>Select at least one category label, suspect attribute, or strict empty images.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="367" />
-        <source>Please select an output folder.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="377" />
-        <source>Cannot create output folder: %s</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="392" />
-        <source>No matching images found.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="398" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="495" />
         <source>About to move %d image(s) (with annotation files when present) to:
 %s
 
@@ -3637,7 +3640,7 @@ Continue?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="403" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="501" />
         <source>About to copy %d image(s) (with annotation files when present) to:
 %s
 
@@ -3645,47 +3648,52 @@ Continue?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="420" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="522" />
         <source>Preparing…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="421" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="523" />
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="451" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="553" />
         <source>Processing: %s</source>
         <translation>처리 중: %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="481" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="582" />
         <source>Failed: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="485" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="587" />
+        <source>Deleted</source>
+        <translation>삭제함</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="589" />
         <source>Moved</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="485" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="591" />
         <source>Copied</source>
         <translation type="unfinished">복사됨</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="486" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="592" />
         <source>%s %d image(s).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="488" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="594" />
         <source>Failed: %d.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="555" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="661" />
         <source>No images left in the opened folder.</source>
         <translation type="unfinished" />
     </message>
@@ -4770,6 +4778,11 @@ Original images backed up to:
         <translation type="unfinished" />
     </message>
     <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="187" />
+        <source>Preview: {name}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
         <location filename="..\..\views\training\widgets\ultralytics_widgets\custom_dialogs.py" line="36" />
         <source>Select the format for exporting your trained model:</source>
         <translation>훈련된 모델을 내보낼 형식을 선택하십시오.</translation>
@@ -4971,157 +4984,193 @@ Original images backed up to:
 </context><context>
     <name>FreeInferPanel</name>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="75" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="88" />
         <source>Free Inference is independent of Data / Config / Train. Pick an environment, weight, and material (image / folder / video), then run batch-style YOLO predict and download images + labels.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="86" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="99" />
         <source>Environment</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="90" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="103" />
         <source>Local</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="91" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="104" />
         <source>Interpreter</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="92" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="105" />
         <source>Remote</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="94" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="107" />
         <source>Mode:</source>
         <translation type="unfinished">모드:</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="98" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="111" />
         <source>Same Local / Interpreter / Remote as Training Mode on the Data tab.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="117" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="130" />
         <source>Weights</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="123" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="136" />
         <source>Scan Projects</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="126" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="139" />
         <source>Upload Local Weight</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="129" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="142" />
         <source>Weight:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="135" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="148" />
         <source>Image size:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="144" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="151" />
         <source>Inference Material</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="148" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="155" />
         <source>Single image</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="149" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="156" />
         <source>Image folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="150" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="157" />
         <source>Video</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="164" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="171" />
         <source>Select image / folder / video…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="166" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="173" />
         <source>Browse</source>
         <translation type="unfinished">탐색</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="173" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="180" />
         <source>Video frame interval:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="178" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="185" />
         <source>Keep 1 frame every N frames when extracting video.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="187" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="212" />
         <source>Start Inference</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="190" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="215" />
         <source>Download Images + Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="194" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="219" />
         <source>Cleanup Projects…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="202" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="221" />
+        <source>Open Project…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="230" />
         <source>Ready.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="238" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="235" />
+        <source>Inference log</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="276" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="240" />
+        <source>Idle</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="295" />
+        <source>Done</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="295" />
+        <source>Failed</source>
+        <translation type="unfinished">실패</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="329" />
         <source>[Upload] </source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="304" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="396" />
         <source>Select weight file</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="306" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="398" />
         <source>Weights (*.pt *.onnx);;All files (*)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="328" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="414" />
+        <source>Uploaded weight selected: {path}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="422" />
         <source>Select image</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="330" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="424" />
         <source>Images (*.jpg *.jpeg *.png *.bmp *.webp *.tif *.tiff);;All files (*)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="339" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="433" />
         <source>Select video</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="345" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="435" />
+        <source>Videos ({filters});;All files (*)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="441" />
         <source>Select image folder</source>
         <translation type="unfinished" />
     </message>
@@ -6242,6 +6291,106 @@ Original images backed up to:
         <translation>선택한 태그 %d개를 삭제하시겠습니까?</translation>
     </message>
 </context><context>
+    <name>InferResultViewer</name>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="636" />
+        <source>Inference results — {name}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="664" />
+        <source>Previous</source>
+        <translation type="unfinished">이전</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="665" />
+        <source>Next</source>
+        <translation type="unfinished">다음</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="668" />
+        <source>Close</source>
+        <translation type="unfinished">닫기</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="694" />
+        <source>Cannot display this image.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="712" />
+        <source>annotated images</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="714" />
+        <source>source images with label boxes</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="717" />
+        <source>{current}/{total} · {name} · {mode}</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
+    <name>InstanceOcclusionDialog</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="37" />
+        <source>Instance Occlusion</source>
+        <translation>인스턴스 가림</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="62" />
+        <source>Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="72" />
+        <source>Search:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="75" />
+        <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
+        <source>Select All</source>
+        <translation type="unfinished">전체 선택</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="95" />
+        <source>Clear</source>
+        <translation type="unfinished">지우기</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="98" />
+        <source>Refresh Labels</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="101" />
+        <source>Reload labels from the open dataset.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="110" />
+        <source>Select at least one label.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="136" />
+        <source>{label} ({count})</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="220" />
+        <source>{count} label(s) showing masks.</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
     <name>LabelDedupDialog</name>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\label_dedup_dialog.py" line="338" />
@@ -6475,169 +6624,184 @@ Original images backed up to:
 </context><context>
     <name>LabelJumpDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="481" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="457" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="439" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="425" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="418" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="371" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="350" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="338" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="44" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="510" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="486" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="468" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="454" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="447" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="381" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="369" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="46" />
         <source>Jump by Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="100" />
-        <source>Select one or more labels. Next / Previous jumps to an image that contains any of the selected labels.</source>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="105" />
+        <source>Select one or more labels or empty images. Next / Previous jumps to an image that matches any selected item.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="109" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="114" />
         <source>Search:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="112" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="117" />
         <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="128" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="133" />
         <source>Select All</source>
         <translation type="unfinished">모두 선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="131" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="136" />
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="134" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="139" />
         <source>Refresh Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="137" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="142" />
         <source>Reload labels from the dataset and jump the main view to the first image.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="150" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="155" />
         <source>Previous</source>
         <translation type="unfinished">이전</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="153" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="158" />
         <source>Next</source>
         <translation>다음</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="161" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="166" />
         <source>Copy to:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="164" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="169" />
         <source>Output folder for copied image and label…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="175" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="180" />
         <source>Browse…</source>
         <translation type="unfinished">찾아보기…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="183" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="188" />
         <source>Copy Current</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="186" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="191" />
         <source>Copy the current image and its annotation JSON to the selected output folder.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="196" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="201" />
         <source>Select at least one label.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="246" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="229" />
+        <source>Empty image ({count})</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="243" />
+        <source>No normal annotation labels. Suspect or model-eval marks are ignored.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="273" />
         <source>Loaded {n} label(s), showing {m}. Relocated to the first image.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="276" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="252" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="279" />
         <source>Loaded {n} label(s), showing {m}. Select at least one.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="270" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="292" />
+        <source>Empty image</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="301" />
         <source>Filter “{q}”: {m}/{n} label(s).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="339" />
-        <source>Please select at least one label.</source>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="370" />
+        <source>Please select at least one label or empty images.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="351" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="382" />
         <source>Please open an image folder first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="364" />
-        <source>No later image contains the selected label(s).</source>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="395" />
+        <source>No later image matches the selection.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="366" />
-        <source>No earlier image contains the selected label(s).</source>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="397" />
+        <source>No earlier image matches the selection.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="387" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="416" />
         <source>Jumped to: {name}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="403" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="432" />
         <source>Select Copy Output Folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="419" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="448" />
         <source>Please select an output folder first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="426" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="455" />
         <source>Output folder does not exist:
 {path}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="440" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="469" />
         <source>No current image to copy.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="458" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="487" />
         <source>Failed to save current annotations before copy:
 {err}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="482" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="511" />
         <source>Copy failed:
 {err}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="487" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="516" />
         <source>Copied image and label to:
 {dir}
 • {img}
@@ -6645,7 +6809,7 @@ Original images backed up to:
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="491" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="520" />
         <source>Copied image to:
 {dir}
 • {img}
@@ -9015,214 +9179,230 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>개체 설명</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="227" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="124" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="113" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="249" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="127" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="116" />
         <source>Dataset Statistics</source>
         <translation type="unfinished">데이터셋 통계</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="169" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="154" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="114" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="172" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="157" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="117" />
         <source>No images loaded.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="125" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="128" />
         <source>Failed to open dialog: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="199" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="136" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="221" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="204" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="139" />
         <source>Please open an image folder first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="145" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="148" />
         <source>Failed to open: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="153" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="156" />
         <source>Annotation Compare</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="168" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="171" />
         <source>Model Evaluation</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="183" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="186" />
         <source>Clear Compare Results</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="184" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="187" />
         <source>Please load an image folder before proceeding!</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="198" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="203" />
+        <source>Instance Occlusion</source>
+        <translation>인스턴스 가림</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="220" />
         <source>Jump by Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="229" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
         <source>Batch image quality metrics and annotation distribution</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="232" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="254" />
         <source>Dataset Split…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="242" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="264" />
         <source>Write train/val/test/all.txt lists by ratio</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="245" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="267" />
         <source>Batch Annotation Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="247" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
         <source>Build/browse crop cache and highlight annotations (batch QA)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="254" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="276" />
         <source>Label Deduplication…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="263" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="285" />
         <source>Remove same-class high-IoU duplicate boxes</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="266" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="288" />
         <source>Dataset Rename…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="275" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="297" />
         <source>Batch-rename images and sync JSON / imagePath</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="278" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="300" />
         <source>Annotation Compare…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="280" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
         <source>Compare GT JSON with YOLO predictions</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="283" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="305" />
         <source>Model Evaluation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="285" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
         <source>Mark false negatives / false positives vs GT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="288" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="310" />
         <source>Clear Compare Results…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="290" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
         <source>Clear annotation-compare and model-eval marks</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="293" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="315" />
         <source>Sticker</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="295" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
         <source>Auto overlay materials to address insufficient samples</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="298" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="320" />
         <source>Dataset Desensitization</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="300" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
         <source>Pixelate masked regions on the current image for dataset privacy</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="305" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="327" />
         <source>Annotation Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="336" />
         <source>Move images/JSON by bounding-box size thresholds</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="339" />
         <source>Dataset Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="326" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="348" />
         <source>Copy or move images/JSON by selected labels or empty annotations</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="331" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="353" />
         <source>Dataset Dedup…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="340" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="362" />
         <source>Find near-duplicate images in the open folder and delete extras</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="346" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="368" />
         <source>Refined Matting…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="355" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="377" />
         <source>Export RGBA crops via RMBG: fine (crop then refine) or fast (full image then crop)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="361" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="383" />
         <source>Image Augmentation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="370" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="392" />
         <source>Apply one photometric augmentation per image and save images with JSON</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="376" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="398" />
         <source>Jump by Labels…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="378" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
         <source>Select labels and jump to previous/next image containing any of them</source>
         <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="405" />
+        <source>Instance Occlusion…</source>
+        <translation>인스턴스 가림…</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="407" />
+        <source>Show semi-transparent masks only for selected instance labels</source>
+        <translation>선택한 인스턴스 라벨에만 반투명 마스크 표시</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\utils\export.py" line="116" />
@@ -10101,504 +10281,525 @@ Failed: %d</source>
 </context><context>
     <name>MyTrainDialog</name>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="298" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="311" />
         <source>Workspace:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="311" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="300" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="324" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="313" />
         <source>Train</source>
         <translation type="unfinished">훈련</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="536" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="529" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="312" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="301" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="580" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="573" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="325" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="314" />
         <source>Free Inference</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="309" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="322" />
         <source>Data</source>
         <translation type="unfinished">데이터</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="310" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="323" />
         <source>Config</source>
         <translation>설정</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="390" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="434" />
         <source>Local Python:
 {exe}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="396" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="440" />
         <source>(no interpreter selected)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="399" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="443" />
         <source>(python path not set)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="403" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="447" />
         <source>
 Last test: OK</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="405" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="449" />
         <source>
 Last test: failed — re-test on Data tab</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="406" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="450" />
         <source>Interpreter profile: {name}
 Python: {py}{extra}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="413" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="457" />
         <source>Remote: no SSH profile — configure on Data tab.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="424" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="468" />
         <source>SSH profile: {label}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="425" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="469" />
         <source>Endpoint: {user}@{host}:{port}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="432" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="476" />
         <source>Remote base: {path}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="447" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="491" />
         <source>Runtime: Conda env "{env}"</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="448" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="492" />
         <source>(not selected)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="452" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="496" />
         <source>Remote Python: {py}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="455" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="499" />
         <source>Runtime: SSH shell (python on remote PATH)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="458" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="502" />
         <source>Connection: connected</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="461" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="505" />
         <source>Connection: not connected — Test Connection on Data tab</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="467" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="511" />
         <source>Scanning weights…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3833" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="472" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4003" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="516" />
         <source>Remote</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="483" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="527" />
         <source>Found {n} weight file(s).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="487" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="531" />
         <source>Scan Failed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="530" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="574" />
         <source>Please scan or upload a weight file first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="537" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="581" />
         <source>Please select inference material.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="682" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="739" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="737" />
         <source>Preparing material and running inference…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="696" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="754" />
         <source>Download</source>
         <translation type="unfinished">다운로드</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="697" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="755" />
         <source>No inference results available yet.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="701" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="759" />
         <source>Select download folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="714" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="772" />
         <source>Packaging images and labels…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="802" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="796" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="860" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="854" />
         <source>Cleanup</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="797" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="855" />
         <source>Some deletions failed:
 </source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="803" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="861" />
         <source>Selected project(s) deleted.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="844" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="916" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="905" />
+        <source>Open Project</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="906" />
+        <source>This inference project is only on the server:
+{path}
+
+Open it after the local result folder has been downloaded.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="917" />
+        <source>No result images were found in:
+{path}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="964" />
         <source>Training window hidden; training continues in the background. Re-open via Train menu to show this window.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="884" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1004" />
         <source>Export Running</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="885" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1005" />
         <source>An export task is still running. Stop it and exit?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="971" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1091" />
         <source>Task Type:</source>
         <translation type="unfinished">작업 유형:</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="985" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1105" />
         <source>Training Mode</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="989" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1109" />
         <source>Mode:</source>
         <translation type="unfinished">모드:</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1004" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1124" />
         <source>Selected interpreter:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1160" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1011" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1280" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1131" />
         <source>Test Environment</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1017" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1137" />
         <source>Pick a Conda/venv python.exe for local training.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1022" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1142" />
         <source>Interpreter list:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1740" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1287" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1183" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1026" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1860" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1407" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1303" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1146" />
         <source>Name</source>
         <translation type="unfinished">이름</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1027" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1147" />
         <source>Python path</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1047" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1167" />
         <source>Add Interpreter</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1208" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1049" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1328" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1169" />
         <source>Save</source>
         <translation type="unfinished">저장</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1057" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1177" />
         <source>Tip: choose Anaconda/Miniconda env python.exe (or Browse). App and training stay separate — like Remote, but on this PC.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1075" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1195" />
         <source>Selected server:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1082" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1202" />
         <source>Test Connection</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1084" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1204" />
         <source>Reattach Job</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1925" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1091" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2045" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1211" />
         <source>Not connected</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1932" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1096" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2052" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1216" />
         <source>GPU: (connect to probe remote GPUs)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1102" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1222" />
         <source>Remote base directory:</source>
         <translation>원격 기본 디렉터리:</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1105" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1225" />
         <source>Optional. Empty uses ~/xanylabeling_datasets</source>
         <translation>선택 사항. 비우면 ~/xanylabeling_datasets 를 사용합니다</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3897" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3889" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3881" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3782" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1295" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1111" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4067" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4059" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4051" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3952" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1415" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1231" />
         <source>Browse</source>
         <translation type="unfinished">탐색</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1117" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1237" />
         <source>Remote runtime:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1120" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1240" />
         <source>Shell (default)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1123" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1243" />
         <source>Conda environment</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1138" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1258" />
         <source>Conda executable:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1141" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1261" />
         <source>Optional, e.g. /home/user/miniconda3/bin/conda</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1147" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1267" />
         <source>Scan Environments</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1153" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1273" />
         <source>Conda env:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1166" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1286" />
         <source>Conda mode runs training with the env's python (e.g. …/envs/yolo/bin/python). Shell mode keeps legacy remote python3/python.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1179" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1299" />
         <source>Server list:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1184" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1304" />
         <source>IP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1185" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1305" />
         <source>Port</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1186" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1306" />
         <source>Username</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1753" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1187" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1873" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1307" />
         <source>Password</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1206" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1326" />
         <source>Add Server</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1216" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1336" />
         <source>Tip: each row is one server. Choose the target in “Selected server”, then Test Connection. Upload, training, and remote tests use that server. Remote base directory is the root for datasets and runs; leave it empty for ~/xanylabeling_datasets.</source>
         <translation>팁: 각 행은 서버 하나입니다. “선택한 서버”에서 대상을 고른 뒤 연결을 테스트하세요. 업로드, 학습, 원격 테스트는 그 서버를 사용합니다. 원격 기본 디렉터리는 데이터셋과 실행 결과의 루트이며, 비우면 ~/xanylabeling_datasets 입니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1301" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1421" />
         <source>Select python.exe</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1303" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1423" />
         <source>Python (python.exe);;All files (*)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1760" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1313" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1880" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1433" />
         <source>Del</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1444" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1564" />
         <source>Interpreter 1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1484" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1604" />
         <source>Selected: %s — click Test Environment before train.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1494" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1614" />
         <source>Interpreter %d</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1505" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1625" />
         <source>Added a row — set python.exe, select it, then Test.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1709" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1677" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1667" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1647" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1638" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1606" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1596" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1565" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1550" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1515" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1829" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1797" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1787" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1767" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1758" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1726" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1716" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1685" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1670" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1635" />
         <source>Interpreter</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1516" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1636" />
         <source>At least one interpreter profile is required.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1527" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1647" />
         <source>Delete Interpreter</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1528" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1648" />
         <source>Delete interpreter “%s”?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1542" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1662" />
         <source>Profile deleted.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1551" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1671" />
         <source>No interpreters to save.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1557" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1677" />
         <source>Saved %d interpreter(s). Selected: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1566" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1686" />
         <source>Interpreter list saved.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1597" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1717" />
         <source>Please select an interpreter first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1607" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1727" />
         <source>Python executable not found. Browse to python.exe (or a Conda env folder), then Test again.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1702" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1631" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1822" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1751" />
         <source>Ready · %s
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1642" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1762" />
         <source>Failed · %s
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1648" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1768" />
         <source>Environment check failed.
 
 %s
@@ -10608,165 +10809,165 @@ Install in that env:
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1668" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1788" />
         <source>Please add and select a local interpreter.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1678" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1798" />
         <source>Selected interpreter python.exe was not found:
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1710" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1830" />
         <source>Cannot start training — environment check failed:
 
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1893" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2013" />
         <source>Server 1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2172" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2169" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2165" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2155" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2127" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2110" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1977" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2292" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2289" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2285" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2275" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2247" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2230" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2097" />
         <source>Conda</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1978" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2098" />
         <source>Conda runtime is selected. Scan environments, pick one, and click Test Environment before training or inference.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3253" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3240" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3222" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2719" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2498" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3388" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3375" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3357" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2839" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2618" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2606" />
         <location filename="..\..\views\training\mytrain_dialog.py" line="2486" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2366" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2309" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2296" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2287" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2273" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2235" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2141" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2097" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2006" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2429" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2416" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2407" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2393" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2355" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2261" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2217" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2126" />
         <source>SSH</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2098" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2007" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2218" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2127" />
         <source>Connect to the remote server first (Test Connection).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2123" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2243" />
         <source>%s
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3834" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2142" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4004" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2262" />
         <source>Connect to the remote server first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2156" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2276" />
         <source>Select a conda environment first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2201" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2321" />
         <source>Selected · %s (still connected)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2208" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2328" />
         <source>Selected: %s (not connected — Test Connection)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2216" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2336" />
         <source>Server %d</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2225" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2345" />
         <source>Added a server row — fill fields, select it, then Test.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2236" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2356" />
         <source>At least one server profile is required.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2247" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2367" />
         <source>Delete Server</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2248" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2368" />
         <source>Delete server “%s”?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2266" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2386" />
         <source>Profile deleted. Not connected.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2273" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2393" />
         <source>No servers to save.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2279" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2399" />
         <source>Saved %d server(s). Selected: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2288" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2408" />
         <source>Server list saved.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2296" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2416" />
         <source>Please select a server first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2310" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2430" />
         <source>Selected server is missing host or username. Fill the row, then Test again.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2325" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2445" />
         <source>Connected · %s (%s)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2648" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2340" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2768" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2460" />
         <source>Remote Job Found</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2649" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2341" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2769" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2461" />
         <source>A remote training job is still running:
 %s
 
@@ -10774,22 +10975,22 @@ Reattach to continue watching logs?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2358" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2478" />
         <source>Connection failed · %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2365" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2485" />
         <source>GPU: (not connected)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2406" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2526" />
         <source>Remote GPU</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2407" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2527" />
         <source>GPU check OK.
 
 %s
@@ -10798,13 +10999,13 @@ Batch / image size were adjusted for remaining VRAM (reserve kept for other user
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2526" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2418" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2646" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2538" />
         <source>Insufficient GPU Memory</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2419" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2539" />
         <source>Remote free VRAM is not enough for training (need at least ~%.1f GB usable after reserve).
 
 %s
@@ -10813,12 +11014,12 @@ You can still upload the dataset, but starting training is blocked until enough 
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2473" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2593" />
         <source>Reconnected · %s (%s)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2487" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2607" />
         <source>SSH session expired or dropped.
 
 %s
@@ -10827,18 +11028,18 @@ Please Test Connection again, then start training.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2720" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2499" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2840" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2619" />
         <source>Please connect to the remote server first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2513" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2633" />
         <source>Remote GPU Check Failed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2514" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2634" />
         <source>Could not check remote GPU status (SSH/command failed).
 
 %s
@@ -10847,7 +11048,7 @@ The previous connection may have timed out. Test Connection again, then retry tr
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2527" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2647" />
         <source>Cannot start remote training: not enough free GPU memory for other users' safety.
 
 %s
@@ -10856,17 +11057,17 @@ Dataset upload is still allowed. Free GPU memory or wait, then Test Connection a
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2597" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2717" />
         <source>Uploading: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2609" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2729" />
         <source>Training Job Found</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2610" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2730" />
         <source>A local training job is still running:
 %s
 
@@ -10874,12 +11075,12 @@ Reattach to continue watching logs?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2625" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2745" />
         <source>Previous Training</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2626" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2746" />
         <source>The last local training session has finished:
 %s
 
@@ -10887,12 +11088,12 @@ Open that run and show logs/metrics?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2664" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2784" />
         <source>Previous Remote Training</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2665" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2785" />
         <source>The last remote training session has finished:
 %s
 
@@ -10900,236 +11101,239 @@ Restore project paths and show saved log offset?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2678" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2798" />
         <source>Saved remote training metadata found. Connect SSH and use Reattach Job if training is still running.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2726" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2691" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2846" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2811" />
         <source>Training</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2727" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2692" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2847" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2812" />
         <source>Already attached to a running training session.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2743" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2705" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2863" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2825" />
         <source>Reattach</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2753" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2873" />
         <source>Detect Dataset (make_dataset layout)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2757" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2877" />
         <source>Select ROOT containing classes.txt and sub-versions (each with train/val/test/all.txt and images/).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2769" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2889" />
         <source>Upload local dataset to remote</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2772" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2892" />
         <source>Use existing dataset on remote (no upload)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2859" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2790" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2979" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2910" />
         <source>Open Dataset Folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2797" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2917" />
         <source>Sub-dataset versions:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2842" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2809" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2962" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2929" />
         <source>Generate Dataset Lists</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2813" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2933" />
         <source>Pause Upload</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2817" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2937" />
         <source>Resume Upload</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2822" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2942" />
         <source>Stop Upload</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2844" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2964" />
         <source>Generate on Server</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2846" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2966" />
         <source>Upload &amp; Generate</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2857" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2977" />
         <source>Select Remote ROOT…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2898" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3018" />
         <source>Upload paused. Click Resume Upload to continue.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2926" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2906" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3046" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3026" />
         <source>Uploading dataset...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2915" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3035" />
         <source>Stopping upload...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2942" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3062" />
         <source>Overall {overall:.0f}% · {subdir} {subpct:.0f}% — {detail}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2951" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3071" />
         <source>Overall {overall:.0f}% — {detail}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2971" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3091" />
         <source>Remote dataset unchanged, skipped upload: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3022" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2979" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3143" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3099" />
         <source>Merging lists on remote...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3062" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3184" />
         <source>Upload stopped. Click Generate Dataset Lists to upload again.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3070" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3193" />
         <source>Upload Error</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3076" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3198" />
+        <source>Remote merge failed with no server output. On the Data tab, test Remote runtime Python and SSH, confirm upload completed, then try Upload &amp; Generate again.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3207" />
         <source>Remote merge failed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3083" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3214" />
         <source>Remote dataset ready:
 %s
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3088" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3475" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3216" />
+        <source>Warning: images and labels do not match. Please check the dataset.</source>
+        <translation>경고: images와 labels가 비어 있거나 개수가 다릅니다. 데이터셋을 확인하세요.</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3223" />
         <source>Generated data.yaml on the server from the remote dataset (no upload).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3093" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3228" />
         <source>Dataset unchanged, upload skipped. data.yaml is ready on the server.</source>
         <translation>데이터셋이 변하지 않아 업로드를 건너뛰었습니다. 서버의 data.yaml 이 준비되었습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3097" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3232" />
         <source>Uploaded selected sub-datasets and generated data.yaml on the server.</source>
         <translation>선택한 하위 데이터셋을 업로드하고 서버에 data.yaml 을 생성했습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4718" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4574" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3349" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3100" />
-        <source>Success</source>
-        <translation type="unfinished">성공</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3107" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3242" />
         <source>Select Dataset Root Directory</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3126" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3261" />
         <source>Remote Dataset ROOT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3130" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3265" />
         <source>Absolute path on the server containing classes.txt and sub-versions (each with images/, labels/, and split lists).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3143" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3278" />
         <source>OK</source>
         <translation type="unfinished">확인</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3144" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3279" />
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3478" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3324" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3309" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3300" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3288" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3166" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3156" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3648" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3459" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3444" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3435" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3423" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3301" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3291" />
         <source>Dataset</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3156" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3291" />
         <source>Please enter a remote path.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3174" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3309" />
         <source>Remote ROOT ready:
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3187" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3322" />
         <source>No sub-dataset folders found under ROOT.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3223" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3358" />
         <source>Please select a server from the dropdown.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3241" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3376" />
         <source>SSH session expired.
 
 %s
@@ -11138,322 +11342,330 @@ Please Test Connection, then retry.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3254" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3389" />
         <source>Selected server (%s) is not the connected host (%s).
 Choose it in “Selected server” and Test Connection again.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3272" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3407" />
         <source>Task Type</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3273" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3408" />
         <source>Dataset list workflow currently supports Detect only.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3289" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3424" />
         <source>Please select a remote dataset ROOT first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3330" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3465" />
         <source>Generated locally: %s
 train/val/test/all = %d/%d/%d/%d</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3350" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3486" />
         <source>Dataset lists and data.yaml generated.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Warning: images and labels do not match. Please check the dataset.</source>
-        <translation>경고: images와 labels가 비어 있거나 개수가 다릅니다. 데이터셋을 확인하세요.</translation>
-    </message>
-    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3492" />
         <source>Dataset lists were generated, but some sub-datasets need a check.</source>
         <translation>데이터셋 목록은 생성되었지만 일부 하위 데이터셋을 확인해야 합니다.</translation>
     </message>
     <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3495" />
         <source>Each sub-dataset must have a non-empty images folder and a non-empty labels folder with the same number of files.</source>
         <translation>각 하위 데이터셋의 images와 labels는 비어 있으면 안 되며 파일 수가 같아야 합니다.</translation>
     </message>
     <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3504" />
         <source>• {name}: images={images}, labels={labels}</source>
         <translation>• {name}: images={images}, labels={labels}</translation>
     </message>
     <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3510" />
         <source>Please check the dataset before training.</source>
         <translation>학습 전에 데이터셋을 확인하세요.</translation>
     </message>
     <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3519" />
         <source>Dataset check</source>
         <translation>데이터셋 확인</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3368" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4888" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4744" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3521" />
+        <source>Success</source>
+        <translation type="unfinished">성공</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3538" />
         <source>(Summary requires local ROOT; generate on server when using remote dataset only.)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3458" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3628" />
         <source>Dataset Summary:</source>
         <translation type="unfinished">데이터셋 요약:</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4819" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3471" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4989" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3641" />
         <source>Validation Error</source>
         <translation>유효성 검사 오류</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3479" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3649" />
         <source>Please generate dataset lists (data.yaml) first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3519" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3689" />
         <source>Load Images (legacy)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4882" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3525" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5052" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3695" />
         <source>Next</source>
         <translation type="unfinished">다음</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3553" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3723" />
         <source>Select Model File</source>
         <translation>모델 파일 선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3563" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3733" />
         <source>Select Classification Dataset Directory</source>
         <translation>분류 데이터셋 디렉터리 선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3570" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3740" />
         <source>Select Data File</source>
         <translation>데이터 파일 선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3582" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3752" />
         <source>Invalid Data File</source>
         <translation>잘못된 데이터 파일</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3590" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3760" />
         <source>Select Pose Config File</source>
         <translation>포즈 설정 파일 선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3732" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3902" />
         <source>Training backend:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3737" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3907" />
         <source>Ultralytics wizard</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3749" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3740" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3919" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3910" />
         <source>Custom command</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3753" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3923" />
         <source>Basic Settings supply effective paths (after upload/mapping). Use placeholders {model}, {data}, {project}, {name}, {run_dir}, {device} in your command. Values in the command for those fields are ignored. Multi-line commands with a trailing backslash (\) are merged into one line before execution (required on Windows).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3764" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3934" />
         <source>Training command:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3767" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3937" />
         <source>e.g. python train.py --weights "{model}" --data "{data}"</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3775" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3945" />
         <source>Execution directory:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3811" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3778" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3981" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3948" />
         <source>Optional — leave empty for default (like Ultralytics)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3805" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3975" />
         <source>Optional remote directory. Browse the server, or leave empty.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3849" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4019" />
         <source>Execution directory</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3856" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4026" />
         <source>Basic Settings</source>
         <translation type="unfinished">기본 설정</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3957" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4127" />
         <source>Train Settings</source>
         <translation>훈련 설정</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3962" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4132" />
         <source>Basic</source>
         <translation>기본</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3998" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4168" />
         <source>Class indices (e.g., 0,1,2) or leave empty for all</source>
         <translation>클래스 인덱스(예: 0,1,2)를 입력하거나 전체를 대상으로 하려면 비워 두세요.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4021" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4191" />
         <source>Advanced Settings</source>
         <translation>고급 설정</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4077" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4247" />
         <source>Multi Scale:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4089" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4259" />
         <source>Model init and runtime</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4091" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4261" />
         <source>Freeze:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4094" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4264" />
         <source>e.g. 10 or 0,1,2 — empty for none</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4102" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4272" />
         <source>Seed:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4110" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4280" />
         <source>NBS:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4119" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4289" />
         <source>Pretrained</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4126" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4296" />
         <source>Deterministic</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4132" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4302" />
         <source>Profile</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4137" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4307" />
         <source>Compile</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4270" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4440" />
         <source>Flip UD:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4278" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4448" />
         <source>Flip LR:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4310" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4480" />
         <source>Copy-Paste:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4869" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4564" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5039" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4734" />
         <source>Import Config</source>
         <translation type="unfinished">설정 가져오기</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4575" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4745" />
         <source>Config imported successfully</source>
         <translation>설정을 성공적으로 가져왔습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6972" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6963" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6782" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6762" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6755" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6388" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4840" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4827" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4721" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4579" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7209" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7200" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6974" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6954" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6947" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6573" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5010" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4997" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4891" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4749" />
         <source>Error</source>
         <translation>오류</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4579" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4749" />
         <source>Failed to import config</source>
         <translation>설정 가져오기에 실패했습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4716" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4886" />
         <source>Configuration saved successfully to %s</source>
         <translation>설정이 %s에 성공적으로 저장되었습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4728" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4898" />
         <source>Training in Progress</source>
         <translation>훈련 진행 중</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4729" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4899" />
         <source>Training is currently in progress. Please stop the training first if you need to reconfigure.</source>
         <translation>현재 훈련이 진행 중입니다. 설정을 다시 하려면 먼저 훈련을 중지하세요.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4750" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4920" />
         <source>Custom training</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4751" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4921" />
         <source>Please enter a training command.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4768" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4938" />
         <source>Existing Model Detected</source>
         <translation type="unfinished">기존 모델이 감지되었습니다</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4769" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4939" />
         <source>A trained model already exists at this location.
 
 Do you want to:
@@ -11466,72 +11678,72 @@ No - Continue to retrain (will overwrite)</source>
 아니요 - 재학습 계속하기(덮어씀)</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7073" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6092" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4797" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7310" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6270" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4967" />
         <source>Directory Exists</source>
         <translation>디렉터리가 이미 존재합니다</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4798" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4968" />
         <source>Project directory already exists! Do you want to overwrite it?
 If not, please manually modify the `Name` field value.</source>
         <translation>프로젝트 디렉터리가 이미 존재합니다. 덮어쓰시겠습니까?
 그렇지 않다면 `Name` 필드 값을 직접 수정하세요.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4828" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4998" />
         <source>Please select a task type first</source>
         <translation>먼저 작업 유형을 선택하세요.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4841" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5011" />
         <source>Please select a valid pose configuration file for pose detection tasks</source>
         <translation>포즈 감지 작업에 사용할 올바른 포즈 설정 파일을 선택하세요.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4850" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5020" />
         <source>Reset Training</source>
         <translation>훈련 초기화</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4851" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5021" />
         <source>Training traces detected. Do you want to reset the training tab?</source>
         <translation>훈련 기록이 감지되었습니다. 훈련 탭을 초기화하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4873" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5043" />
         <source>Save Config</source>
         <translation>설정 저장</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5885" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4878" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6063" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5048" />
         <source>Previous</source>
         <translation>이전</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7158" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5382" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5147" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5099" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5094" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5088" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7397" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5560" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5317" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5269" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5264" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5258" />
         <source>No image</source>
         <translation>이미지 없음</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5121" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5291" />
         <source>Training…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5231" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5401" />
         <source>Connection Lost</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5232" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5402" />
         <source>Lost contact with the training monitor.
 The training job is still running.
 
@@ -11539,314 +11751,320 @@ Re-open MyTrain and click Reattach Job to continue.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5247" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5417" />
         <source>Training stopped by user</source>
         <translation type="unfinished">사용자가 훈련을 중지했습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5297" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5475" />
         <source>Training Status</source>
         <translation>훈련 상태</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5300" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5478" />
         <source>Ready to train</source>
         <translation>훈련 준비 완료</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5305" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5483" />
         <source>Progress:</source>
         <translation>진행률:</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5319" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5497" />
         <source>Clear Logs</source>
         <translation>로그 지우기</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5320" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5498" />
         <source>Are you sure you want to clear all training logs?</source>
         <translation>모든 훈련 로그를 지우시겠습니까?</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5336" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5514" />
         <source>Training Logs</source>
         <translation>훈련 로그</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5351" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5529" />
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5355" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5533" />
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5363" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5541" />
         <source>Training Images</source>
         <translation>훈련 이미지</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5472" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5466" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5650" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5644" />
         <source>Info</source>
         <translation>정보</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5473" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5651" />
         <source>No training directory available</source>
         <translation>사용할 수 있는 훈련 디렉터리가 없습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5479" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5657" />
         <source>Confirm Stop</source>
         <translation>중지 확인</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5480" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5658" />
         <source>Are you sure you want to stop the training?</source>
         <translation>훈련을 중지하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5488" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5666" />
         <source>Stopping training...</source>
         <translation>훈련 중지 중...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5490" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5668" />
         <source>Cancel to stop training</source>
         <translation>취소를 눌러 훈련을 중지하세요.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5554" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5732" />
         <source>Uploaded local model to %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5641" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5819" />
         <source>Custom command is empty</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5643" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5821" />
         <source>Resolving training paths...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5675" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5853" />
         <source>Interpreter: using YOLO CLI from this env (not system yolo on PATH): %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5688" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5866" />
         <source>Remote: %s is first on PATH so 'yolo' resolves inside this env.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5697" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5875" />
         <source>Ignored local execution directory for remote training: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5706" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5884" />
         <source>Effective model: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5707" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5885" />
         <source>Effective data: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5709" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5887" />
         <source>Effective device (Basic Settings): %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5712" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5890" />
         <source>Basic fields (model, data, project, name, device) in the command are replaced by Config values.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5717" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5895" />
         <source>Resolved command: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5772" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5950" />
         <source>Preparing training...</source>
         <translation type="unfinished">훈련 준비 중...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5776" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5954" />
         <source>Training Python: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5787" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5965" />
         <source>Remote Python: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5826" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5815" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6004" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5993" />
         <source>Training Error</source>
         <translation type="unfinished">훈련 오류</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5858" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6036" />
         <source>TensorBoard</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5859" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6037" />
         <source>TensorBoard URL is not available yet.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5870" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6048" />
         <source>Open Directory</source>
         <translation type="unfinished">디렉터리 열기</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5874" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6052" />
         <source>Open TensorBoard</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5880" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6058" />
         <source>Stop Training</source>
         <translation type="unfinished">훈련 중지</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5892" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6070" />
         <source>Start Training</source>
         <translation>훈련 시작</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5898" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6076" />
         <source>Export ONNX</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6472" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5903" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6659" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6081" />
         <source>Download Folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5908" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6086" />
         <source>Infer</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5913" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6091" />
         <source>Batch Infer</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7053" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5919" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7290" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6097" />
         <source>Download Batch Results</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5953" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6131" />
         <source>Export started...</source>
         <translation type="unfinished">내보내기를 시작했습니다...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6202" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5965" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6382" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6143" />
         <source>Export Successful</source>
         <translation>내보내기 성공</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6464" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6416" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6196" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5974" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6651" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6601" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6376" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6152" />
         <source>Export Error</source>
         <translation>내보내기 오류</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6057" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6235" />
         <source>Local Copy Found</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6082" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6260" />
         <source>Select folder to save the training run</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6161" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6339" />
         <source>Busy</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6162" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6340" />
         <source>Another job is still running (export / infer / batch infer / download). Please wait for it to finish.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6212" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6392" />
         <source>Infer Failed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6222" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6402" />
         <source>Infer Complete</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6235" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6415" />
         <source>Batch Infer Failed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6249" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6429" />
         <source>Batch Infer Complete</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7127" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7101" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7087" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6489" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6482" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6320" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6260" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7364" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7338" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7324" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6676" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6669" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6505" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6440" />
         <source>Download Failed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6505" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6348" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6331" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6269" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6692" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6533" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6516" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6449" />
         <source>Saved</source>
         <translation type="unfinished">저장됨</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6281" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6450" />
+        <source>Batch labels folder saved to:
+{payload}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6466" />
         <source>Free Inference Failed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6295" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6479" />
         <source>Inference complete ({kind}). Use Download Images + Labels to export.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6305" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6490" />
         <source>Free Inference Complete</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6306" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6491" />
         <source>Inference finished.
 
 Labels:
@@ -11859,80 +12077,97 @@ Click “Download Images + Labels” to save both (original video is not include
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6499" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6337" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6686" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6522" />
         <source>Save Failed</source>
         <translation type="unfinished">저장에 실패했습니다</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6389" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6574" />
         <source>No training project available for export</source>
         <translation>내보낼 훈련 프로젝트가 없습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6417" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6602" />
         <source>Remote SSH is not connected; reconnect to export.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6444" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6629" />
         <source>Model Not Found</source>
         <translation type="unfinished">모델을 찾을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6453" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6630" />
+        <source>Model weights not found at: {weights_path}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6640" />
         <source>Export Python: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6473" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6660" />
         <source>Local training results are already on disk. Use Open Directory to browse them.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7102" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6483" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7339" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6670" />
         <source>Remote SSH is not connected; reconnect to download.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6490" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6677" />
         <source>No remote training folder available.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6756" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6693" />
+        <source>Training folder saved to:
+{local_run}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6948" />
         <source>No training project available for inference.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6763" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6955" />
         <source>Dataset data.yaml path is unknown; cannot find all.txt.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6783" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6975" />
         <source>Remote SSH is not connected; reconnect to infer.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6964" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7201" />
         <source>No training project available for batch inference.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6973" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7210" />
         <source>Remote SSH is not connected; reconnect to batch infer.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7054" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7291" />
         <source>No batch inference results yet. Run “Batch Infer” first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7063" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7300" />
         <source>Select folder to save batch labels</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7365" />
+        <source>Labels folder not found:
+{labels_arg}</source>
         <translation type="unfinished" />
     </message>
 </context><context>
@@ -12073,6 +12308,38 @@ Continue?</source>
 3. 일치하는 파일에 새 레이블 추가
 
 계속하시겠습니까?</translation>
+    </message>
+</context><context>
+    <name>OpenInferProjectDialog</name>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="552" />
+        <source>Open Inference Project</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="561" />
+        <source>Select a free-inference project to view its images and detection results.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="580" />
+        <source>Cancel</source>
+        <translation type="unfinished">취소</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="582" />
+        <source>Open</source>
+        <translation type="unfinished">파일 열기</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="593" />
+        <source>Open Project</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="594" />
+        <source>Please select a project.</source>
+        <translation type="unfinished" />
     </message>
 </context><context>
     <name>OverviewDialog</name>
@@ -13839,87 +14106,97 @@ The main application remains available.</source>
 </context><context>
     <name>PredictParamsWidget</name>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="56" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="93" />
         <source>Predict parameters</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="66" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="110" />
         <source>Confidence threshold; higher = fewer boxes.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="68" />
-        <source>conf:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="75" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="119" />
         <source>NMS IoU threshold.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="76" />
-        <source>iou:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="81" />
-        <source>max_det:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="85" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="129" />
         <source>All classes if empty, e.g. 0 or 0,1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="87" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="137" />
+        <source>conf:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="140" />
+        <source>iou:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="143" />
+        <source>max_det:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="148" />
         <source>classes:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="89" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="153" />
         <source>agnostic_nms</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="91" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="155" />
         <source>When enabled, NMS ignores class ids.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="99" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="157" />
+        <source>rect</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="159" />
+        <source>Rectangular inference: pad each image to a rectangle close to its aspect ratio instead of a square.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="168" />
         <source>save</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="100" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="169" />
         <source>save_txt</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="101" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="170" />
         <source>save_conf</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="102" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="171" />
         <source>save_crop</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="111" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="190" />
         <source>Output:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="115" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="200" />
         <source>Custom predict CLI (optional)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="118" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\predict_params_widget.py" line="204" />
         <source>Extra or overriding arguments, space-separated, e.g. conf=0.3 iou=0.5 classes=0 save_txt=True</source>
         <translation type="unfinished" />
     </message>
@@ -14173,70 +14450,70 @@ The main application remains available.</source>
 </context><context>
     <name>RemoteDirBrowserDialog</name>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="456" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="458" />
         <source>Remote directory</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="472" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="474" />
         <source>Up</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="476" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="478" />
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="479" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="481" />
         <source>Select</source>
         <translation>선택</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="535" />
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="495" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="537" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="497" />
         <source>parent</source>
         <translation type="unfinished" />
     </message>
 </context><context>
     <name>RemotePredictDialog</name>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="229" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="231" />
         <source>Remote Infer</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="242" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="244" />
         <source>Run YOLO predict on the full dataset (all.txt). Only YOLO-format txt labels are saved under the training folder (no annotated images).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="261" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="263" />
         <source>Weights:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="268" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="270" />
         <source>Source (all.txt):</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="275" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="277" />
         <source>Labels output:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="278" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="280" />
         <source>Image size:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="288" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="290" />
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="291" />
+        <location filename="..\..\views\training\widgets\mytrain_widgets\custom_dialogs.py" line="293" />
         <source>Start Infer</source>
         <translation type="unfinished" />
     </message>

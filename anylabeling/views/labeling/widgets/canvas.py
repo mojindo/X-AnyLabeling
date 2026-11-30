@@ -13,6 +13,10 @@ from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QWheelEvent
 
 from anylabeling.services.auto_labeling.types import AutoLabelingMode
+from anylabeling.views.labeling.advanced.ops.instance_mask import (
+    mask_painting_enabled,
+    should_draw_shape_mask,
+)
 from anylabeling.views.labeling.utils.colormap import label_colormap
 from anylabeling.views.labeling.utils.theme import get_theme
 
@@ -4818,38 +4822,9 @@ class Canvas(
                 p.drawPolygon(arrow_points)
 
         # Draw shape masks
-        if self.show_masks:
+        if mask_painting_enabled(self):
             for shape in self.shapes:
-                if not shape.visible:
-                    continue
-                # Shapes under live brush editing render their own overlay.
-                if getattr(shape, "_brush_using_mask", False):
-                    continue
-                if shape.shape_type not in [
-                    "polygon",
-                    "rectangle",
-                    "rotation",
-                    "quadrilateral",
-                    "circle",
-                ]:
-                    continue
-                if shape.shape_type == "polygon" and len(shape.points) < 3:
-                    continue
-                if shape.shape_type == "rectangle" and len(shape.points) < 2:
-                    continue
-                if shape.shape_type == "rotation" and len(shape.points) < 2:
-                    continue
-                if (
-                    shape.shape_type == "quadrilateral"
-                    and len(shape.points) < 4
-                ):
-                    continue
-                if shape.shape_type == "circle" and len(shape.points) < 2:
-                    continue
-                if not (
-                    (shape.selected or not self._hide_backround)
-                    and self.is_visible(shape)
-                ):
+                if not should_draw_shape_mask(shape, self):
                     continue
 
                 mask_path = QtGui.QPainterPath()

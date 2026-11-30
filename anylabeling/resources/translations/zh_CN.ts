@@ -1270,99 +1270,99 @@ Example: person.car.bicycle</source>
 </context><context>
     <name>Canvas</name>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="283" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="287" />
         <source>Loading...</source>
         <translation>加载中...</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1692" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1696" />
         <source>Auto Labeling</source>
         <translation>自动标注</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1695" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1699" />
         <source>Magic Wand</source>
         <translation>魔术棒</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1696" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1700" />
         <source>Drawing</source>
         <translation>绘制</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1698" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1702" />
         <source>Editing</source>
         <translation>编辑</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1700" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1704" />
         <source>Unknown</source>
         <translation>未知</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1784" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1788" />
         <source>Click &amp; drag to erase points of shape '%s'</source>
         <translation>点击并拖动以擦除对象 '%s' 的顶点</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1989" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1993" />
         <source>Click or drag to rotate shape '%s'</source>
         <translation>单击或拖动以旋转对象“%s”</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2581" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2585" />
         <source>Click &amp; drag to adjust cuboid depth of shape '%s'</source>
         <translation>点击并拖动以调整对象：'%s' 的长方体深度</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2588" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2592" />
         <source>Click &amp; drag to adjust rear edge of cuboid shape '%s'</source>
         <translation>点击并拖动以调整长方体对象：'%s' 的后边缘</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2665" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2595" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2669" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2599" />
         <source>Click &amp; drag to move point of shape '%s'</source>
         <translation>点击并拖动以移动对象顶点：'%s'</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2725" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2613" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2729" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2617" />
         <source>Click &amp; drag to move shape '%s'</source>
         <translation>点击并拖动以移动对象：'%s'</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2633" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2637" />
         <source>Click &amp; drag to adjust cuboid %s face of shape '%s'</source>
         <translation>点击并拖动以调整长方体 %s 面（对象：'%s'）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2687" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2691" />
         <source>Click to create point of shape '%s'</source>
         <translation>点击以创建对象“%s”的顶点</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2717" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2721" />
         <source>Locked shape '%s'</source>
         <translation>对象“%s”已锁定</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2720" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2724" />
         <source>Click &amp; drag to move shape '%s %s'</source>
         <translation>点击并拖动以移动图形“%s %s”</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3824" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3828" />
         <source>Group %s · %d shapes</source>
         <translation>群组 %s · %d 个对象</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3826" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3830" />
         <source>Locked %s</source>
         <translation>已锁定：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3828" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3832" />
         <source>Click &amp; drag to move %s</source>
         <translation>单击并拖拽以移动 %s</translation>
     </message>
@@ -3108,15 +3108,14 @@ pip install "x-anylabeling-cvhub[advance]"</translation>
 </context><context>
     <name>DatasetDedupDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="665" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="657" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="635" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="659" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="651" />
         <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="629" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="597" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="522" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="502" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="494" />
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="487" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="623" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="591" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="516" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="496" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="488" />
         <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="128" />
         <source>Dataset Dedup</source>
         <translation>数据集去重</translation>
@@ -3127,7 +3126,7 @@ pip install "x-anylabeling-cvhub[advance]"</translation>
         <translation>扫描当前已打开文件夹中的图片。每个重复组保留勾选的图片，删除其余图片及其 JSON 标注。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="387" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="388" />
         <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="159" />
         <source>Collapse settings</source>
         <translation>收起参数</translation>
@@ -3309,278 +3308,331 @@ pip install "x-anylabeling-cvhub[advance]"</translation>
         <translation>标签来自标签管理器。全部不勾选时仅按场景变化与画质去重；勾选的类别参与实例判定。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="344" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="345" />
         <source>Select All</source>
         <translation>全选</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="346" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="347" />
         <source>Deselect All</source>
         <translation>全不选</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="357" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="358" />
         <source>Scan</source>
         <translation>扫描</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="360" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="361" />
         <source>Default dedup</source>
         <translation>默认去重</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="363" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="364" />
         <source>Confirm reviewed dedup</source>
         <translation>确认审核去重</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="372" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="373" />
         <source>No scan yet.</source>
         <translation>尚未扫描。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="387" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="388" />
         <source>Expand settings</source>
         <translation>展开参数</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="470" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="471" />
         <source>No labels in Label Manager.</source>
         <translation>标签管理器中没有标签。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="488" />
-        <source>Select at least one label.</source>
-        <translation>请至少选择一个标签。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="495" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="489" />
         <source>Open a folder with at least two images first.</source>
         <translation>请先打开至少包含两张图片的文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="503" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="497" />
         <source>Scanning…</source>
         <translation>正在扫描…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="531" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="525" />
         <source>Images: {images}. Exact groups: {exact}. Candidates: {candidates}. Scene matches: {scene}. Small camera motion: {view}. Same instance: {instance}. Both without boxes (passed instance): {nobox}. Groups to review: {groups}.</source>
         <translation>图片：{images}。精确重复组：{exact}。候选对：{candidates}。场景匹配：{scene}。相机运动很小：{view}。实例相同：{instance}。双方无框而通过实例门控的对：{nobox}。待审核组：{groups}。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="561" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="555" />
         <source>No duplicate groups with 2 or more images.</source>
         <translation>没有数量不少于 2 的重复组。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="565" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="559" />
         <source>Group {index} ({count})</source>
         <translation>第 {index} 组（{count} 张）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="598" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="592" />
         <source>Each group must keep at least one checked image.</source>
         <translation>每一组至少要勾选一张保留的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="630" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="624" />
         <source>Nothing to delete.</source>
         <translation>没有需要删除的文件。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="636" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="630" />
         <source>Delete {count} image(s) and their annotation files? This cannot be undone.</source>
         <translation>删除 {count} 张图片及其标注文件？此操作无法撤销。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="658" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="652" />
         <source>Deleted {count}. Some files could not be removed:
 {errors}</source>
         <translation>已删除 {count} 张。部分文件删除失败：
 {errors}</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="666" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="660" />
         <source>Deleted {count} image(s).</source>
         <translation>已删除 {count} 张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="672" />
+        <location filename="..\..\views\labeling\advanced\dedup\dialog.py" line="666" />
         <source>Dedup finished. Scan again if the folder changed.</source>
         <translation>去重已完成。若文件夹有变化，请重新扫描。</translation>
     </message>
 </context><context>
     <name>DatasetFilterDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="489" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="480" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="419" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="409" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="391" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="376" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="366" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="354" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="343" />
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="595" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="581" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="521" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="508" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="471" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="456" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="446" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="432" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="421" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="110" />
         <source>Dataset Filter</source>
         <translation>数据筛选</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="120" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="129" />
         <source>OR within each group. Category and suspect groups use AND with each other; per-shape suspect types (excluding Normal) need one shape matching both. Normal means no suspect marks on the image. Strict empty is OR with all other selected groups.</source>
         <translation>组内为“或”。类别与疑是组彼此为“与”；误报/漏报/误标/漏标与类别组合时须同一框；“正常”为整图无疑似标记。严格空图与所勾选的其他条件为“或”（并集）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="130" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="139" />
         <source>Category labels (normal annotations)</source>
         <translation>类别标签（普通标注）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="134" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="143" />
         <source>Search:</source>
         <translation>搜索：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="137" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="146" />
         <source>Fuzzy filter labels…</source>
         <translation>模糊筛选标签…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="153" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="162" />
         <source>Select All</source>
         <translation>全选</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="156" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="165" />
         <source>Clear</source>
         <translation>清除</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="159" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="168" />
         <source>Refresh Labels</source>
         <translation>刷新标签</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="169" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="178" />
         <source>Suspect attributes</source>
         <translation>疑是属性</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="173" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="182" />
         <source>Normal (no suspect marks on image)</source>
         <translation>正常（整图无疑似标记）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="174" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="183" />
         <source>Suspect false alarm</source>
         <translation>疑是误报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="175" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="184" />
         <source>Suspect missed detection</source>
         <translation>疑是漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="176" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="185" />
         <source>Suspect false label</source>
         <translation>疑是误标</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="177" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="186" />
         <source>Suspect missed label</source>
         <translation>疑是漏标</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="185" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="194" />
         <source>Empty images</source>
         <translation>空图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="188" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="197" />
         <source>Include strict empty images only</source>
         <translation>仅包含严格空图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="191" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="200" />
         <source>Empty means no normal annotation and no suspect-tagged shapes on the image (ignore JSON with only suspect marks).</source>
         <translation>空图指既无普通标注、也没有任何疑是标记的框（仅有疑是标记的 JSON 不算空图）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="200" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="209" />
         <source>Output folder:</source>
         <translation>输出目录:</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="203" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="212" />
         <source>Select a folder to copy/move files into</source>
         <translation>选择复制/移动的目标文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="207" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="216" />
         <source>Browse…</source>
         <translation>浏览…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="215" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="224" />
         <source>Mode:</source>
         <translation>模式：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="216" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="225" />
         <source>Copy</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="217" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="226" />
         <source>Move</source>
         <translation>移动</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="227" />
         <source>Delete</source>
         <translation>删除</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="229" />
         <source>Delete the matched images and their annotation files. No output folder is used.</source>
         <translation>删除匹配到的图片及其标注文件。不使用输出目录。</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="254" />
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="257" />
+        <source>Run</source>
+        <translation>运行</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="307" />
+        <source>Loaded %d label(s) from %d image(s).</source>
+        <translation>已加载 %d 个标签（来自 %d 张图像）。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="372" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="366" />
         <source>(none)</source>
         <translation>（无）</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="373" />
         <source>Yes</source>
         <translation>是</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="373" />
         <source>No</source>
         <translation>否</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="376" />
         <source>Category labels: %s</source>
         <translation>类别标签：%s</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="377" />
         <source>Suspect attributes: %s</source>
         <translation>疑是属性：%s</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="378" />
         <source>Strict empty images: %s</source>
         <translation>严格空图：%s</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="392" />
         <source>Matched positions: unknown.</source>
         <translation>匹配位置：未知。</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="398" />
         <source>Matched positions: %d-%d (continuous, %d selected).</source>
         <translation>匹配位置：%d-%d（连续，选中 %d 张）。</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="401" />
         <source>Matched positions: %d-%d (%d selected, not continuous).</source>
         <translation>匹配位置：%d-%d（选中 %d 张，不连续）。</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="408" />
+        <source>Select output folder</source>
+        <translation>选择输出文件夹</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="422" />
+        <source>No images loaded.</source>
+        <translation>未加载图片。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="433" />
+        <source>Select at least one category label, suspect attribute, or strict empty images.</source>
+        <translation>请至少选择一个类别标签、疑是属性，或勾选严格空图。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="447" />
+        <source>Please select an output folder.</source>
+        <translation>请选择输出目录。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="457" />
+        <source>Cannot create output folder: %s</source>
+        <translation>无法创建输出目录：%s</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="472" />
+        <source>No matching images found.</source>
+        <translation>未找到匹配的图像。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="480" />
         <source>About to delete %d image(s) and %d annotation file(s).
 Opened set: %d image(s).
 %s
@@ -3597,56 +3649,7 @@ This cannot be undone. Continue?</source>
 此操作无法撤销。继续？</translation>
     </message>
     <message>
-        <source>Deleted</source>
-        <translation>已删除</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="233" />
-        <source>Close</source>
-        <translation>关闭</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="236" />
-        <source>Run</source>
-        <translation>运行</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="286" />
-        <source>Loaded %d label(s) from %d image(s).</source>
-        <translation>已加载 %d 个标签（来自 %d 张图像）。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="330" />
-        <source>Select output folder</source>
-        <translation>选择输出文件夹</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="344" />
-        <source>No images loaded.</source>
-        <translation>未加载图片。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="355" />
-        <source>Select at least one category label, suspect attribute, or strict empty images.</source>
-        <translation>请至少选择一个类别标签、疑是属性，或勾选严格空图。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="367" />
-        <source>Please select an output folder.</source>
-        <translation>请选择输出目录。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="377" />
-        <source>Cannot create output folder: %s</source>
-        <translation>无法创建输出目录：%s</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="392" />
-        <source>No matching images found.</source>
-        <translation>未找到匹配的图像。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="398" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="495" />
         <source>About to move %d image(s) (with annotation files when present) to:
 %s
 
@@ -3657,7 +3660,7 @@ Continue?</source>
 继续？</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="403" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="501" />
         <source>About to copy %d image(s) (with annotation files when present) to:
 %s
 
@@ -3668,47 +3671,52 @@ Continue?</source>
 继续？</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="420" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="522" />
         <source>Preparing…</source>
         <translation>准备中…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="421" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="523" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="451" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="553" />
         <source>Processing: %s</source>
         <translation>正在处理：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="481" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="582" />
         <source>Failed: %s</source>
         <translation>失败：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="485" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="587" />
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="589" />
         <source>Moved</source>
         <translation>已移动</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="485" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="591" />
         <source>Copied</source>
         <translation>已复制</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="486" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="592" />
         <source>%s %d image(s).</source>
         <translation>%s %d 张图像。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="488" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="594" />
         <source>Failed: %d.</source>
         <translation>失败：%d。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="555" />
+        <location filename="..\..\views\labeling\advanced\ops\dataset_filter_dialog.py" line="661" />
         <source>No images left in the opened folder.</source>
         <translation>已打开文件夹中已无图片。</translation>
     </message>
@@ -6368,6 +6376,64 @@ Original images backed up to:
         <translation>{current}/{total} · {name} · {mode}</translation>
     </message>
 </context><context>
+    <name>InstanceOcclusionDialog</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="37" />
+        <source>Instance Occlusion</source>
+        <translation>实例遮挡</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="62" />
+        <source>Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.</source>
+        <translation>选择一个或多个实例标签。仅勾选的标签在画布上显示半透明掩码（与「视图 → 显示掩码」相同）；未勾选的标签不显示掩码。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="72" />
+        <source>Search:</source>
+        <translation type="unfinished">搜索：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="75" />
+        <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
+        <translation type="unfinished">模糊筛选标签（如 car、c a r、red car）…</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
+        <source>Select All</source>
+        <translation type="unfinished">全选</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="95" />
+        <source>Clear</source>
+        <translation type="unfinished">清除</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="98" />
+        <source>Refresh Labels</source>
+        <translation type="unfinished">刷新标签</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="101" />
+        <source>Reload labels from the open dataset.</source>
+        <translation>从当前打开的数据集重新加载标签。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="110" />
+        <source>Select at least one label.</source>
+        <translation type="unfinished">请至少选择一个标签。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="136" />
+        <source>{label} ({count})</source>
+        <translation>{label}（{count}）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="220" />
+        <source>{count} label(s) showing masks.</source>
+        <translation>已为 {count} 个标签显示掩码。</translation>
+    </message>
+</context><context>
     <name>LabelDedupDialog</name>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\label_dedup_dialog.py" line="338" />
@@ -6601,196 +6667,187 @@ Original images backed up to:
 </context><context>
     <name>LabelJumpDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="481" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="457" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="439" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="425" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="418" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="371" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="350" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="338" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="44" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="510" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="486" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="468" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="454" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="447" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="381" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="369" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="46" />
         <source>Jump by Labels</source>
         <translation>按标签跳转</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="100" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="105" />
         <source>Select one or more labels or empty images. Next / Previous jumps to an image that matches any selected item.</source>
         <translation>选择一个或多个标签，或勾选空图。上一张/下一张会跳到符合任一选中项的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="109" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="114" />
         <source>Search:</source>
         <translation>搜索：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="112" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="117" />
         <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
         <translation>模糊筛选标签（如 car、c a r、red car）…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="128" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="133" />
         <source>Select All</source>
         <translation>全选</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="131" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="136" />
         <source>Clear</source>
         <translation>清除</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="134" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="139" />
         <source>Refresh Labels</source>
         <translation>刷新标签</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="137" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="142" />
         <source>Reload labels from the dataset and jump the main view to the first image.</source>
         <translation>从数据集重新加载标签，并将主视图跳到第一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="150" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="155" />
         <source>Previous</source>
         <translation>上一张</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="153" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="158" />
         <source>Next</source>
         <translation>下一步</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="161" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="166" />
         <source>Copy to:</source>
         <translation>复制到：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="164" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="169" />
         <source>Output folder for copied image and label…</source>
         <translation>复制图片与标注的输出文件夹…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="175" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="180" />
         <source>Browse…</source>
         <translation>浏览…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="183" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="188" />
         <source>Copy Current</source>
         <translation>复制当前项</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="186" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="191" />
         <source>Copy the current image and its annotation JSON to the selected output folder.</source>
         <translation>将当前图片及其标注 JSON 复制到所选输出文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="196" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="201" />
         <source>Select at least one label.</source>
         <translation>请至少选择一个标签。</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="229" />
         <source>Empty image ({count})</source>
         <translation>空图（{count}）</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="243" />
         <source>No normal annotation labels. Suspect or model-eval marks are ignored.</source>
         <translation>无正常标注标签；疑是标记或模型评测标记不计入。</translation>
     </message>
     <message>
-        <source>Empty image</source>
-        <translation>空图</translation>
-    </message>
-    <message>
-        <source>Please select at least one label or empty images.</source>
-        <translation>请至少选择一个标签或空图。</translation>
-    </message>
-    <message>
-        <source>No later image matches the selection.</source>
-        <translation>后面没有符合当前选择的图片。</translation>
-    </message>
-    <message>
-        <source>No earlier image matches the selection.</source>
-        <translation>前面没有符合当前选择的图片。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="246" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="273" />
         <source>Loaded {n} label(s), showing {m}. Relocated to the first image.</source>
         <translation>已加载 {n} 个标签，显示 {m} 个。已定位到第一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="276" />
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="252" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="279" />
         <source>Loaded {n} label(s), showing {m}. Select at least one.</source>
         <translation>已加载 {n} 个标签，显示 {m} 个。请至少选择一个。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="270" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="292" />
+        <source>Empty image</source>
+        <translation>空图</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="301" />
         <source>Filter “{q}”: {m}/{n} label(s).</source>
         <translation>筛选「{q}」：{m}/{n} 个标签。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="339" />
-        <source>Please select at least one label.</source>
-        <translation>请至少选择一个标签。</translation>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="370" />
+        <source>Please select at least one label or empty images.</source>
+        <translation>请至少选择一个标签或空图。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="351" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="382" />
         <source>Please open an image folder first.</source>
         <translation>请先打开图片文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="364" />
-        <source>No later image contains the selected label(s).</source>
-        <translation>后面没有包含所选标签的图片。</translation>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="395" />
+        <source>No later image matches the selection.</source>
+        <translation>后面没有符合当前选择的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="366" />
-        <source>No earlier image contains the selected label(s).</source>
-        <translation>前面没有包含所选标签的图片。</translation>
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="397" />
+        <source>No earlier image matches the selection.</source>
+        <translation>前面没有符合当前选择的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="387" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="416" />
         <source>Jumped to: {name}</source>
         <translation>已跳转到：{name}</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="403" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="432" />
         <source>Select Copy Output Folder</source>
         <translation>选择复制输出文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="419" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="448" />
         <source>Please select an output folder first.</source>
         <translation>请先选择输出文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="426" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="455" />
         <source>Output folder does not exist:
 {path}</source>
         <translation>输出文件夹不存在：
 {path}</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="440" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="469" />
         <source>No current image to copy.</source>
         <translation>没有可复制的当前图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="458" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="487" />
         <source>Failed to save current annotations before copy:
 {err}</source>
         <translation>复制前保存当前标注失败：
 {err}</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="482" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="511" />
         <source>Copy failed:
 {err}</source>
         <translation>复制失败：
 {err}</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="487" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="516" />
         <source>Copied image and label to:
 {dir}
 • {img}
@@ -6801,7 +6858,7 @@ Original images backed up to:
 • {label}</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="491" />
+        <location filename="..\..\views\labeling\advanced\ops\label_jump_dialog.py" line="520" />
         <source>Copied image to:
 {dir}
 • {img}
@@ -9184,214 +9241,230 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>对象文本描述</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="227" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="124" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="113" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="249" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="127" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="116" />
         <source>Dataset Statistics</source>
         <translation>数据集统计</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="169" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="154" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="114" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="172" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="157" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="117" />
         <source>No images loaded.</source>
         <translation>未加载图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="125" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="128" />
         <source>Failed to open dialog: %s</source>
         <translation>无法打开对话框：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="199" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="136" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="221" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="204" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="139" />
         <source>Please open an image folder first.</source>
         <translation>请先打开图片文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="145" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="148" />
         <source>Failed to open: %s</source>
         <translation>无法打开：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="153" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="156" />
         <source>Annotation Compare</source>
         <translation>标注比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="168" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="171" />
         <source>Model Evaluation</source>
         <translation>模型评测</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="183" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="186" />
         <source>Clear Compare Results</source>
         <translation>清除比对结果</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="184" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="187" />
         <source>Please load an image folder before proceeding!</source>
         <translation>请先加载图片文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="198" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="203" />
+        <source>Instance Occlusion</source>
+        <translation>实例遮挡</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="220" />
         <source>Jump by Labels</source>
         <translation>按标签跳转</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="229" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
         <source>Batch image quality metrics and annotation distribution</source>
         <translation>批量图像质量指标与标注分布统计</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="232" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="254" />
         <source>Dataset Split…</source>
         <translation>数据集划分…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="242" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="264" />
         <source>Write train/val/test/all.txt lists by ratio</source>
         <translation>按权重比例生成 train/val/test/all.txt 列表</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="245" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="267" />
         <source>Batch Annotation Check</source>
         <translation>批量标注检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="247" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
         <source>Build/browse crop cache and highlight annotations (batch QA)</source>
         <translation>构建/浏览裁图缓存并高亮标注（批量质检）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="254" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="276" />
         <source>Label Deduplication…</source>
         <translation>标注去重…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="263" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="285" />
         <source>Remove same-class high-IoU duplicate boxes</source>
         <translation>移除同类高 IoU 重复框</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="266" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="288" />
         <source>Dataset Rename…</source>
         <translation>数据集批量重命名…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="275" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="297" />
         <source>Batch-rename images and sync JSON / imagePath</source>
         <translation>批量重命名图片并同步 JSON / imagePath</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="278" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="300" />
         <source>Annotation Compare…</source>
         <translation>标注比对…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="280" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
         <source>Compare GT JSON with YOLO predictions</source>
         <translation>将 GT JSON 与 YOLO 预测结果比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="283" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="305" />
         <source>Model Evaluation…</source>
         <translation>模型评测…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="285" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
         <source>Mark false negatives / false positives vs GT</source>
         <translation>相对 GT 标记误报与漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="288" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="310" />
         <source>Clear Compare Results…</source>
         <translation>清除比对/评测结果…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="290" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
         <source>Clear annotation-compare and model-eval marks</source>
         <translation>清除标注比对与模型评测标记</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="293" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="315" />
         <source>Sticker</source>
         <translation>素材自动贴图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="295" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
         <source>Auto overlay materials to address insufficient samples</source>
         <translation>自动贴图以缓解样本不足</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="298" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="320" />
         <source>Dataset Desensitization</source>
         <translation>数据脱敏</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="300" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
         <source>Pixelate masked regions on the current image for dataset privacy</source>
         <translation>对当前图像蒙版区域打马赛克以保护隐私</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="305" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="327" />
         <source>Annotation Filter…</source>
         <translation>标注过滤…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="336" />
         <source>Move images/JSON by bounding-box size thresholds</source>
         <translation>按包围盒尺寸阈值移动图片/JSON</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="339" />
         <source>Dataset Filter…</source>
         <translation>数据筛选…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="326" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="348" />
         <source>Copy or move images/JSON by selected labels or empty annotations</source>
         <translation>按所选标签或空标注复制/移动图片与 JSON</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="331" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="353" />
         <source>Dataset Dedup…</source>
         <translation>数据集去重…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="340" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="362" />
         <source>Find near-duplicate images in the open folder and delete extras</source>
         <translation>在当前打开的文件夹中查找近重复图片并删除多余项</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="346" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="368" />
         <source>Refined Matting…</source>
         <translation>精细抠图…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="355" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="377" />
         <source>Export RGBA crops via RMBG: fine (crop then refine) or fast (full image then crop)</source>
         <translation>用 RMBG 导出 RGBA 素材：精细（先裁后抠）或快速（全图抠图再裁）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="361" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="383" />
         <source>Image Augmentation…</source>
         <translation>数据增强…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="370" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="392" />
         <source>Apply one photometric augmentation per image and save images with JSON</source>
         <translation>每张原图只做一种图像增强，并保存增强后的图片和标注</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="376" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="398" />
         <source>Jump by Labels…</source>
         <translation>按标签跳转…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="378" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
         <source>Select labels and jump to previous/next image containing any of them</source>
         <translation>选择标签并跳到包含任一类别的上一张/下一张图片</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="405" />
+        <source>Instance Occlusion…</source>
+        <translation>实例遮挡…</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="407" />
+        <source>Show semi-transparent masks only for selected instance labels</source>
+        <translation>仅为选中的实例标签显示半透明掩码</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\utils\export.py" line="116" />
@@ -10273,205 +10346,205 @@ Failed: %d</source>
 </context><context>
     <name>MyTrainDialog</name>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="305" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="311" />
         <source>Workspace:</source>
         <translation>工作区：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="318" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="307" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="324" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="313" />
         <source>Train</source>
         <translation>训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="564" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="557" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="319" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="308" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="580" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="573" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="325" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="314" />
         <source>Free Inference</source>
         <translation>自由推理</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="316" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="322" />
         <source>Data</source>
         <translation>数据</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="317" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="323" />
         <source>Config</source>
         <translation>配置</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="418" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="434" />
         <source>Local Python:
 {exe}</source>
         <translation>本地 Python：
 {exe}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="424" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="440" />
         <source>(no interpreter selected)</source>
         <translation>（未选择解释器）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="427" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="443" />
         <source>(python path not set)</source>
         <translation>（未设置 Python 路径）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="431" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="447" />
         <source>
 Last test: OK</source>
         <translation>
 上次测试：通过</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="433" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="449" />
         <source>
 Last test: failed — re-test on Data tab</source>
         <translation>
 上次测试：失败 — 请在数据页重新测试</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="434" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="450" />
         <source>Interpreter profile: {name}
 Python: {py}{extra}</source>
         <translation>解释器配置：{name}
 Python：{py}{extra}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="441" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="457" />
         <source>Remote: no SSH profile — configure on Data tab.</source>
         <translation>远程：未配置 SSH — 请在 数据页设置。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="452" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="468" />
         <source>SSH profile: {label}</source>
         <translation>SSH 配置：{label}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="453" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="469" />
         <source>Endpoint: {user}@{host}:{port}</source>
         <translation>连接：{user}@{host}:{port}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="460" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="476" />
         <source>Remote base: {path}</source>
         <translation>远程根目录：{path}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="475" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="491" />
         <source>Runtime: Conda env "{env}"</source>
         <translation>运行环境：Conda "{env}"</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="476" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="492" />
         <source>(not selected)</source>
         <translation>（未选择）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="480" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="496" />
         <source>Remote Python: {py}</source>
         <translation>远程 Python：{py}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="483" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="499" />
         <source>Runtime: SSH shell (python on remote PATH)</source>
         <translation>运行环境：SSH Shell（远程 PATH 上的 python）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="486" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="502" />
         <source>Connection: connected</source>
         <translation>连接状态：已连接</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="489" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="505" />
         <source>Connection: not connected — Test Connection on Data tab</source>
         <translation>连接状态：未连接 — 请在 数据页测试连接</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="495" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="511" />
         <source>Scanning weights…</source>
         <translation>正在扫描权重…</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3987" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="500" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4003" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="516" />
         <source>Remote</source>
         <translation>远程</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="511" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="527" />
         <source>Found {n} weight file(s).</source>
         <translation>找到 {n} 个权重文件。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="515" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="531" />
         <source>Scan Failed</source>
         <translation>扫描失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="558" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="574" />
         <source>Please scan or upload a weight file first.</source>
         <translation>请先扫描或上传权重文件。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="565" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="581" />
         <source>Please select inference material.</source>
         <translation>请选择推理素材。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="723" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="721" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="739" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="737" />
         <source>Preparing material and running inference…</source>
         <translation>正在准备素材并运行推理…</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="738" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="754" />
         <source>Download</source>
         <translation>下载</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="739" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="755" />
         <source>No inference results available yet.</source>
         <translation>还没有可下载的推理结果。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="743" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="759" />
         <source>Select download folder</source>
         <translation>选择下载文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="756" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="772" />
         <source>Packaging images and labels…</source>
         <translation>正在打包图片和标签…</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="844" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="838" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="860" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="854" />
         <source>Cleanup</source>
         <translation>清理</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="839" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="855" />
         <source>Some deletions failed:
 </source>
         <translation>部分删除失败：
 </translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="845" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="861" />
         <source>Selected project(s) deleted.</source>
         <translation>所选项目已删除。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="900" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="889" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="916" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="905" />
         <source>Open Project</source>
         <translation>打开项目</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="890" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="906" />
         <source>This inference project is only on the server:
 {path}
 
@@ -10482,327 +10555,327 @@ Open it after the local result folder has been downloaded.</source>
 请在本机结果目录下载完成后再打开。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="901" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="917" />
         <source>No result images were found in:
 {path}</source>
         <translation>这里没有找到结果图片：
 {path}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="948" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="964" />
         <source>Training window hidden; training continues in the background. Re-open via Train menu to show this window.</source>
         <translation>训练窗口已隐藏，训练在后台继续。可通过训练菜单重新打开此窗口。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="988" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1004" />
         <source>Export Running</source>
         <translation>正在导出</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="989" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1005" />
         <source>An export task is still running. Stop it and exit?</source>
         <translation>仍有导出任务在运行。停止并退出？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1075" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1091" />
         <source>Task Type:</source>
         <translation>任务类型：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1089" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1105" />
         <source>Training Mode</source>
         <translation>训练模式</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1093" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1109" />
         <source>Mode:</source>
         <translation>模式：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1108" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1124" />
         <source>Selected interpreter:</source>
         <translation>已选解释器：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1264" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1115" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1280" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1131" />
         <source>Test Environment</source>
         <translation>测试环境</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1121" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1137" />
         <source>Pick a Conda/venv python.exe for local training.</source>
         <translation>选择用于本地训练的 Conda/venv python.exe。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1126" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1142" />
         <source>Interpreter list:</source>
         <translation>解释器列表：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1844" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1391" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1287" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1130" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1860" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1407" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1303" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1146" />
         <source>Name</source>
         <translation>名称</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1131" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1147" />
         <source>Python path</source>
         <translation>Python 路径</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1151" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1167" />
         <source>Add Interpreter</source>
         <translation>添加解释器</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1312" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1153" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1328" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1169" />
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1161" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1177" />
         <source>Tip: choose Anaconda/Miniconda env python.exe (or Browse). App and training stay separate — like Remote, but on this PC.</source>
         <translation>提示：选择 Anaconda/Miniconda 环境的 python.exe（或浏览）。应用与训练相互独立，和远程模式一样，只是在本机。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1179" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1195" />
         <source>Selected server:</source>
         <translation>已选服务器：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1186" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1202" />
         <source>Test Connection</source>
         <translation>测试连接</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1188" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1204" />
         <source>Reattach Job</source>
         <translation>重新连接任务</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2029" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1195" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2045" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1211" />
         <source>Not connected</source>
         <translation>未连接</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2036" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1200" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2052" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1216" />
         <source>GPU: (connect to probe remote GPUs)</source>
         <translation>GPU：（连接后探测远程 GPU）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1206" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1222" />
         <source>Remote base directory:</source>
         <translation>远程基础目录：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1209" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1225" />
         <source>Optional. Empty uses ~/xanylabeling_datasets</source>
         <translation>可选。留空则使用 ~/xanylabeling_datasets</translation>
     </message>
     <message>
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4067" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4059" />
         <location filename="..\..\views\training\mytrain_dialog.py" line="4051" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4043" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4035" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3936" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1399" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1215" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3952" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1415" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1231" />
         <source>Browse</source>
         <translation>浏览</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1221" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1237" />
         <source>Remote runtime:</source>
         <translation>远程运行时：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1224" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1240" />
         <source>Shell (default)</source>
         <translation>Shell（默认）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1227" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1243" />
         <source>Conda environment</source>
         <translation>Conda 环境</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1242" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1258" />
         <source>Conda executable:</source>
         <translation>Conda 可执行文件：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1245" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1261" />
         <source>Optional, e.g. /home/user/miniconda3/bin/conda</source>
         <translation>可选，例如 /home/user/miniconda3/bin/conda</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1251" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1267" />
         <source>Scan Environments</source>
         <translation>扫描环境</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1257" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1273" />
         <source>Conda env:</source>
         <translation>Conda 环境：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1270" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1286" />
         <source>Conda mode runs training with the env's python (e.g. …/envs/yolo/bin/python). Shell mode keeps legacy remote python3/python.</source>
         <translation>Conda 模式使用该环境的 python 运行训练（例如 …/envs/yolo/bin/python）。Shell 模式仍使用远程的 python3/python。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1283" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1299" />
         <source>Server list:</source>
         <translation>服务器列表：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1288" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1304" />
         <source>IP</source>
         <translation>IP</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1289" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1305" />
         <source>Port</source>
         <translation>端口</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1290" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1306" />
         <source>Username</source>
         <translation>用户名</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1857" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1291" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1873" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1307" />
         <source>Password</source>
         <translation>密码</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1310" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1326" />
         <source>Add Server</source>
         <translation>添加服务器</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1320" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1336" />
         <source>Tip: each row is one server. Choose the target in “Selected server”, then Test Connection. Upload, training, and remote tests use that server. Remote base directory is the root for datasets and runs; leave it empty for ~/xanylabeling_datasets.</source>
         <translation>提示：每一行是一台服务器。在“已选服务器”中选择目标后测试连接。上传、训练和远程测试都使用该服务器。远程基础目录是数据集和训练结果的根目录；留空则使用 ~/xanylabeling_datasets。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1405" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1421" />
         <source>Select python.exe</source>
         <translation>选择 python.exe</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1407" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1423" />
         <source>Python (python.exe);;All files (*)</source>
         <translation>Python (python.exe);;所有文件 (*)</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1864" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1417" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1880" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1433" />
         <source>Del</source>
         <translation>删除</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1548" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1564" />
         <source>Interpreter 1</source>
         <translation>解释器 1</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1588" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1604" />
         <source>Selected: %s — click Test Environment before train.</source>
         <translation>已选：%s — 训练前请点击测试环境。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1598" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1614" />
         <source>Interpreter %d</source>
         <translation>解释器 %d</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1609" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1625" />
         <source>Added a row — set python.exe, select it, then Test.</source>
         <translation>已添加一行 — 设置 python.exe，选中后再测试。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1813" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1781" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1771" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1751" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1742" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1710" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1700" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1669" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1654" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1619" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1829" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1797" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1787" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1767" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1758" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1726" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1716" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1685" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1670" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1635" />
         <source>Interpreter</source>
         <translation>解释器</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1620" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1636" />
         <source>At least one interpreter profile is required.</source>
         <translation>至少需要保留一个解释器配置。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1631" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1647" />
         <source>Delete Interpreter</source>
         <translation>删除解释器</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1632" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1648" />
         <source>Delete interpreter “%s”?</source>
         <translation>删除解释器“%s”？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1646" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1662" />
         <source>Profile deleted.</source>
         <translation>配置已删除。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1655" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1671" />
         <source>No interpreters to save.</source>
         <translation>没有可保存的解释器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1661" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1677" />
         <source>Saved %d interpreter(s). Selected: %s</source>
         <translation>已保存 %d 个解释器。当前选择：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1670" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1686" />
         <source>Interpreter list saved.</source>
         <translation>解释器列表已保存。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1701" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1717" />
         <source>Please select an interpreter first.</source>
         <translation>请先选择一个解释器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1711" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1727" />
         <source>Python executable not found. Browse to python.exe (or a Conda env folder), then Test again.</source>
         <translation>找不到 Python 可执行文件。请浏览到 python.exe（或 Conda 环境目录）后再测试。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1806" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1735" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1822" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1751" />
         <source>Ready · %s
 %s</source>
         <translation>就绪 · %s
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1746" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1762" />
         <source>Failed · %s
 %s</source>
         <translation>失败 · %s
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1752" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1768" />
         <source>Environment check failed.
 
 %s
@@ -10817,19 +10890,19 @@ Install in that env:
   pip install torch（自定义训练可选装 ultralytics）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1772" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1788" />
         <source>Please add and select a local interpreter.</source>
         <translation>请添加并选择一个本地解释器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1782" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1798" />
         <source>Selected interpreter python.exe was not found:
 %s</source>
         <translation>找不到已选解释器的 python.exe：
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1814" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="1830" />
         <source>Cannot start training — environment check failed:
 
 %s</source>
@@ -10838,148 +10911,148 @@ Install in that env:
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="1997" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2013" />
         <source>Server 1</source>
         <translation>服务器 1</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2276" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2273" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2269" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2259" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2231" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2214" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2081" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2292" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2289" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2285" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2275" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2247" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2230" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2097" />
         <source>Conda</source>
         <translation>Conda</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2082" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2098" />
         <source>Conda runtime is selected. Scan environments, pick one, and click Test Environment before training or inference.</source>
         <translation>已选择 Conda 运行时。请扫描环境、选中一个，并在训练或推理前点击测试环境。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3372" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3359" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3341" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2823" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2602" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2590" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2470" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2413" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2400" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2391" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2377" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2339" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2245" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2201" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2110" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3388" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3375" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3357" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2839" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2618" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2606" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2486" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2429" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2416" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2407" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2393" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2355" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2261" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2217" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2126" />
         <source>SSH</source>
         <translation>SSH</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2202" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2111" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2218" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2127" />
         <source>Connect to the remote server first (Test Connection).</source>
         <translation>请先连接远程服务器（测试连接）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2227" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2243" />
         <source>%s
 %s</source>
         <translation>%s
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3988" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2246" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4004" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2262" />
         <source>Connect to the remote server first.</source>
         <translation>请先连接远程服务器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2260" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2276" />
         <source>Select a conda environment first.</source>
         <translation>请先选择一个 Conda 环境。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2305" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2321" />
         <source>Selected · %s (still connected)</source>
         <translation>已选 · %s（仍保持连接）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2312" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2328" />
         <source>Selected: %s (not connected — Test Connection)</source>
         <translation>已选：%s（未连接 — 请测试连接）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2320" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2336" />
         <source>Server %d</source>
         <translation>服务器 %d</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2329" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2345" />
         <source>Added a server row — fill fields, select it, then Test.</source>
         <translation>已添加服务器行 — 填写后选中并测试。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2340" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2356" />
         <source>At least one server profile is required.</source>
         <translation>至少需要保留一台服务器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2351" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2367" />
         <source>Delete Server</source>
         <translation>删除服务器</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2352" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2368" />
         <source>Delete server “%s”?</source>
         <translation>删除服务器“%s”？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2370" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2386" />
         <source>Profile deleted. Not connected.</source>
         <translation>配置已删除。当前未连接。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2377" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2393" />
         <source>No servers to save.</source>
         <translation>没有可保存的服务器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2383" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2399" />
         <source>Saved %d server(s). Selected: %s</source>
         <translation>已保存 %d 台服务器。当前选择：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2392" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2408" />
         <source>Server list saved.</source>
         <translation>服务器列表已保存。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2400" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2416" />
         <source>Please select a server first.</source>
         <translation>请先选择一台服务器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2414" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2430" />
         <source>Selected server is missing host or username. Fill the row, then Test again.</source>
         <translation>所选服务器缺少主机或用户名。请填写该行后再测试。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2429" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2445" />
         <source>Connected · %s (%s)</source>
         <translation>已连接 · %s（%s）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2752" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2444" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2768" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2460" />
         <source>Remote Job Found</source>
         <translation>发现远程任务</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2753" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2445" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2769" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2461" />
         <source>A remote training job is still running:
 %s
 
@@ -10990,22 +11063,22 @@ Reattach to continue watching logs?</source>
 重新连接并继续查看日志？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2462" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2478" />
         <source>Connection failed · %s</source>
         <translation>连接失败 · %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2469" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2485" />
         <source>GPU: (not connected)</source>
         <translation>GPU：（未连接）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2510" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2526" />
         <source>Remote GPU</source>
         <translation>远程 GPU</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2511" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2527" />
         <source>GPU check OK.
 
 %s
@@ -11018,13 +11091,13 @@ Batch / image size were adjusted for remaining VRAM (reserve kept for other user
 已按剩余显存调整批次 / 图像尺寸（为其他用户保留了余量）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2630" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2522" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2646" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2538" />
         <source>Insufficient GPU Memory</source>
         <translation>GPU 显存不足</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2523" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2539" />
         <source>Remote free VRAM is not enough for training (need at least ~%.1f GB usable after reserve).
 
 %s
@@ -11037,12 +11110,12 @@ You can still upload the dataset, but starting training is blocked until enough 
 仍可上传数据集，但在显存足够之前不能开始训练。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2577" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2593" />
         <source>Reconnected · %s (%s)</source>
         <translation>已重连 · %s（%s）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2591" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2607" />
         <source>SSH session expired or dropped.
 
 %s
@@ -11055,18 +11128,18 @@ Please Test Connection again, then start training.</source>
 请重新测试连接后再开始训练。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2824" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2603" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2840" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2619" />
         <source>Please connect to the remote server first.</source>
         <translation>请先连接远程服务器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2617" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2633" />
         <source>Remote GPU Check Failed</source>
         <translation>远程 GPU 检查失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2618" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2634" />
         <source>Could not check remote GPU status (SSH/command failed).
 
 %s
@@ -11079,7 +11152,7 @@ The previous connection may have timed out. Test Connection again, then retry tr
 先前的连接可能已超时。请重新测试连接后再试训练。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2631" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2647" />
         <source>Cannot start remote training: not enough free GPU memory for other users' safety.
 
 %s
@@ -11092,17 +11165,17 @@ Dataset upload is still allowed. Free GPU memory or wait, then Test Connection a
 仍可上传数据集。请释放显存或等待后再测试连接。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2701" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2717" />
         <source>Uploading: %s</source>
         <translation>正在上传：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2713" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2729" />
         <source>Training Job Found</source>
         <translation>发现训练任务</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2714" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2730" />
         <source>A local training job is still running:
 %s
 
@@ -11113,12 +11186,12 @@ Reattach to continue watching logs?</source>
 重新连接并继续查看日志？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2729" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2745" />
         <source>Previous Training</source>
         <translation>上次训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2730" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2746" />
         <source>The last local training session has finished:
 %s
 
@@ -11129,12 +11202,12 @@ Open that run and show logs/metrics?</source>
 打开该次运行并显示日志/指标？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2768" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2784" />
         <source>Previous Remote Training</source>
         <translation>上次远程训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2769" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2785" />
         <source>The last remote training session has finished:
 %s
 
@@ -11145,154 +11218,154 @@ Restore project paths and show saved log offset?</source>
 恢复项目路径并显示已保存的日志位置？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2782" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2798" />
         <source>Saved remote training metadata found. Connect SSH and use Reattach Job if training is still running.</source>
         <translation>已找到保存的远程训练信息。若训练仍在运行，请连接 SSH 并使用重新连接任务。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2830" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2795" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2846" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2811" />
         <source>Training</source>
         <translation>训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2831" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2796" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2847" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2812" />
         <source>Already attached to a running training session.</source>
         <translation>已经连接到正在运行的训练会话。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2847" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2809" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2863" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2825" />
         <source>Reattach</source>
         <translation>重新连接</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2857" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2873" />
         <source>Detect Dataset (make_dataset layout)</source>
         <translation>检测数据集（make_dataset 布局）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2861" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2877" />
         <source>Select ROOT containing classes.txt and sub-versions (each with train/val/test/all.txt and images/).</source>
         <translation>选择包含 classes.txt 和子版本的根目录（每个子版本含 train/val/test/all.txt 和 images/）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2873" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2889" />
         <source>Upload local dataset to remote</source>
         <translation>上传本地数据集到远程</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2876" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2892" />
         <source>Use existing dataset on remote (no upload)</source>
         <translation>使用远程已有数据集（不上传）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2963" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2894" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2979" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2910" />
         <source>Open Dataset Folder</source>
         <translation>打开数据集文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2901" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2917" />
         <source>Sub-dataset versions:</source>
         <translation>子数据集版本：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2946" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2913" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2962" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2929" />
         <source>Generate Dataset Lists</source>
         <translation>生成数据集列表</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2917" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2933" />
         <source>Pause Upload</source>
         <translation>暂停上传</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2921" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2937" />
         <source>Resume Upload</source>
         <translation>恢复上传</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2926" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2942" />
         <source>Stop Upload</source>
         <translation>终止上传</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2948" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2964" />
         <source>Generate on Server</source>
         <translation>在服务器上生成</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2950" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2966" />
         <source>Upload &amp; Generate</source>
         <translation>上传并生成</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="2961" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="2977" />
         <source>Select Remote ROOT…</source>
         <translation>选择远程根目录…</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3002" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3018" />
         <source>Upload paused. Click Resume Upload to continue.</source>
         <translation>上传已暂停。点击恢复上传可继续。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3030" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3010" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3046" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3026" />
         <source>Uploading dataset...</source>
         <translation>正在上传数据集...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3019" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3035" />
         <source>Stopping upload...</source>
         <translation>正在终止上传...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3046" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3062" />
         <source>Overall {overall:.0f}% · {subdir} {subpct:.0f}% — {detail}</source>
         <translation>总进度 {overall:.0f}% · {subdir} {subpct:.0f}% — {detail}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3055" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3071" />
         <source>Overall {overall:.0f}% — {detail}</source>
         <translation>总进度 {overall:.0f}% — {detail}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3075" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3091" />
         <source>Remote dataset unchanged, skipped upload: %s</source>
         <translation>远程数据集未变化，已跳过上传：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3127" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3083" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3143" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3099" />
         <source>Merging lists on remote...</source>
         <translation>正在远程合并列表...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3168" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3184" />
         <source>Upload stopped. Click Generate Dataset Lists to upload again.</source>
         <translation>上传已终止。请重新点击生成数据集列表后再上传。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3177" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3193" />
         <source>Upload Error</source>
         <translation>上传错误</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3182" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3198" />
         <source>Remote merge failed with no server output. On the Data tab, test Remote runtime Python and SSH, confirm upload completed, then try Upload &amp; Generate again.</source>
         <translation>远程合并没有返回服务器输出。请在数据页测试远程运行环境的 Python 和 SSH，确认上传已完成，然后重新点击「上传并生成」。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3191" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3207" />
         <source>Remote merge failed</source>
         <translation>远程合并失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3198" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3214" />
         <source>Remote dataset ready:
 %s
 %s</source>
@@ -11301,86 +11374,86 @@ Restore project paths and show saved log offset?</source>
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3459" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3200" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3475" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3216" />
         <source>Warning: images and labels do not match. Please check the dataset.</source>
         <translation>警告：images 与 labels 为空或数量不一致，请检查数据集。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3207" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3223" />
         <source>Generated data.yaml on the server from the remote dataset (no upload).</source>
         <translation>已根据远程数据集生成 data.yaml（未上传）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3212" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3228" />
         <source>Dataset unchanged, upload skipped. data.yaml is ready on the server.</source>
         <translation>数据集没有变化，已跳过上传。服务器上的 data.yaml 已就绪。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3216" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3232" />
         <source>Uploaded selected sub-datasets and generated data.yaml on the server.</source>
         <translation>已上传勾选的子数据集，并在服务器上生成了 data.yaml。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3226" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3242" />
         <source>Select Dataset Root Directory</source>
         <translation>选择数据集根目录</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3245" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3261" />
         <source>Remote Dataset ROOT</source>
         <translation>远程数据集根目录</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3249" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3265" />
         <source>Absolute path on the server containing classes.txt and sub-versions (each with images/, labels/, and split lists).</source>
         <translation>服务器上的绝对路径，需包含 classes.txt 和子版本（每个子版本含 images/、labels/ 和划分列表）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3262" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3278" />
         <source>OK</source>
         <translation>确定</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3263" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3279" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3632" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3443" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3428" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3419" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3407" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3285" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3275" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3648" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3459" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3444" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3435" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3423" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3301" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3291" />
         <source>Dataset</source>
         <translation>数据集</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3275" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3291" />
         <source>Please enter a remote path.</source>
         <translation>请输入远程路径。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3293" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3309" />
         <source>Remote ROOT ready:
 %s</source>
         <translation>远程根目录已就绪：
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3306" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3322" />
         <source>No sub-dataset folders found under ROOT.</source>
         <translation>根目录下没有找到子数据集文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3342" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3358" />
         <source>Please select a server from the dropdown.</source>
         <translation>请从下拉列表选择一台服务器。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3360" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3376" />
         <source>SSH session expired.
 
 %s
@@ -11393,332 +11466,332 @@ Please Test Connection, then retry.</source>
 请重新测试连接后再试。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3373" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3389" />
         <source>Selected server (%s) is not the connected host (%s).
 Choose it in “Selected server” and Test Connection again.</source>
         <translation>所选服务器（%s）不是当前连接的主机（%s）。
 请在“已选服务器”中选中它并重新测试连接。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3391" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3407" />
         <source>Task Type</source>
         <translation>任务类型</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3392" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3408" />
         <source>Dataset list workflow currently supports Detect only.</source>
         <translation>数据集列表流程目前仅支持检测任务。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3408" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3424" />
         <source>Please select a remote dataset ROOT first.</source>
         <translation>请先选择远程数据集根目录。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3449" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3465" />
         <source>Generated locally: %s
 train/val/test/all = %d/%d/%d/%d</source>
         <translation>已在本地生成：%s
 train/val/test/all = %d/%d/%d/%d</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3470" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3486" />
         <source>Dataset lists and data.yaml generated.</source>
         <translation>已生成数据集列表和 data.yaml。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3476" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3492" />
         <source>Dataset lists were generated, but some sub-datasets need a check.</source>
         <translation>数据集列表已生成，但部分子数据集需要检查。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3479" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3495" />
         <source>Each sub-dataset must have a non-empty images folder and a non-empty labels folder with the same number of files.</source>
         <translation>每个子数据集的 images 与 labels 都不能为空，且两边文件数量必须相同。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3488" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3504" />
         <source>• {name}: images={images}, labels={labels}</source>
         <translation>• {name}：images={images}，labels={labels}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3494" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3510" />
         <source>Please check the dataset before training.</source>
         <translation>请先检查该数据集，再进行训练。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3503" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3519" />
         <source>Dataset check</source>
         <translation>数据集检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4872" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4728" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3505" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4888" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4744" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3521" />
         <source>Success</source>
         <translation>成功</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3522" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3538" />
         <source>(Summary requires local ROOT; generate on server when using remote dataset only.)</source>
         <translation>（汇总需要本地根目录；仅使用远程数据集时请在服务器上生成。）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3612" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3628" />
         <source>Dataset Summary:</source>
         <translation>数据集概要：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4973" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3625" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4989" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3641" />
         <source>Validation Error</source>
         <translation>验证错误</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3633" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3649" />
         <source>Please generate dataset lists (data.yaml) first.</source>
         <translation>请先生成数据集列表（data.yaml）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3673" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3689" />
         <source>Load Images (legacy)</source>
         <translation>加载图片（旧版）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5036" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3679" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5052" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3695" />
         <source>Next</source>
         <translation>下一步</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3707" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3723" />
         <source>Select Model File</source>
         <translation>选择模型文件</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3717" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3733" />
         <source>Select Classification Dataset Directory</source>
         <translation>选择分类数据集目录</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3724" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3740" />
         <source>Select Data File</source>
         <translation>选择数据文件</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3736" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3752" />
         <source>Invalid Data File</source>
         <translation>无效的数据文件</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3744" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3760" />
         <source>Select Pose Config File</source>
         <translation>选择姿态估计任务配置文件</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3886" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3902" />
         <source>Training backend:</source>
         <translation>训练后端：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3891" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3907" />
         <source>Ultralytics wizard</source>
         <translation>Ultralytics 向导</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3903" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3894" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3919" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3910" />
         <source>Custom command</source>
         <translation>自定义命令</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3907" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3923" />
         <source>Basic Settings supply effective paths (after upload/mapping). Use placeholders {model}, {data}, {project}, {name}, {run_dir}, {device} in your command. Values in the command for those fields are ignored. Multi-line commands with a trailing backslash (\) are merged into one line before execution (required on Windows).</source>
         <translation>基本设置提供生效路径（上传/映射之后）。命令中可使用占位符 {model}、{data}、{project}、{name}、{run_dir}、{device}。命令里这些字段的原值会被忽略。以反斜杠（\）结尾的多行命令会在执行前合并成一行（Windows 必需）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3918" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3934" />
         <source>Training command:</source>
         <translation>训练命令：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3921" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3937" />
         <source>e.g. python train.py --weights "{model}" --data "{data}"</source>
         <translation>例如 python train.py --weights "{model}" --data "{data}"</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3929" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3945" />
         <source>Execution directory:</source>
         <translation>执行目录：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3965" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3932" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3981" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3948" />
         <source>Optional — leave empty for default (like Ultralytics)</source>
         <translation>可选 — 留空使用默认值（与 Ultralytics 相同）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="3959" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="3975" />
         <source>Optional remote directory. Browse the server, or leave empty.</source>
         <translation>可选的远程目录。浏览服务器选择，或留空。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4003" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4019" />
         <source>Execution directory</source>
         <translation>执行目录</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4010" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4026" />
         <source>Basic Settings</source>
         <translation>基础设置</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4111" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4127" />
         <source>Train Settings</source>
         <translation>训练设置</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4116" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4132" />
         <source>Basic</source>
         <translation>基础</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4152" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4168" />
         <source>Class indices (e.g., 0,1,2) or leave empty for all</source>
         <translation>类别索引（例如：0,1,2）或留空表示全部</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4175" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4191" />
         <source>Advanced Settings</source>
         <translation>高级设置</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4231" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4247" />
         <source>Multi Scale:</source>
         <translation>多尺度：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4243" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4259" />
         <source>Model init and runtime</source>
         <translation>模型初始化与运行</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4245" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4261" />
         <source>Freeze:</source>
         <translation>冻结：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4248" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4264" />
         <source>e.g. 10 or 0,1,2 — empty for none</source>
         <translation>例如 10 或 0,1,2 — 留空表示不冻结</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4256" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4272" />
         <source>Seed:</source>
         <translation>随机种子：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4264" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4280" />
         <source>NBS:</source>
         <translation>NBS：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4273" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4289" />
         <source>Pretrained</source>
         <translation>预训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4280" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4296" />
         <source>Deterministic</source>
         <translation>确定性</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4286" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4302" />
         <source>Profile</source>
         <translation>性能分析</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4291" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4307" />
         <source>Compile</source>
         <translation>编译</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4424" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4440" />
         <source>Flip UD:</source>
         <translation>上下翻转：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4432" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4448" />
         <source>Flip LR:</source>
         <translation>左右翻转：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4464" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4480" />
         <source>Copy-Paste:</source>
         <translation>复制粘贴：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5023" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4718" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5039" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4734" />
         <source>Import Config</source>
         <translation>导入配置</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4729" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4745" />
         <source>Config imported successfully</source>
         <translation>配置导入成功</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7193" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7184" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6958" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6938" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6931" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6557" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4994" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4981" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4875" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4733" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7209" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7200" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6974" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6954" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6947" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6573" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5010" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4997" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4891" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4749" />
         <source>Error</source>
         <translation>错误</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4733" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4749" />
         <source>Failed to import config</source>
         <translation>导入配置失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4870" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4886" />
         <source>Configuration saved successfully to %s</source>
         <translation>配置已成功保存到 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4882" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4898" />
         <source>Training in Progress</source>
         <translation>训练进行中</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4883" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4899" />
         <source>Training is currently in progress. Please stop the training first if you need to reconfigure.</source>
         <translation>训练正在进行中。如需重新配置，请先停止训练。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4904" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4920" />
         <source>Custom training</source>
         <translation>自定义训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4905" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4921" />
         <source>Please enter a training command.</source>
         <translation>请输入训练命令。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4922" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4938" />
         <source>Existing Model Detected</source>
         <translation>检测到已有模型</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4923" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4939" />
         <source>A trained model already exists at this location.
 
 Do you want to:
@@ -11731,72 +11804,72 @@ No - Continue to retrain (will overwrite)</source>
 否 - 继续重新训练（将覆盖原模型）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7294" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6254" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4951" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7310" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6270" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4967" />
         <source>Directory Exists</source>
         <translation>目录已存在</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4952" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4968" />
         <source>Project directory already exists! Do you want to overwrite it?
 If not, please manually modify the `Name` field value.</source>
         <translation>项目目录已存在！是否要覆盖？
 如果不想覆盖，请手动修改「名称」字段的值。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4982" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="4998" />
         <source>Please select a task type first</source>
         <translation>请先选择任务类型</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="4995" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5011" />
         <source>Please select a valid pose configuration file for pose detection tasks</source>
         <translation>请为姿态估计任务选择有效的姿态配置文件</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5004" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5020" />
         <source>Reset Training</source>
         <translation>重置训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5005" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5021" />
         <source>Training traces detected. Do you want to reset the training tab?</source>
         <translation>检测到训练记录。是否要重置训练标签页？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5027" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5043" />
         <source>Save Config</source>
         <translation>保存配置</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6047" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5032" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6063" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5048" />
         <source>Previous</source>
         <translation>上一张</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7381" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5544" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5301" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5253" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5248" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5242" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7397" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5560" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5317" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5269" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5264" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5258" />
         <source>No image</source>
         <translation>无图像</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5275" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5291" />
         <source>Training…</source>
         <translation>训练中…</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5385" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5401" />
         <source>Connection Lost</source>
         <translation>连接丢失</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5386" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5402" />
         <source>Lost contact with the training monitor.
 The training job is still running.
 
@@ -11807,321 +11880,321 @@ Re-open MyTrain and click Reattach Job to continue.</source>
 重新打开我的训练并点击重新连接任务以继续。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5401" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5417" />
         <source>Training stopped by user</source>
         <translation>训练已被用户停止</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5459" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5475" />
         <source>Training Status</source>
         <translation>训练状态</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5462" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5478" />
         <source>Ready to train</source>
         <translation>准备训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5467" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5483" />
         <source>Progress:</source>
         <translation>进度：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5481" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5497" />
         <source>Clear Logs</source>
         <translation>清除日志</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5482" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5498" />
         <source>Are you sure you want to clear all training logs?</source>
         <translation>确定要清除所有训练日志吗？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5498" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5514" />
         <source>Training Logs</source>
         <translation>训练日志</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5513" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5529" />
         <source>Clear</source>
         <translation>清除</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5517" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5533" />
         <source>Copy</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5525" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5541" />
         <source>Training Images</source>
         <translation>训练图像</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5634" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5628" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5650" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5644" />
         <source>Info</source>
         <translation>信息</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5635" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5651" />
         <source>No training directory available</source>
         <translation>无可用的训练目录</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5641" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5657" />
         <source>Confirm Stop</source>
         <translation>确认停止</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5642" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5658" />
         <source>Are you sure you want to stop the training?</source>
         <translation>确定要停止训练吗？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5650" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5666" />
         <source>Stopping training...</source>
         <translation>正在停止训练...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5652" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5668" />
         <source>Cancel to stop training</source>
         <translation>取消以停止训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5716" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5732" />
         <source>Uploaded local model to %s</source>
         <translation>已将本地模型上传到 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5803" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5819" />
         <source>Custom command is empty</source>
         <translation>自定义命令为空</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5805" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5821" />
         <source>Resolving training paths...</source>
         <translation>正在解析训练路径...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5837" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5853" />
         <source>Interpreter: using YOLO CLI from this env (not system yolo on PATH): %s</source>
         <translation>解释器：使用该环境中的 YOLO 命令行（不是系统 PATH 上的 yolo）：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5850" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5866" />
         <source>Remote: %s is first on PATH so 'yolo' resolves inside this env.</source>
         <translation>远程：已将 %s 放到 PATH 前面，使该环境中的 yolo 可以被找到。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5859" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5875" />
         <source>Ignored local execution directory for remote training: %s</source>
         <translation>远程训练已忽略本机执行目录：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5868" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5884" />
         <source>Effective model: %s</source>
         <translation>生效模型：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5869" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5885" />
         <source>Effective data: %s</source>
         <translation>生效数据：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5871" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5887" />
         <source>Effective device (Basic Settings): %s</source>
         <translation>生效设备（基本设置）：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5874" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5890" />
         <source>Basic fields (model, data, project, name, device) in the command are replaced by Config values.</source>
         <translation>命令中的基本字段（model、data、project、name、device）会被配置中的值替换。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5879" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5895" />
         <source>Resolved command: %s</source>
         <translation>解析后的命令：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5934" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5950" />
         <source>Preparing training...</source>
         <translation>正在准备训练...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5938" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5954" />
         <source>Training Python: %s</source>
         <translation>训练 Python：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5949" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5965" />
         <source>Remote Python: %s</source>
         <translation>远程 Python：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5988" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="5977" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6004" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="5993" />
         <source>Training Error</source>
         <translation>训练错误</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6020" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6036" />
         <source>TensorBoard</source>
         <translation>TensorBoard</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6021" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6037" />
         <source>TensorBoard URL is not available yet.</source>
         <translation>TensorBoard 地址尚不可用。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6032" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6048" />
         <source>Open Directory</source>
         <translation>打开目录</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6036" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6052" />
         <source>Open TensorBoard</source>
         <translation>打开 TensorBoard</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6042" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6058" />
         <source>Stop Training</source>
         <translation>停止训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6054" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6070" />
         <source>Start Training</source>
         <translation>开始训练</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6060" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6076" />
         <source>Export ONNX</source>
         <translation>导出 ONNX</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6643" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6065" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6659" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6081" />
         <source>Download Folder</source>
         <translation>下载文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6070" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6086" />
         <source>Infer</source>
         <translation>推理</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6075" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6091" />
         <source>Batch Infer</source>
         <translation>批量推理</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7274" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6081" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7290" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6097" />
         <source>Download Batch Results</source>
         <translation>下载批量结果</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6115" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6131" />
         <source>Export started...</source>
         <translation>导出已开始...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6366" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6127" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6382" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6143" />
         <source>Export Successful</source>
         <translation>导出成功</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6635" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6585" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6360" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6136" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6651" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6601" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6376" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6152" />
         <source>Export Error</source>
         <translation>导出错误</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6219" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6235" />
         <source>Local Copy Found</source>
         <translation>发现本地副本</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6244" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6260" />
         <source>Select folder to save the training run</source>
         <translation>选择保存训练结果的文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6323" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6339" />
         <source>Busy</source>
         <translation>忙碌</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6324" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6340" />
         <source>Another job is still running (export / infer / batch infer / download). Please wait for it to finish.</source>
         <translation>另有任务仍在运行（导出 / 推理 / 批量推理 / 下载）。请等待其完成。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6376" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6392" />
         <source>Infer Failed</source>
         <translation>推理失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6386" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6402" />
         <source>Infer Complete</source>
         <translation>推理完成</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6399" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6415" />
         <source>Batch Infer Failed</source>
         <translation>批量推理失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6413" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6429" />
         <source>Batch Infer Complete</source>
         <translation>批量推理完成</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7348" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7322" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7308" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6660" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6653" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6489" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6424" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7364" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7338" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7324" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6676" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6669" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6505" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6440" />
         <source>Download Failed</source>
         <translation>下载失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6676" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6517" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6500" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6433" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6692" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6533" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6516" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6449" />
         <source>Saved</source>
         <translation>已保存</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6434" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6450" />
         <source>Batch labels folder saved to:
 {payload}</source>
         <translation>批量标签文件夹已保存到：
 {payload}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6450" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6466" />
         <source>Free Inference Failed</source>
         <translation>自由推理失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6463" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6479" />
         <source>Inference complete ({kind}). Use Download Images + Labels to export.</source>
         <translation>推理完成（{kind}）。使用“下载图片和标签”导出。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6474" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6490" />
         <source>Free Inference Complete</source>
         <translation>自由推理完成</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6475" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6491" />
         <source>Inference finished.
 
 Labels:
@@ -12142,96 +12215,96 @@ Click “Download Images + Labels” to save both (original video is not include
 点击“下载图片和标签”保存两者（不含原始视频）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6670" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6506" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6686" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6522" />
         <source>Save Failed</source>
         <translation>保存失败</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6558" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6574" />
         <source>No training project available for export</source>
         <translation>没有可供导出的训练项目</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6586" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6602" />
         <source>Remote SSH is not connected; reconnect to export.</source>
         <translation>远程 SSH 未连接；请重新连接后再导出。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6613" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6629" />
         <source>Model Not Found</source>
         <translation>未找到模型</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6614" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6630" />
         <source>Model weights not found at: {weights_path}</source>
         <translation>找不到模型权重：{weights_path}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6624" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6640" />
         <source>Export Python: %s</source>
         <translation>导出 Python：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6644" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6660" />
         <source>Local training results are already on disk. Use Open Directory to browse them.</source>
         <translation>本地训练结果已在磁盘上。使用打开目录浏览。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7323" />
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6654" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7339" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6670" />
         <source>Remote SSH is not connected; reconnect to download.</source>
         <translation>远程 SSH 未连接；请重新连接后再下载。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6661" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6677" />
         <source>No remote training folder available.</source>
         <translation>没有可用的远程训练文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6677" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6693" />
         <source>Training folder saved to:
 {local_run}</source>
         <translation>训练文件夹已保存到：
 {local_run}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6932" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6948" />
         <source>No training project available for inference.</source>
         <translation>没有可用于推理的训练项目。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6939" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6955" />
         <source>Dataset data.yaml path is unknown; cannot find all.txt.</source>
         <translation>不知道 data.yaml 路径，无法找到 all.txt。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="6959" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="6975" />
         <source>Remote SSH is not connected; reconnect to infer.</source>
         <translation>远程 SSH 未连接；请重新连接后再推理。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7185" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7201" />
         <source>No training project available for batch inference.</source>
         <translation>没有可用于批量推理的训练项目。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7194" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7210" />
         <source>Remote SSH is not connected; reconnect to batch infer.</source>
         <translation>远程 SSH 未连接；请重新连接后再批量推理。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7275" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7291" />
         <source>No batch inference results yet. Run “Batch Infer” first.</source>
         <translation>还没有批量推理结果。请先运行“批量推理”。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7284" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7300" />
         <source>Select folder to save batch labels</source>
         <translation>选择保存批量标签的文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\mytrain_dialog.py" line="7349" />
+        <location filename="..\..\views\training\mytrain_dialog.py" line="7365" />
         <source>Labels folder not found:
 {labels_arg}</source>
         <translation>找不到标签文件夹：

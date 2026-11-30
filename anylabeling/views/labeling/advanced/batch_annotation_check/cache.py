@@ -13,6 +13,12 @@ from typing import Any, Callable, Dict, Iterable, List, Optional, Sequence, Tupl
 from anylabeling.config import get_work_directory
 from anylabeling.views.labeling.classifier.utils import get_label_file_path
 from anylabeling.views.labeling.logger import logger
+from anylabeling.views.labeling.advanced.batch_annotation_check.checks.aux_config import (
+    AuxCheckConfig,
+)
+from anylabeling.views.labeling.advanced.batch_annotation_check.checks.stat_outlier import (
+    run_stat_outlier_check,
+)
 from anylabeling.views.labeling.advanced.batch_annotation_check.cropper import (
     CROP_MODE_HBB,
     crop_output_extension,
@@ -20,6 +26,7 @@ from anylabeling.views.labeling.advanced.batch_annotation_check.cropper import (
     make_shape_key,
     read_image_bgr,
     shape_eligible_for_crop_mode,
+    shape_relative_geometry,
     shape_to_bbox,
     write_crop_image,
 )
@@ -35,16 +42,8 @@ class CropItem:
     bbox: Dict[str, int]  # xmin,ymin,xmax,ymax
     crop_path: str
     shape_key: str = ""
-    fp_backend: Optional[str] = None
-    fp_is_match: Optional[bool] = None
-    fp_confidence: Optional[float] = None
-    fp_reason: Optional[str] = None
-    fp_error: Optional[str] = None
-    # False-negative (miss) results, rendered as a second row (yellow).
-    fn_source_image_path: Optional[str] = None
-    fn_label: Optional[str] = None
-    fn_bbox01: Optional[List[float]] = None
-    fn_score: Optional[float] = None
+    stat_suspect: bool = False
+    stat_reason: Optional[str] = None
 
 
 def _shape_key_for_item_dict(i: Dict[str, Any]) -> str:
@@ -94,6 +93,80 @@ def _replace_items_for_image_keep_order(
         and not _same_image_path(it.get("image_path"), image_path)
     ]
     return filtered[:insert_pos] + list(new_items) + filtered[insert_pos:]
+
+
+def _geom_from_bbox_fallback(
+    bbox: Dict[str, Any], image_w: int, image_h: int
+) -> Optional[Dict[str, float]]:
+    try:
+        xmin = int(bbox["xmin"])
+        ymin = int(bbox["ymin"])
+        xmax = int(bbox["xmax"])
+        ymax = int(bbox["ymax"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    iw = max(1, int(image_w))
+    ih = max(1, int(image_h))
+    w = float(max(0, xmax - xmin))
+    h = float(max(0, ymax - ymin))
+    long_px = max(w, h)
+    short_px = min(w, h)
+    denom = float(max(iw, ih))
+    return {
+        "rel_long": long_px / denom,
+        "rel_short": short_px / denom,
+        "rel_aspect": long_px / short_px if short_px > 1e-6 else 0.0,
+        "rel_area": (w * h) / float(iw * ih),
+    }
+
+
+def _ensure_item_geometry(it: Dict[str, Any]) -> None:
+    geom = it.get("geom")
+    if isinstance(geom, dict) and geom.get("rel_area") is not None:
+        return
+    if isinstance(geom, dict) and geom:
+        bbox = it.get("bbox")
+        iw = it.get("image_w")
+        ih = it.get("image_h")
+        if isinstance(bbox, dict) and iw is not None and ih is not None:
+            try:
+                patched = _geom_from_bbox_fallback(bbox, int(iw), int(ih))
+            except (TypeError, ValueError):
+                patched = None
+            if patched:
+                geom.update(patched)
+                return
+    bbox = it.get("bbox")
+    iw = it.get("image_w")
+    ih = it.get("image_h")
+    if not isinstance(bbox, dict) or iw is None or ih is None:
+        return
+    try:
+        geom = _geom_from_bbox_fallback(bbox, int(iw), int(ih))
+    except (TypeError, ValueError):
+        return
+    if geom:
+        it["geom"] = geom
+
+
+def _crop_item_from_dict(i: Dict[str, Any]) -> Optional[CropItem]:
+    try:
+        return CropItem(
+            image_path=i["image_path"],
+            label_json_path=i["label_json_path"],
+            shape_index=int(i["shape_index"]),
+            label=str(i.get("label", "")),
+            shape_type=str(i.get("shape_type", "")),
+            bbox=dict(i.get("bbox") or {}),
+            crop_path=i["crop_path"],
+            shape_key=_shape_key_for_item_dict(i),
+            stat_suspect=bool(i.get("stat_suspect")),
+            stat_reason=(
+                str(i["stat_reason"]) if i.get("stat_reason") else None
+            ),
+        )
+    except Exception:
+        return None
 
 
 def _clamp_padding_px(value: object, *, default: int = 4) -> int:
@@ -156,15 +229,6 @@ class InspectorCache:
             ip = it.get("image_path")
             if isinstance(ip, str) and ip:
                 it.setdefault("image_basename", osp.basename(ip))
-            # Normalize fn crop paths too (if present)
-            cp2 = it.get("fn_crop_path")
-            if isinstance(cp2, str) and cp2:
-                if not osp.isfile(cp2):
-                    bn2 = osp.basename(cp2)
-                    cand2 = osp.join(self.root_dir, "crops_fn", bn2)
-                    if osp.isfile(cand2):
-                        it["fn_crop_path"] = cand2
-
     def is_valid_cache_dir(self) -> bool:
         """Best-effort validation for an imported cache directory."""
         try:
@@ -189,283 +253,62 @@ class InspectorCache:
         except Exception:
             self._index_mtime = None
 
-    def set_vlm_config(self, cfg: Dict[str, Any]) -> None:
-        """Persist VLM config for inspector (best-effort)."""
+    def get_aux_check_config(self) -> AuxCheckConfig:
         self.load_index()
-        if not isinstance(self._index, dict):
-            return
-        safe = {}
-        for k in ("base_url", "api_key", "model"):
-            v = cfg.get(k)
-            if isinstance(v, str) and v.strip():
-                safe[k] = v.strip()
-        if safe:
-            self._index["vlm_config"] = safe
+        return AuxCheckConfig.from_dict(
+            self._index.get("aux_check") if isinstance(self._index, dict) else None
+        )
+
+    def set_aux_check_config(self, cfg: AuxCheckConfig) -> None:
+        self.load_index()
+        if isinstance(self._index, dict):
+            self._index["aux_check"] = cfg.to_dict()
             self.save_index()
 
-    def get_vlm_config(self) -> Dict[str, str]:
+    def apply_aux_stat_check(self, cfg: Optional[AuxCheckConfig] = None) -> Tuple[int, int]:
+        """Run statistical outlier detection; returns (suspect_count, skipped_labels)."""
         self.load_index()
-        idx = self._index
-        if not isinstance(idx, dict):
-            return {}
-        cfg = idx.get("vlm_config")
-        if not isinstance(cfg, dict):
-            return {}
-        out: Dict[str, str] = {}
-        for k in ("base_url", "api_key", "model"):
-            v = cfg.get(k)
-            if isinstance(v, str) and v.strip():
-                out[k] = v.strip()
-        return out
-
-    def get_fp_label_prompts(self) -> Dict[str, str]:
-        """label -> Chinese-CLIP text prompt mapping."""
-        self.load_index()
-        idx = self._index
-        if not isinstance(idx, dict):
-            return {}
-        raw = idx.get("fp_label_prompts")
-        if not isinstance(raw, dict):
-            return {}
-        out: Dict[str, str] = {}
-        for k, v in raw.items():
-            if isinstance(k, str) and k.strip() and isinstance(v, str) and v.strip():
-                out[k.strip()] = v.strip()
-        return out
-
-    def set_fp_label_prompts(self, mapping: Dict[str, str]) -> None:
-        self.load_index()
-        if not isinstance(self._index, dict):
-            return
-        safe: Dict[str, str] = {}
-        for k, v in (mapping or {}).items():
-            if isinstance(k, str) and k.strip() and isinstance(v, str) and v.strip():
-                safe[k.strip()] = v.strip()
-        self._index["fp_label_prompts"] = safe
-        self.save_index()
-
-    def set_fp_result(
-        self,
-        *,
-        image_basename: str,
-        shape_index: int,
-        backend: str,
-        is_match: Optional[bool],
-        confidence: Optional[float],
-        reason: Optional[str],
-        error: Optional[str],
-        shape_key: str = "",
-        save: bool = True,
-    ) -> None:
-        """Persist false-positive check result onto the matching item."""
-        self.load_index()
+        if cfg is None:
+            cfg = self.get_aux_check_config()
         items = self._index.get("items") or []
         if not isinstance(items, list):
-            return
-        key = str(shape_key or "").strip()
+            return 0, 0
         for it in items:
-            if not isinstance(it, dict):
-                continue
-            if key:
-                if _shape_key_for_item_dict(it) != key:
-                    continue
-            else:
-                ib = it.get("image_basename") or osp.basename(
-                    str(it.get("image_path") or "")
-                )
-                if ib != image_basename:
-                    continue
-                try:
-                    si = int(it.get("shape_index"))
-                except Exception:
-                    continue
-                if si != int(shape_index):
-                    continue
-            it["fp_backend"] = str(backend)
-            it["fp_is_match"] = is_match
-            it["fp_confidence"] = confidence
-            it["fp_reason"] = reason
-            it["fp_error"] = error
-            break
-        if save:
-            self.save_index()
-
-    def apply_fp_results(self, results: Sequence[Dict[str, Any]]) -> None:
-        """Batch-write FP check results and save index once."""
-        if not results:
-            return
-        self.load_index()
-        for row in results:
-            if not isinstance(row, dict):
-                continue
-            image_path = str(row.get("image_path") or "")
-            basename = osp.basename(image_path) if image_path else ""
-            try:
-                shape_index = int(row.get("shape_index", -1))
-            except Exception:
-                shape_index = -1
-            sim = row.get("similarity")
-            conf = float(sim) if isinstance(sim, (int, float)) else None
-            self.set_fp_result(
-                image_basename=basename,
-                shape_index=shape_index,
-                shape_key=str(row.get("shape_key") or ""),
-                backend=str(row.get("backend") or ""),
-                is_match=row.get("passed"),
-                confidence=conf,
-                reason=row.get("reason"),
-                error=row.get("error"),
-                save=False,
-            )
+            if isinstance(it, dict):
+                _ensure_item_geometry(it)
+        n_suspect, n_skip = run_stat_outlier_check(items, cfg.stat)
+        if isinstance(self._index, dict):
+            self._index["aux_check"] = cfg.to_dict()
         self.save_index()
+        return n_suspect, n_skip
 
-    def set_fn_results_for_image(
-        self,
-        *,
-        image_basename: str,
-        results: List[Dict[str, Any]],
-    ) -> None:
-        """
-        Store FN detections for a given image.
-        Each result should be:
-          {"fn_crop_path": str, "fn_label": str, "fn_bbox01": [x1,y1,x2,y2], "fn_score": float|None}
-        """
-        self.load_index()
-        idx = self._index
-        if not isinstance(idx, dict):
-            return
-        idx.setdefault("fn_results", {})
-        if not isinstance(idx.get("fn_results"), dict):
-            idx["fn_results"] = {}
-        idx["fn_results"][image_basename] = results
-        self.save_index()
-
-    def get_fn_items_for_image(self, image_path: str) -> List[CropItem]:
-        """Return FN crop items for second-row display."""
-        self.load_index()
-        target_base = osp.basename(image_path or "")
-        idx = self._index
-        out: List[CropItem] = []
-        if not isinstance(idx, dict):
-            return out
-        fnr = idx.get("fn_results") or {}
-        if not isinstance(fnr, dict):
-            return out
-        rows = fnr.get(target_base) or []
-        if not isinstance(rows, list):
-            return out
-        for r in rows:
-            if not isinstance(r, dict):
-                continue
-            cp = r.get("fn_crop_path") or ""
-            if isinstance(cp, str) and cp and not osp.isfile(cp):
-                bn = osp.basename(cp)
-                cand = osp.join(self.root_dir, "crops_fn", bn)
-                if osp.isfile(cand):
-                    cp = cand
-            try:
-                out.append(
-                    CropItem(
-                        image_path=image_path,
-                        label_json_path="",
-                        shape_index=-1,
-                        label="",
-                        shape_type="",
-                        bbox={},
-                        crop_path=str(cp),
-                        fn_source_image_path=image_path,
-                        fn_label=str(r.get("fn_label") or ""),
-                        fn_bbox01=r.get("fn_bbox01"),
-                        fn_score=r.get("fn_score"),
-                    )
-                )
-            except Exception:
-                continue
-        return out
-
-    def get_all_crop_items(self) -> List[CropItem]:
-        """All annotation crops in the cache (whole dataset)."""
+    def _iter_crop_items(self, *, suspects_only: Optional[bool]) -> List[CropItem]:
         self.load_index()
         out: List[CropItem] = []
         for i in self._index.get("items", []) or []:
             if not isinstance(i, dict):
                 continue
-            try:
-                out.append(
-                    CropItem(
-                        image_path=i["image_path"],
-                        label_json_path=i["label_json_path"],
-                        shape_index=int(i["shape_index"]),
-                        label=str(i.get("label", "")),
-                        shape_type=str(i.get("shape_type", "")),
-                        bbox=dict(i.get("bbox") or {}),
-                        crop_path=i["crop_path"],
-                        shape_key=_shape_key_for_item_dict(i),
-                        fp_backend=i.get("fp_backend"),
-                        fp_is_match=i.get("fp_is_match"),
-                        fp_confidence=i.get("fp_confidence"),
-                        fp_reason=i.get("fp_reason"),
-                        fp_error=i.get("fp_error"),
-                    )
-                )
-            except Exception:
+            flagged = bool(i.get("stat_suspect"))
+            if suspects_only is True and not flagged:
                 continue
+            if suspects_only is False and flagged:
+                continue
+            item = _crop_item_from_dict(i)
+            if item is not None:
+                out.append(item)
         return out
 
-    def get_all_fn_items(self) -> List[CropItem]:
-        """All FN candidate crops across images (basename-keyed fn_results)."""
-        self.load_index()
-        out: List[CropItem] = []
-        idx = self._index
-        if not isinstance(idx, dict):
-            return out
-        fnr = idx.get("fn_results") or {}
-        if not isinstance(fnr, dict):
-            return out
-        base_to_path: Dict[str, str] = {}
-        for i in idx.get("items", []) or []:
-            if not isinstance(i, dict):
-                continue
-            ip = i.get("image_path")
-            if not isinstance(ip, str) or not ip:
-                continue
-            ib = i.get("image_basename") or osp.basename(ip)
-            base_to_path[ib] = ip
+    def get_typical_crop_items(self) -> List[CropItem]:
+        """Crops that passed statistical review (excludes suspect mislabels)."""
+        return self._iter_crop_items(suspects_only=False)
 
-        for basename, rows in fnr.items():
-            if not isinstance(rows, list):
-                continue
-            ip = base_to_path.get(str(basename))
-            if not ip:
-                continue
-            for r in rows:
-                if not isinstance(r, dict):
-                    continue
-                cp = r.get("fn_crop_path") or ""
-                if isinstance(cp, str) and cp and not osp.isfile(cp):
-                    bn = osp.basename(cp)
-                    cand = osp.join(self.root_dir, "crops_fn", bn)
-                    if osp.isfile(cand):
-                        cp = cand
-                try:
-                    out.append(
-                        CropItem(
-                            image_path=ip,
-                            label_json_path="",
-                            shape_index=-1,
-                            label="",
-                            shape_type="",
-                            bbox={},
-                            crop_path=str(cp),
-                            fn_source_image_path=ip,
-                            fn_label=str(r.get("fn_label") or ""),
-                            fn_bbox01=r.get("fn_bbox01"),
-                            fn_score=r.get("fn_score"),
-                        )
-                    )
-                except Exception:
-                    continue
-        return out
+    def get_suspect_crop_items(self) -> List[CropItem]:
+        """Crops flagged as suspect mislabels by auxiliary checks."""
+        return self._iter_crop_items(suspects_only=True)
+
+    def get_all_crop_items(self) -> List[CropItem]:
+        """All indexed crops (typical + suspect)."""
+        return self._iter_crop_items(suspects_only=None)
 
     def clear(self) -> None:
         try:
@@ -482,8 +325,16 @@ class InspectorCache:
             raise ValueError("Destination directory is not empty.")
         shutil.copytree(self.root_dir, dst_dir, dirs_exist_ok=True)
 
-    def export_crops_to(self, dst_dir: str) -> int:
-        """Copy crop thumbnails from this session into ``dst_dir``. Returns file count."""
+    def export_crops_to(
+        self,
+        dst_dir: str,
+        *,
+        suspects_only: Optional[bool] = None,
+    ) -> int:
+        """Copy crop thumbnails into ``dst_dir``. Returns file count.
+
+        *suspects_only* ``False`` = typical only, ``True`` = suspects only, ``None`` = all.
+        """
         if not dst_dir:
             return 0
         os.makedirs(dst_dir, exist_ok=True)
@@ -492,6 +343,11 @@ class InspectorCache:
         seen: set[str] = set()
         for it in self._index.get("items") or []:
             if not isinstance(it, dict):
+                continue
+            flagged = bool(it.get("stat_suspect"))
+            if suspects_only is True and not flagged:
+                continue
+            if suspects_only is False and flagged:
                 continue
             cp = str(it.get("crop_path") or "")
             if not cp or cp in seen or not osp.isfile(cp):
@@ -502,16 +358,6 @@ class InspectorCache:
                 continue
             shutil.copy2(cp, dest)
             copied += 1
-        fn_dir = osp.join(self.root_dir, "crops_fn")
-        if osp.isdir(fn_dir):
-            for fn in os.listdir(fn_dir):
-                src = osp.join(fn_dir, fn)
-                if not osp.isfile(src):
-                    continue
-                dest = osp.join(dst_dir, fn)
-                if osp.abspath(src) != osp.abspath(dest):
-                    shutil.copy2(src, dest)
-                    copied += 1
         return copied
 
     def clear_session_crops(self) -> None:
@@ -526,17 +372,8 @@ class InspectorCache:
                     os.remove(cp)
                 except Exception:
                     pass
-        fn_dir = osp.join(self.root_dir, "crops_fn")
-        if osp.isdir(fn_dir):
-            for fn in os.listdir(fn_dir):
-                try:
-                    os.remove(osp.join(fn_dir, fn))
-                except Exception:
-                    pass
         if isinstance(self._index, dict):
             self._index["items"] = []
-            if isinstance(self._index.get("fn_results"), dict):
-                self._index["fn_results"] = {}
             self._index.setdefault("errors", [])
         self.save_index()
 
@@ -646,6 +483,9 @@ class InspectorCache:
                     shape_type=shape_type,
                     points=points,
                 )
+                geom = shape_relative_geometry(
+                    shape_type, points, iw, ih, mode
+                )
                 items.append(
                     dict(
                         image_path=image_path,
@@ -655,6 +495,9 @@ class InspectorCache:
                         shape_key=shape_key,
                         label=str(label),
                         shape_type=shape_type,
+                        image_w=int(iw),
+                        image_h=int(ih),
+                        geom=geom,
                         bbox=dict(
                             xmin=bbox.xmin,
                             ymin=bbox.ymin,
@@ -662,6 +505,7 @@ class InspectorCache:
                             ymax=bbox.ymax,
                         ),
                         crop_path=out_path,
+                        stat_suspect=False,
                     )
                 )
 
@@ -803,6 +647,9 @@ class InspectorCache:
                 shape_type=shape_type,
                 points=points,
             )
+            geom = shape_relative_geometry(
+                shape_type, points, int(image_w), int(image_h), mode
+            )
             new_items.append(
                 dict(
                     image_path=image_path,
@@ -812,6 +659,9 @@ class InspectorCache:
                     shape_key=shape_key,
                     label=str(label),
                     shape_type=shape_type,
+                    image_w=int(image_w),
+                    image_h=int(image_h),
+                    geom=geom,
                     bbox=dict(
                         xmin=bbox.xmin,
                         ymin=bbox.ymin,
@@ -819,6 +669,7 @@ class InspectorCache:
                         ymax=bbox.ymax,
                     ),
                     crop_path=out_path,
+                    stat_suspect=False,
                 )
             )
 
@@ -842,25 +693,8 @@ class InspectorCache:
             )
             if ip != image_path and ib != target_base:
                 continue
-            try:
-                out.append(
-                    CropItem(
-                        image_path=i["image_path"],
-                        label_json_path=i["label_json_path"],
-                        shape_index=int(i["shape_index"]),
-                        label=str(i.get("label", "")),
-                        shape_type=str(i.get("shape_type", "")),
-                        bbox=dict(i.get("bbox") or {}),
-                        crop_path=i["crop_path"],
-                        shape_key=_shape_key_for_item_dict(i),
-                        fp_backend=i.get("fp_backend"),
-                        fp_is_match=i.get("fp_is_match"),
-                        fp_confidence=i.get("fp_confidence"),
-                        fp_reason=i.get("fp_reason"),
-                        fp_error=i.get("fp_error"),
-                    )
-                )
-            except Exception:
-                continue
+            item = _crop_item_from_dict(i)
+            if item is not None:
+                out.append(item)
         return out
 

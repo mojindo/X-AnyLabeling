@@ -79,6 +79,7 @@ def _install_widget_controllers(widget) -> None:
     widget._inspector_progress = None
     widget._inspector_thread = None
     widget._inspector_worker = None
+    widget._inspector_aux_config = None
     widget._sticker_dock = None
     widget._label_jump_dialog = None
     widget._instance_occlusion_dialog = None

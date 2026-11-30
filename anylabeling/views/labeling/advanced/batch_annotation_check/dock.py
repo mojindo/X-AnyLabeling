@@ -64,16 +64,13 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
     # image_path, label_json_path, shape_index, shape_key
     inspectorItemClicked = QtCore.pyqtSignal(str, str, int, str)
     dockAboutToClose = QtCore.pyqtSignal()
-    exportCropsRequested = QtCore.pyqtSignal()
+    exportTypicalCropsRequested = QtCore.pyqtSignal()
+    exportSuspectCropsRequested = QtCore.pyqtSignal()
     clearSessionCropsRequested = QtCore.pyqtSignal()
     endBatchCheckRequested = QtCore.pyqtSignal()
-    runFalsePositiveClipRequested = QtCore.pyqtSignal(float)
-    editFpLabelPromptsRequested = QtCore.pyqtSignal()
-    fnItemClicked = QtCore.pyqtSignal(str, str, object)  # (image_path, label, bbox01)
 
-    _ROLE_FP_CLICK = Qt.ItemDataRole.UserRole
-    _ROLE_FN_CLICK = Qt.ItemDataRole.UserRole + 1
-    _ROLE_FP_ORPHAN = Qt.ItemDataRole.UserRole + 2
+    _ROLE_CROP_CLICK = Qt.ItemDataRole.UserRole
+    _ROLE_CROP_ORPHAN = Qt.ItemDataRole.UserRole + 1
 
     def __init__(self, parent: Optional[QtWidgets.QWidget] = None) -> None:
         super().__init__(parent)
@@ -97,62 +94,10 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         self._hint.setWordWrap(True)
         root_layout.addWidget(self._hint)
 
-        tools = QtWidgets.QHBoxLayout()
-        self._fp_thresh = QtWidgets.QDoubleSpinBox()
-        self._fp_thresh.setRange(0.0, 1.0)
-        self._fp_thresh.setSingleStep(0.01)
-        self._fp_thresh.setDecimals(3)
-        self._fp_thresh.setValue(0.40)
-        self._fp_thresh.setToolTip(
-            self.tr(
-                "Minimum probability that the crop matches the positive phrase "
-                "versus distractors (cabinet/pipe/background…). "
-                "Lower = fewer suspects; higher = stricter."
-            )
+        self._typical_section = QtWidgets.QLabel(
+            self.tr("Typical crops (excludes suspects)")
         )
-        tools.addWidget(self._fp_thresh)
-
-        self._fp_phrases_btn = QtWidgets.QPushButton(
-            self.tr("Label phrases…")
-        )
-        self._fp_phrases_btn.setToolTip(
-            self.tr(
-                "Map annotation labels to short Chinese phrases for Chinese-CLIP "
-                "(e.g. person → 人)."
-            )
-        )
-        self._fp_phrases_btn.clicked.connect(
-            self.editFpLabelPromptsRequested.emit
-        )
-        tools.addWidget(self._fp_phrases_btn)
-
-        self._run_fp_clip_btn = QtWidgets.QPushButton(
-            self.tr("Run FP check (Chinese-CLIP)")
-        )
-        self._run_fp_clip_btn.setToolTip(
-            self.tr(
-                "Contrastive Chinese-CLIP check (CPU): positive phrase vs "
-                "distractors. Suspect FP if another class wins or probability "
-                "is below the threshold. Confirm label phrases before running."
-            )
-        )
-        self._run_fp_clip_btn.clicked.connect(
-            lambda: self.runFalsePositiveClipRequested.emit(
-                float(self._fp_thresh.value())
-            )
-        )
-        tools.addWidget(self._run_fp_clip_btn)
-        tools.addStretch(1)
-        root_layout.addLayout(tools)
-
-        # Chinese-CLIP FP check is temporarily offline (weak for generic QA).
-        # Keep widgets for a later VLM-based replacement.
-        self._fp_thresh.hide()
-        self._fp_phrases_btn.hide()
-        self._run_fp_clip_btn.hide()
-
-        self._fp_section = QtWidgets.QLabel(self.tr("All crops (dataset)"))
-        self._fp_section.setStyleSheet("font-weight: 600;")
+        self._typical_section.setStyleSheet("font-weight: 600;")
 
         self._fp_list = QtWidgets.QListWidget()
         self._fp_list.setViewMode(QtWidgets.QListWidget.ViewMode.IconMode)
@@ -181,50 +126,53 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         fp_block_layout = QtWidgets.QVBoxLayout(fp_block)
         fp_block_layout.setContentsMargins(0, 0, 0, 0)
         fp_block_layout.setSpacing(6)
-        fp_block_layout.addWidget(self._fp_section)
+        fp_block_layout.addWidget(self._typical_section)
         fp_block_layout.addWidget(self._fp_list, 1)
 
-        self._fn_hint = QtWidgets.QLabel(
-            self.tr("FN candidates (yellow): click to show overlay on the image.")
+        self._suspect_hint = QtWidgets.QLabel(
+            self.tr(
+                "Suspect mislabels: flagged by auxiliary checks. "
+                "Click to open the image and highlight the annotation."
+            )
         )
-        self._fn_hint.setStyleSheet("color: #666;")
-        self._fn_hint.setWordWrap(True)
+        self._suspect_hint.setStyleSheet("color: #666;")
+        self._suspect_hint.setWordWrap(True)
 
-        self._fn_list = QtWidgets.QListWidget()
-        self._fn_list.setViewMode(QtWidgets.QListWidget.ViewMode.IconMode)
-        self._fn_list.setFlow(QtWidgets.QListWidget.Flow.LeftToRight)
-        self._fn_list.setWrapping(True)
-        self._fn_list.setResizeMode(QtWidgets.QListView.ResizeMode.Adjust)
-        self._fn_list.setMovement(QtWidgets.QListWidget.Movement.Static)
-        self._fn_list.setSpacing(8)
-        self._fn_list.setIconSize(QtCore.QSize(96, 96))
-        self._fn_list.setUniformItemSizes(True)
-        self._fn_list.setWordWrap(True)
-        self._fn_list.setVerticalScrollMode(
+        self._suspect_list = QtWidgets.QListWidget()
+        self._suspect_list.setViewMode(QtWidgets.QListWidget.ViewMode.IconMode)
+        self._suspect_list.setFlow(QtWidgets.QListWidget.Flow.LeftToRight)
+        self._suspect_list.setWrapping(True)
+        self._suspect_list.setResizeMode(QtWidgets.QListView.ResizeMode.Adjust)
+        self._suspect_list.setMovement(QtWidgets.QListWidget.Movement.Static)
+        self._suspect_list.setSpacing(8)
+        self._suspect_list.setIconSize(QtCore.QSize(96, 96))
+        self._suspect_list.setUniformItemSizes(True)
+        self._suspect_list.setWordWrap(True)
+        self._suspect_list.setVerticalScrollMode(
             QtWidgets.QAbstractItemView.ScrollMode.ScrollPerPixel
         )
-        self._fn_list.setHorizontalScrollBarPolicy(
+        self._suspect_list.setHorizontalScrollBarPolicy(
             Qt.ScrollBarPolicy.ScrollBarAlwaysOff
         )
-        self._fn_list.setMinimumHeight(80)
-        self._fn_list.setSizePolicy(
+        self._suspect_list.setMinimumHeight(80)
+        self._suspect_list.setSizePolicy(
             QtWidgets.QSizePolicy.Policy.Expanding,
             QtWidgets.QSizePolicy.Policy.Expanding,
         )
-        self._fn_list.itemClicked.connect(self._on_fn_item_clicked)
+        self._suspect_list.itemClicked.connect(self._on_crop_item_clicked)
 
-        fn_block = QtWidgets.QWidget()
-        fn_block_layout = QtWidgets.QVBoxLayout(fn_block)
-        fn_block_layout.setContentsMargins(0, 0, 0, 0)
-        fn_block_layout.setSpacing(6)
-        fn_block_layout.addWidget(self._fn_hint)
-        fn_block_layout.addWidget(self._fn_list, 1)
+        suspect_block = QtWidgets.QWidget()
+        suspect_block_layout = QtWidgets.QVBoxLayout(suspect_block)
+        suspect_block_layout.setContentsMargins(0, 0, 0, 0)
+        suspect_block_layout.setSpacing(6)
+        suspect_block_layout.addWidget(self._suspect_hint)
+        suspect_block_layout.addWidget(self._suspect_list, 1)
 
         self._lists_splitter = QtWidgets.QSplitter(Qt.Orientation.Vertical)
         self._lists_splitter.setChildrenCollapsible(False)
         self._lists_splitter.setHandleWidth(6)
         self._lists_splitter.addWidget(fp_block)
-        self._lists_splitter.addWidget(fn_block)
+        self._lists_splitter.addWidget(suspect_block)
         self._lists_splitter.setStretchFactor(0, 1)
         self._lists_splitter.setStretchFactor(1, 1)
         self._lists_splitter.setSizes([340, 260])
@@ -232,14 +180,31 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         root_layout.addWidget(self._lists_splitter, 1)
 
         session_row = QtWidgets.QHBoxLayout()
-        self._export_crops_btn = QtWidgets.QPushButton(self.tr("Export crops…"))
-        self._export_crops_btn.setToolTip(
-            self.tr("Copy all session crop thumbnails to a folder.")
+        self._export_typical_btn = QtWidgets.QPushButton(
+            self.tr("Export typical crops…")
         )
-        self._export_crops_btn.clicked.connect(
-            self.exportCropsRequested.emit
+        self._export_typical_btn.setToolTip(
+            self.tr(
+                "Copy typical (non-suspect) session crop thumbnails to a folder."
+            )
         )
-        session_row.addWidget(self._export_crops_btn)
+        self._export_typical_btn.clicked.connect(
+            self.exportTypicalCropsRequested.emit
+        )
+        session_row.addWidget(self._export_typical_btn)
+
+        self._export_suspect_btn = QtWidgets.QPushButton(
+            self.tr("Export suspect crops…")
+        )
+        self._export_suspect_btn.setToolTip(
+            self.tr(
+                "Copy suspect mislabel session crop thumbnails to a folder."
+            )
+        )
+        self._export_suspect_btn.clicked.connect(
+            self.exportSuspectCropsRequested.emit
+        )
+        session_row.addWidget(self._export_suspect_btn)
 
         self._clear_crops_btn = QtWidgets.QPushButton(
             self.tr("Clear session crops")
@@ -272,7 +237,9 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         self._icon_cache_max = 600
         self._icon_job_token = 0
         self._fp_icon_jobs: List[tuple[int, QtWidgets.QListWidgetItem, str]] = []
-        self._fn_icon_jobs: List[tuple[int, QtWidgets.QListWidgetItem, str]] = []
+        self._suspect_icon_jobs: List[
+            tuple[int, QtWidgets.QListWidgetItem, str]
+        ] = []
         self._icon_loader_timer: Optional[QtCore.QTimer] = None
         self._fp_highlight_item: Optional[QtWidgets.QListWidgetItem] = None
         self._fp_highlight_saved_bg: Optional[QtGui.QBrush] = None
@@ -315,11 +282,11 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         self.clear_fp_highlight()
         self._icon_job_token += 1
         self._fp_icon_jobs = []
-        self._fn_icon_jobs = []
+        self._suspect_icon_jobs = []
         self._stop_icon_loader()
 
         self._fp_list.clear()
-        self._fn_list.clear()
+        self._suspect_list.clear()
 
     def _drain_icon_jobs(self) -> None:
         token = self._icon_job_token
@@ -342,13 +309,13 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
                 item.setIcon(ic)
             drained += 1
 
-        while drained < batch and self._fn_icon_jobs:
-            t, item, path = self._fn_icon_jobs.pop(0)
+        while drained < batch and self._suspect_icon_jobs:
+            t, item, path = self._suspect_icon_jobs.pop(0)
             if t != token:
                 drained += 1
                 continue
             try:
-                if item.listWidget() is not self._fn_list:
+                if item.listWidget() is not self._suspect_list:
                     drained += 1
                     continue
             except Exception:
@@ -359,7 +326,7 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
                 item.setIcon(ic)
             drained += 1
 
-        if not self._fp_icon_jobs and not self._fn_icon_jobs:
+        if not self._fp_icon_jobs and not self._suspect_icon_jobs:
             self._stop_icon_loader()
 
     def _ensure_icon_timer(self) -> None:
@@ -369,27 +336,28 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
             self._icon_loader_timer.timeout.connect(self._drain_icon_jobs)
             self._icon_loader_timer.start()
 
-    def _on_fp_item_clicked(self, item: QtWidgets.QListWidgetItem) -> None:
-        data = item.data(self._ROLE_FP_CLICK)
+    def _on_crop_item_clicked(self, item: QtWidgets.QListWidgetItem) -> None:
+        data = item.data(self._ROLE_CROP_CLICK)
         if not isinstance(data, tuple) or len(data) < 3:
             return
-        if bool(item.data(self._ROLE_FP_ORPHAN)):
+        if bool(item.data(self._ROLE_CROP_ORPHAN)):
             return
         image_path = str(data[0])
         label_json_path = str(data[1])
         shape_index = int(data[2])
         shape_key = str(data[3]) if len(data) >= 4 else ""
-        self.focus_fp_crop(image_path, shape_index, shape_key=shape_key)
+        self.focus_crop_thumbnail(
+            image_path,
+            shape_index,
+            shape_key=shape_key,
+            suspect_list=item.listWidget() is self._suspect_list,
+        )
         self.inspectorItemClicked.emit(
             image_path, label_json_path, shape_index, shape_key
         )
 
-    def _on_fn_item_clicked(self, item: QtWidgets.QListWidgetItem) -> None:
-        data = item.data(self._ROLE_FN_CLICK)
-        if not isinstance(data, tuple) or len(data) != 3:
-            return
-        image_path, label, bbox01 = data[0], data[1], data[2]
-        self.fnItemClicked.emit(str(image_path), str(label), bbox01)
+    def _on_fp_item_clicked(self, item: QtWidgets.QListWidgetItem) -> None:
+        self._on_crop_item_clicked(item)
 
     def _schedule_restore_list_scroll(
         self, list_widget: QtWidgets.QListWidget, y: int
@@ -426,8 +394,13 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         self._fp_highlight_item = None
         self._fp_highlight_saved_bg = None
 
-    def focus_fp_crop(
-        self, image_path: str, shape_index: int, *, shape_key: str = ""
+    def focus_crop_thumbnail(
+        self,
+        image_path: str,
+        shape_index: int,
+        *,
+        shape_key: str = "",
+        suspect_list: bool = False,
     ) -> None:
         """Scroll to the matching thumbnail and highlight it."""
 
@@ -436,17 +409,19 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         if not shape_key and int(shape_index) < 0:
             return
 
+        list_widget = self._suspect_list if suspect_list else self._fp_list
+
         def _do() -> None:
             target_si = int(shape_index)
             target_key = str(shape_key or "")
             self.clear_fp_highlight()
-            for row in range(self._fp_list.count()):
-                lw_item = self._fp_list.item(row)
+            for row in range(list_widget.count()):
+                lw_item = list_widget.item(row)
                 if lw_item is None:
                     continue
-                if bool(lw_item.data(self._ROLE_FP_ORPHAN)):
+                if bool(lw_item.data(self._ROLE_CROP_ORPHAN)):
                     continue
-                data = lw_item.data(self._ROLE_FP_CLICK)
+                data = lw_item.data(self._ROLE_CROP_CLICK)
                 if not isinstance(data, tuple) or len(data) < 3:
                     continue
                 ip, _lj, si = data[0], data[1], data[2]
@@ -463,8 +438,8 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
                 lw_item.setBackground(
                     QtGui.QBrush(QtGui.QColor(70, 150, 255, 140))
                 )
-                self._fp_list.setCurrentItem(lw_item)
-                self._fp_list.scrollToItem(
+                list_widget.setCurrentItem(lw_item)
+                list_widget.scrollToItem(
                     lw_item,
                     QtWidgets.QAbstractItemView.ScrollHint.PositionAtCenter,
                 )
@@ -472,34 +447,42 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
 
         QtCore.QTimer.singleShot(0, _do)
 
+    def focus_fp_crop(
+        self, image_path: str, shape_index: int, *, shape_key: str = ""
+    ) -> None:
+        self.focus_crop_thumbnail(
+            image_path, shape_index, shape_key=shape_key, suspect_list=False
+        )
+
     def mark_fp_orphans_by_keys(self, shape_keys: Iterable[str]) -> None:
         """Gray out crop tiles whose shapes were deleted — no list rebuild."""
         keys = {str(k) for k in (shape_keys or []) if str(k)}
         if not keys:
             return
-        for row in range(self._fp_list.count()):
-            lw_item = self._fp_list.item(row)
-            if lw_item is None:
-                continue
-            data = lw_item.data(self._ROLE_FP_CLICK)
-            if not isinstance(data, tuple) or len(data) < 4:
-                continue
-            sk = str(data[3] or "")
-            if sk not in keys:
-                continue
-            lw_item.setData(self._ROLE_FP_ORPHAN, True)
-            lw_item.setBackground(
-                QtGui.QBrush(QtGui.QColor(120, 120, 120, 90))
-            )
-            tip = lw_item.toolTip() or ""
-            if "deleted" not in tip.lower():
-                lw_item.setToolTip(
-                    (tip + "\n" if tip else "")
-                    + self.tr("Annotation deleted (crop kept for reference)")
+        for list_widget in (self._fp_list, self._suspect_list):
+            for row in range(list_widget.count()):
+                lw_item = list_widget.item(row)
+                if lw_item is None:
+                    continue
+                data = lw_item.data(self._ROLE_CROP_CLICK)
+                if not isinstance(data, tuple) or len(data) < 4:
+                    continue
+                sk = str(data[3] or "")
+                if sk not in keys:
+                    continue
+                lw_item.setData(self._ROLE_CROP_ORPHAN, True)
+                lw_item.setBackground(
+                    QtGui.QBrush(QtGui.QColor(120, 120, 120, 90))
                 )
-            if self._fp_highlight_item is lw_item:
-                self._fp_highlight_item = None
-                self._fp_highlight_saved_bg = None
+                tip = lw_item.toolTip() or ""
+                if "deleted" not in tip.lower():
+                    lw_item.setToolTip(
+                        (tip + "\n" if tip else "")
+                        + self.tr("Annotation deleted (crop kept for reference)")
+                    )
+                if self._fp_highlight_item is lw_item:
+                    self._fp_highlight_item = None
+                    self._fp_highlight_saved_bg = None
 
     def set_items(self, items: Iterable[object]) -> None:
         """
@@ -514,31 +497,13 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         self._stop_icon_loader()
         token = self._icon_job_token
 
-        item_list = list(items)
-
-        def _fp_sort_key(it: object):
-            # Suspect FP first, then errors, then by ascending confidence.
-            is_match = getattr(it, "fp_is_match", None)
-            err = getattr(it, "fp_error", None)
-            conf = getattr(it, "fp_confidence", None)
-            try:
-                conf_v = float(conf) if conf is not None else 1.0
-            except Exception:
-                conf_v = 1.0
-            if err:
-                rank = 1
-            elif is_match is False:
-                rank = 0
-            elif is_match is True:
-                rank = 3
-            else:
-                rank = 2
-            return (rank, conf_v)
-
-        try:
-            item_list.sort(key=_fp_sort_key)
-        except Exception:
-            pass
+        item_list = sorted(
+            list(items),
+            key=lambda it: (
+                str(getattr(it, "label", "")).lower(),
+                str(getattr(it, "image_path", "")),
+            ),
+        )
 
         for it in item_list:
             try:
@@ -563,14 +528,7 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
 
             base = osp.basename(str(image_path))
             short = base if len(base) <= 18 else base[:15] + "…"
-            score_txt = ""
-            try:
-                conf = getattr(it, "fp_confidence", None)
-                if isinstance(conf, (int, float)):
-                    score_txt = f"\n{float(conf):.2f}"
-            except Exception:
-                score_txt = ""
-            text = f"{label}{score_txt}\n{short}" if label else f"{short}{score_txt}"
+            text = f"{label}\n{short}" if label else short
 
             lw_item = QtWidgets.QListWidgetItem(text)
             lw_item.setTextAlignment(
@@ -578,7 +536,7 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
             )
             lw_item.setSizeHint(QtCore.QSize(110, 124))
             lw_item.setData(
-                self._ROLE_FP_CLICK,
+                self._ROLE_CROP_CLICK,
                 (
                     str(image_path),
                     str(label_json_path),
@@ -586,32 +544,9 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
                     str(shape_key),
                 ),
             )
-            lw_item.setData(self._ROLE_FP_ORPHAN, False)
+            lw_item.setData(self._ROLE_CROP_ORPHAN, False)
             tip_lines = [str(image_path), str(crop_path)]
-            try:
-                reason = getattr(it, "fp_reason", None)
-                if reason:
-                    tip_lines.append(str(reason))
-                conf = getattr(it, "fp_confidence", None)
-                if isinstance(conf, (int, float)):
-                    tip_lines.append(f"pos_prob={float(conf):.3f}")
-            except Exception:
-                pass
             lw_item.setToolTip("\n".join(tip_lines))
-
-            try:
-                fp_is_match = getattr(it, "fp_is_match", None)
-                fp_err = getattr(it, "fp_error", None)
-                if fp_err:
-                    lw_item.setBackground(
-                        QtGui.QBrush(QtGui.QColor(255, 165, 0, 80))
-                    )
-                elif fp_is_match is False:
-                    lw_item.setBackground(
-                        QtGui.QBrush(QtGui.QColor(255, 0, 0, 80))
-                    )
-            except Exception:
-                pass
 
             if crop_path:
                 self._fp_icon_jobs.append((token, lw_item, str(crop_path)))
@@ -622,19 +557,28 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
         if self._fp_icon_jobs:
             self._ensure_icon_timer()
 
-    def set_fn_items(self, items: Iterable[object]) -> None:
-        fn_scroll_y = self._fn_list.verticalScrollBar().value()
-        self._fn_list.clear()
-        self._fn_icon_jobs = []
-        # FP queue may still run; only stop timer if both empty after drain
+    def set_suspect_items(self, items: Iterable[object]) -> None:
+        suspect_scroll_y = self._suspect_list.verticalScrollBar().value()
+        self._suspect_list.clear()
+        self._suspect_icon_jobs = []
         token = self._icon_job_token
 
-        for it in items:
+        item_list = sorted(
+            list(items),
+            key=lambda it: (
+                str(getattr(it, "label", "")).lower(),
+                str(getattr(it, "image_path", "")),
+            ),
+        )
+
+        for it in item_list:
             try:
-                image_path = getattr(it, "fn_source_image_path")
+                image_path = getattr(it, "image_path")
+                label_json_path = getattr(it, "label_json_path")
+                shape_index = int(getattr(it, "shape_index"))
                 crop_path = getattr(it, "crop_path")
-                label = str(getattr(it, "fn_label", ""))
-                bbox01 = getattr(it, "fn_bbox01", None)
+                label = str(getattr(it, "label", ""))
+                shape_key = str(getattr(it, "shape_key", "") or "")
             except Exception:
                 continue
 
@@ -648,17 +592,29 @@ class AnnotationInspectorDock(QtWidgets.QDockWidget):
             )
             lw_item.setSizeHint(QtCore.QSize(110, 124))
             lw_item.setData(
-                self._ROLE_FN_CLICK,
-                (str(image_path), label, bbox01),
+                self._ROLE_CROP_CLICK,
+                (
+                    str(image_path),
+                    str(label_json_path),
+                    int(shape_index),
+                    str(shape_key),
+                ),
             )
-            lw_item.setBackground(QtGui.QBrush(QtGui.QColor(255, 255, 0, 90)))
-            lw_item.setToolTip(str(image_path))
+            lw_item.setData(self._ROLE_CROP_ORPHAN, False)
+            tip_lines = [str(image_path), str(crop_path)]
+            reason = getattr(it, "stat_reason", None)
+            if reason:
+                tip_lines.append(str(reason))
+            lw_item.setToolTip("\n".join(tip_lines))
+            lw_item.setBackground(QtGui.QBrush(QtGui.QColor(255, 140, 60, 100)))
 
             if crop_path:
-                self._fn_icon_jobs.append((token, lw_item, str(crop_path)))
-            self._fn_list.addItem(lw_item)
+                self._suspect_icon_jobs.append(
+                    (token, lw_item, str(crop_path))
+                )
+            self._suspect_list.addItem(lw_item)
 
-        self._schedule_restore_list_scroll(self._fn_list, fn_scroll_y)
+        self._schedule_restore_list_scroll(self._suspect_list, suspect_scroll_y)
 
-        if self._fn_icon_jobs or self._fp_icon_jobs:
+        if self._suspect_icon_jobs or self._fp_icon_jobs:
             self._ensure_icon_timer()

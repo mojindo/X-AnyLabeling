@@ -622,82 +622,67 @@ Warnings:
 </context><context>
     <name>AnnotationInspectorDock</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="81" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="78" />
         <source>Batch Annotation Check</source>
         <translation>批量标注检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="94" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="91" />
         <source>Click a crop to open its image and highlight the annotation.</source>
         <translation>点击裁剪图可打开对应图片并高亮标注。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="107" />
-        <source>Minimum probability that the crop matches the positive phrase versus distractors (cabinet/pipe/background…). Lower = fewer suspects; higher = stricter.</source>
-        <translation>裁剪图相对负类（柜子/管道/背景等）属于正类短语的最小概率。越低越宽松，越高越严格。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="116" />
-        <source>Label phrases…</source>
-        <translation>标签短语…</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="119" />
-        <source>Map annotation labels to short Chinese phrases for Chinese-CLIP (e.g. person → 人).</source>
-        <translation>将标注标签映射为 Chinese-CLIP 使用的简短中文短语（例如 person → 人）。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="130" />
-        <source>Run FP check (Chinese-CLIP)</source>
-        <translation>运行误标检查（Chinese-CLIP）</translation>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="98" />
+        <source>Typical crops (excludes suspects)</source>
+        <translation>常规裁图（已排除疑是误标）</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="133" />
-        <source>Contrastive Chinese-CLIP check (CPU): positive phrase vs distractors. Suspect FP if another class wins or probability is below the threshold. Confirm label phrases before running.</source>
-        <translation>对比式 Chinese-CLIP 检查（CPU）：正类短语对比负类。若负类胜出或正类概率低于阈值，则标为疑似误标。运行前会确认标签短语。</translation>
+        <source>Suspect mislabels: flagged by auxiliary checks. Click to open the image and highlight the annotation.</source>
+        <translation>疑是误标：由辅助检查筛出。点击打开图片并高亮该标注。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="154" />
-        <source>All crops (dataset)</source>
-        <translation>全部裁剪图（数据集）</translation>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="184" />
+        <source>Export typical crops…</source>
+        <translation>导出常规裁图…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="188" />
-        <source>FN candidates (yellow): click to show overlay on the image.</source>
-        <translation>漏标候选（黄色）：点击可在图像上显示叠加框。</translation>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="187" />
+        <source>Copy typical (non-suspect) session crop thumbnails to a folder.</source>
+        <translation>将本会话中常规（非疑是误标）裁图复制到指定文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="235" />
-        <source>Export crops…</source>
-        <translation>导出小图…</translation>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="197" />
+        <source>Export suspect crops…</source>
+        <translation>导出疑是误标…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="237" />
-        <source>Copy all session crop thumbnails to a folder.</source>
-        <translation>将本次会话全部裁剪小图复制到指定文件夹。</translation>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="200" />
+        <source>Copy suspect mislabel session crop thumbnails to a folder.</source>
+        <translation>将本会话中疑是误标裁图复制到指定文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="245" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="210" />
         <source>Clear session crops</source>
         <translation>一键清除小图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="248" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="213" />
         <source>Delete all thumbnails generated in this batch-check session.</source>
         <translation>删除本次批量标注检查生成的全部小图。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="256" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="221" />
         <source>End Batch Check</source>
         <translation>结束批量检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="259" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="224" />
         <source>Close batch annotation check (you can also use the Advanced menu toggle).</source>
         <translation>关闭批量标注检查（仍可通过「高级功能」菜单开关进入/退出）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="498" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="481" />
         <source>Annotation deleted (crop kept for reference)</source>
         <translation>标注已删除（裁剪图保留供参考）</translation>
     </message>
@@ -4966,28 +4951,6 @@ Original images backed up to:
         <translation>选择导出目录</translation>
     </message>
 </context><context>
-    <name>FpLabelPromptDialog</name>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="25" />
-        <source>Chinese-CLIP label phrases</source>
-        <translation>Chinese-CLIP 标签短语</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="36" />
-        <source>Map each annotation label to a short Chinese phrase for Chinese-CLIP. Example: person → 人. Leave blank to use the label text as-is.</source>
-        <translation>为每个标注标签填写供 Chinese-CLIP 使用的简短中文短语。例如：person → 人。留空则直接使用标签原文。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="48" />
-        <source>Label</source>
-        <translation>标签</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="48" />
-        <source>Chinese phrase</source>
-        <translation>中文短语</translation>
-    </message>
-</context><context>
     <name>FrameExtractionDialog</name>
     <message>
         <location filename="..\..\views\labeling\utils\video.py" line="44" />
@@ -6378,58 +6341,64 @@ Original images backed up to:
 </context><context>
     <name>InstanceOcclusionDialog</name>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="110" />
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="37" />
         <source>Instance Occlusion</source>
         <translation>实例遮挡</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="62" />
-        <source>Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.</source>
-        <translation>选择一个或多个实例标签。仅勾选的标签在画布上显示半透明掩码（与「视图 → 显示掩码」相同）；未勾选的标签不显示掩码。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="72" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="66" />
         <source>Search:</source>
         <translation type="unfinished">搜索：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="75" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="119" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="69" />
         <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
         <translation type="unfinished">模糊筛选标签（如 car、c a r、red car）…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="121" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="86" />
         <source>Select All</source>
         <translation type="unfinished">全选</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="95" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="122" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="89" />
         <source>Clear</source>
         <translation type="unfinished">清除</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="98" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="123" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
         <source>Refresh Labels</source>
         <translation type="unfinished">刷新标签</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="101" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="125" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="95" />
         <source>Reload labels from the open dataset.</source>
         <translation>从当前打开的数据集重新加载标签。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="223" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="110" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="112" />
+        <source>Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.</source>
+        <translation>选择一个或多个实例标签。仅勾选的标签在画布上显示半透明掩码（与「视图 → 显示掩码」相同）；未勾选的标签不显示掩码。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="244" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="128" />
         <source>Select at least one label.</source>
         <translation type="unfinished">请至少选择一个标签。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="136" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="157" />
         <source>{label} ({count})</source>
         <translation>{label}（{count}）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="220" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="241" />
         <source>{count} label(s) showing masks.</source>
         <translation>已为 {count} 个标签显示掩码。</translation>
     </message>
@@ -9241,230 +9210,214 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>对象文本描述</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="249" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="127" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="116" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="131" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="120" />
         <source>Dataset Statistics</source>
         <translation>数据集统计</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="172" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="157" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="117" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="176" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="161" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="121" />
         <source>No images loaded.</source>
         <translation>未加载图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="128" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="132" />
         <source>Failed to open dialog: %s</source>
         <translation>无法打开对话框：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="221" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="204" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="139" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="143" />
         <source>Please open an image folder first.</source>
         <translation>请先打开图片文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="148" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="152" />
         <source>Failed to open: %s</source>
         <translation>无法打开：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="156" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="160" />
         <source>Annotation Compare</source>
         <translation>标注比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="171" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="175" />
         <source>Model Evaluation</source>
         <translation>模型评测</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="186" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="190" />
         <source>Clear Compare Results</source>
         <translation>清除比对结果</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="187" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="191" />
         <source>Please load an image folder before proceeding!</source>
         <translation>请先加载图片文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="203" />
-        <source>Instance Occlusion</source>
-        <translation>实例遮挡</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="220" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="222" />
         <source>Jump by Labels</source>
         <translation>按标签跳转</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="253" />
         <source>Batch image quality metrics and annotation distribution</source>
         <translation>批量图像质量指标与标注分布统计</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="254" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="256" />
         <source>Dataset Split…</source>
         <translation>数据集划分…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="264" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="266" />
         <source>Write train/val/test/all.txt lists by ratio</source>
         <translation>按权重比例生成 train/val/test/all.txt 列表</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="267" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
         <source>Batch Annotation Check</source>
         <translation>批量标注检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="271" />
         <source>Build/browse crop cache and highlight annotations (batch QA)</source>
         <translation>构建/浏览裁图缓存并高亮标注（批量质检）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="276" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="278" />
         <source>Label Deduplication…</source>
         <translation>标注去重…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="285" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="287" />
         <source>Remove same-class high-IoU duplicate boxes</source>
         <translation>移除同类高 IoU 重复框</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="288" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="290" />
         <source>Dataset Rename…</source>
         <translation>数据集批量重命名…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="297" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="299" />
         <source>Batch-rename images and sync JSON / imagePath</source>
         <translation>批量重命名图片并同步 JSON / imagePath</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="300" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
         <source>Annotation Compare…</source>
         <translation>标注比对…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="304" />
         <source>Compare GT JSON with YOLO predictions</source>
         <translation>将 GT JSON 与 YOLO 预测结果比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="305" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
         <source>Model Evaluation…</source>
         <translation>模型评测…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="309" />
         <source>Mark false negatives / false positives vs GT</source>
         <translation>相对 GT 标记误报与漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="310" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
         <source>Clear Compare Results…</source>
         <translation>清除比对/评测结果…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
         <source>Clear annotation-compare and model-eval marks</source>
         <translation>清除标注比对与模型评测标记</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="315" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
         <source>Sticker</source>
         <translation>素材自动贴图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="319" />
         <source>Auto overlay materials to address insufficient samples</source>
         <translation>自动贴图以缓解样本不足</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="320" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
         <source>Dataset Desensitization</source>
         <translation>数据脱敏</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="324" />
         <source>Pixelate masked regions on the current image for dataset privacy</source>
         <translation>对当前图像蒙版区域打马赛克以保护隐私</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="327" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="329" />
         <source>Annotation Filter…</source>
         <translation>标注过滤…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="336" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="338" />
         <source>Move images/JSON by bounding-box size thresholds</source>
         <translation>按包围盒尺寸阈值移动图片/JSON</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="339" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="341" />
         <source>Dataset Filter…</source>
         <translation>数据筛选…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="348" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="350" />
         <source>Copy or move images/JSON by selected labels or empty annotations</source>
         <translation>按所选标签或空标注复制/移动图片与 JSON</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="353" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="355" />
         <source>Dataset Dedup…</source>
         <translation>数据集去重…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="362" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="364" />
         <source>Find near-duplicate images in the open folder and delete extras</source>
         <translation>在当前打开的文件夹中查找近重复图片并删除多余项</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="368" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="370" />
         <source>Refined Matting…</source>
         <translation>精细抠图…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="377" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="379" />
         <source>Export RGBA crops via RMBG: fine (crop then refine) or fast (full image then crop)</source>
         <translation>用 RMBG 导出 RGBA 素材：精细（先裁后抠）或快速（全图抠图再裁）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="383" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="385" />
         <source>Image Augmentation…</source>
         <translation>数据增强…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="392" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="394" />
         <source>Apply one photometric augmentation per image and save images with JSON</source>
         <translation>每张原图只做一种图像增强，并保存增强后的图片和标注</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="398" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
         <source>Jump by Labels…</source>
         <translation>按标签跳转…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="402" />
         <source>Select labels and jump to previous/next image containing any of them</source>
         <translation>选择标签并跳到包含任一类别的上一张/下一张图片</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="405" />
-        <source>Instance Occlusion…</source>
-        <translation>实例遮挡…</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="407" />
-        <source>Show semi-transparent masks only for selected instance labels</source>
-        <translation>仅为选中的实例标签显示半透明掩码</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\utils\export.py" line="116" />
@@ -14786,6 +14739,180 @@ The main application remains available.</source>
         <translation>删除</translation>
     </message>
 </context><context>
+    <name>SelectInspectorLabelsDialog</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="42" />
+        <source>Select labels</source>
+        <translation type="unfinished">选择标签</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="51" />
+        <source>Select one or more labels to inspect.</source>
+        <translation type="unfinished">选择一个或多个要检查的标签。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="55" />
+        <source>Crop mode: HBB = axis-aligned box; OBB = rotated box (PNG); SEG = polygon mask (PNG).</source>
+        <translation type="unfinished">裁图模式：HBB=水平框；OBB=旋转框（PNG）；SEG=多边形蒙版（PNG）。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="64" />
+        <source>HBB (horizontal box)</source>
+        <translation type="unfinished">HBB（水平框）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="65" />
+        <source>OBB (oriented box)</source>
+        <translation type="unfinished">OBB（旋转框）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="66" />
+        <source>SEG (segmentation)</source>
+        <translation type="unfinished">SEG（分割）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="75" />
+        <source>OBB: rectify to upright (0°/180°, HBB-like)</source>
+        <translation type="unfinished">OBB：矫正为竖直（0°/180°，类 HBB）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="85" />
+        <source>Image index range (1 = first in folder, inclusive). Only images in this range are included when building the cache.</source>
+        <translation type="unfinished">图片索引范围（1=文件夹首张，含端点）。仅范围内图片参与建缓存。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="93" />
+        <source>From:</source>
+        <translation type="unfinished">从：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="98" />
+        <source>To:</source>
+        <translation type="unfinished">到：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="104" />
+        <source>Total: {n}</source>
+        <translation type="unfinished">合计：{n}</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="110" />
+        <source>Crop padding (px):</source>
+        <translation type="unfinished">裁图外扩（像素）：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="118" />
+        <source>Auxiliary checks</source>
+        <translation>辅助检查</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="121" />
+        <source>Statistical metrics (size outliers)</source>
+        <translation>统计指标判定（尺寸离群）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="124" />
+        <source>Per label: relative area and aspect ratio are z-scored, binned, and grouped into dense scale modes. Tiny islands and tail distances within large islands are flagged.</source>
+        <translation>按标签：相对面积与宽高比标准化后分箱，连通稠密区为尺度模式；过小岛屿及大岛内距离尾部实例标为异常。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="134" />
+        <source>Min samples per label:</source>
+        <translation>每标签最少样本数：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="139" />
+        <source>Skip statistical check for this label when instance count is below this.</source>
+        <translation>该标签实例数低于此值时跳过统计检查。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="146" />
+        <source>Min island size (instances):</source>
+        <translation>最小岛屿规模（实例数）：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="152" />
+        <source>Connected grid regions with fewer instances are treated as suspect.</source>
+        <translation>连通网格区域实例数低于此值的整片标为疑是误标。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="159" />
+        <source>Grid bins per axis:</source>
+        <translation>每轴分箱数：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="167" />
+        <source>Large-island tail percentile:</source>
+        <translation>大岛内尾部距离分位：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="174" />
+        <source>Within each large island, instances farther than this in-cluster distance percentile are also flagged.</source>
+        <translation>在每个大尺度岛内，距群内中心超过该分位距离的实例也会标为异常。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="182" />
+        <source>Relative area</source>
+        <translation>相对面积</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="184" />
+        <source>Bounding-box area divided by image area (scale within the image).</source>
+        <translation>框面积除以整图面积（图内相对尺度）。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="188" />
+        <source>Aspect ratio</source>
+        <translation>宽高比</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="190" />
+        <source>Long side divided by short side (shape, scale-invariant).</source>
+        <translation>长边除以短边（形状，与绝对尺度无关）。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="199" />
+        <source>Image feature check (coming soon)</source>
+        <translation>图像特征判定（即将推出）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="203" />
+        <source>Multimodal model check (coming soon)</source>
+        <translation>多模态大模型判定（即将推出）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="218" />
+        <source>OK</source>
+        <translation type="unfinished">确认</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="219" />
+        <source>Cancel</source>
+        <translation type="unfinished">取消</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="259" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="250" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="240" />
+        <source>Batch Annotation Check</source>
+        <translation type="unfinished">批量标注检查</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="241" />
+        <source>Invalid image range: start index must not be greater than end.</source>
+        <translation type="unfinished">索引范围无效：起始不能大于结束。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="251" />
+        <source>No labels selected.</source>
+        <translation type="unfinished">未选择标签。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="260" />
+        <source>Select at least one metric (relative area or aspect ratio).</source>
+        <translation>请至少选择一项指标（相对面积或宽高比）。</translation>
+    </message>
+</context><context>
     <name>SettingsDialog</name>
     <message>
         <location filename="..\..\views\labeling\settings\dialog.py" line="393" />
@@ -18013,263 +18140,138 @@ Response preview:
 </context><context>
     <name>_BatchCheckWidgetMethods</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="215" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="98" />
         <source>No images loaded</source>
         <translation>未加载图片</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="216" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="99" />
         <source>Please load an image folder before using Batch Annotation Check.</source>
         <translation>使用批量标注检查前请先加载图片文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1200" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1183" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1168" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1159" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1153" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="965" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="892" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="733" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="705" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="654" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="638" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="603" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="525" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="502" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="274" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="235" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="697" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="680" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="665" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="656" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="650" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="449" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="376" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="166" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="127" />
         <source>Batch Annotation Check</source>
         <translation>批量标注检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="238" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="130" />
         <source>Use an existing crop cache, or build a new cache for the selected labels?</source>
         <translation>使用已有裁图缓存，还是为所选标签新建缓存？</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="243" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="135" />
         <source>Import cache…</source>
         <translation>导入缓存…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="246" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="138" />
         <source>Build new</source>
         <translation>新建</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1210" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="900" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="649" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="496" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="249" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="707" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="384" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="141" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="262" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="154" />
         <source>Select Batch Annotation Check cache directory</source>
         <translation>选择批量标注检查缓存目录</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="275" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="167" />
         <source>Invalid cache directory. Expect index.json and crops/ under the folder.</source>
         <translation>缓存目录无效。文件夹下应含 index.json 与 crops/。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="380" />
-        <source>Select labels</source>
-        <translation>选择标签</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="386" />
-        <source>Select one or more labels to inspect.</source>
-        <translation>选择一个或多个要检查的标签。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="391" />
-        <source>Crop mode: HBB = axis-aligned box; OBB = rotated box (PNG); SEG = polygon mask (PNG).</source>
-        <translation>裁图模式：HBB=水平框；OBB=旋转框（PNG）；SEG=多边形蒙版（PNG）。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="401" />
-        <source>HBB (horizontal box)</source>
-        <translation>HBB（水平框）</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="402" />
-        <source>OBB (oriented box)</source>
-        <translation>OBB（旋转框）</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="403" />
-        <source>SEG (segmentation)</source>
-        <translation>SEG（分割）</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="412" />
-        <source>OBB: rectify to upright (0°/180°, HBB-like)</source>
-        <translation>OBB：矫正为竖直（0°/180°，类 HBB）</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="416" />
-        <source>When enabled, warped OBB crops are deskewed. When off, crops keep the original rotation with transparency.</source>
-        <translation>启用时对 OBB 裁图去歪斜；关闭时保留原旋转与透明通道。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="430" />
-        <source>Image index range (1 = first in folder, inclusive). Only images in this range are included when building the cache.</source>
-        <translation>图片索引范围（1=文件夹首张，含端点）。仅范围内图片参与建缓存。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="440" />
-        <source>From:</source>
-        <translation>从：</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="444" />
-        <source>First image index (1-based).</source>
-        <translation>首张图片索引（从 1 起）。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="446" />
-        <source>To:</source>
-        <translation>到：</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="450" />
-        <source>Last image index (1-based).</source>
-        <translation>末张图片索引（从 1 起）。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="453" />
-        <source>Total: {n}</source>
-        <translation>合计：{n}</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="460" />
-        <source>Crop padding (px):</source>
-        <translation>裁图外扩（像素）：</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="465" />
-        <source>Expand each crop rectangle by this many pixels on all sides (clamped to the image border). Applies to HBB, OBB, and SEG.</source>
-        <translation>裁切矩形四边各外扩指定像素（不超出图像边界）。适用于 HBB、OBB、SEG。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="495" />
-        <source>OK</source>
-        <translation>确认</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="503" />
-        <source>Invalid image range: start index must not be greater than end.</source>
-        <translation>索引范围无效：起始不能大于结束。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="526" />
-        <source>No labels selected.</source>
-        <translation>未选择标签。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="604" />
-        <source>No labels available for phrase mapping.</source>
-        <translation>无可用标签用于短语映射。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="639" />
-        <source>No crops available for FP check.</source>
-        <translation>无可用于误报检查的裁图。</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="648" />
-        <source>Running Chinese-CLIP FP check (CPU)...</source>
-        <translation>正在运行 Chinese-CLIP 误报检查（CPU）…</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="706" />
-        <source>FP check failed: %s</source>
-        <translation>误报检查失败：%s</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="734" />
-        <source>Chinese-CLIP FP check finished.
-Match: {ok}
-Suspect FP: {fail}
-Errors: {err}
-Label files updated: {files}</source>
-        <translation>Chinese-CLIP 误报检查完成。
-匹配：{ok}
-疑似误报：{fail}
-错误：{err}
-已更新标注文件：{files}</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="893" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="377" />
         <source>No images in the selected index range.</source>
         <translation>所选索引范围内无图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="899" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="383" />
         <source>Building Batch Annotation Check cache...</source>
         <translation>正在构建批量标注检查缓存…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="946" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="430" />
         <source>Building cache: %d/%d
 %s</source>
         <translation>构建缓存：%d/%d
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="966" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="450" />
         <source>Failed to build cache: %s</source>
         <translation>构建缓存失败：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1141" />
-        <source>Export crop thumbnails</source>
-        <translation>导出裁图缩略图</translation>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="629" />
+        <source>Export suspect crop thumbnails</source>
+        <translation>导出疑是误标裁图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1154" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="630" />
+        <source>Exported %d suspect crop file(s) to:
+%s</source>
+        <translation>已导出 %d 个疑是误标裁图到：
+%s</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="632" />
+        <source>Export typical crop thumbnails</source>
+        <translation>导出常规裁图</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="633" />
+        <source>Exported %d typical crop file(s) to:
+%s</source>
+        <translation>已导出 %d 个常规裁图到：
+%s</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="651" />
         <source>Failed to export crops: %s</source>
         <translation>导出裁图失败：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1160" />
-        <source>Exported %d crop file(s) to:
-%s</source>
-        <translation>已导出 %d 个裁图文件到：
-%s</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1169" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="666" />
         <source>Delete all crop thumbnails built in this session? The cache folder will be kept but the grid will be cleared.</source>
         <translation>删除本会话生成的所有裁图缩略图？缓存文件夹保留，但网格将清空。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1184" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="681" />
         <source>Failed to clear crops: %s</source>
         <translation>清除裁图失败：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1202" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="699" />
         <source>Save Annotation Inspector cache directory?</source>
         <translation>保存标注检查器缓存目录？</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1204" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="701" />
         <source>Save As...</source>
         <translation>另存为…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1207" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="704" />
         <source>Don't Save</source>
         <translation>不保存</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1228" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="725" />
         <source>Select a directory to save cache</source>
         <translation>选择保存缓存的目录</translation>
     </message>

@@ -17,8 +17,14 @@ from anylabeling.views.labeling.advanced.batch_annotation_check.cropper import (
     CROP_MODE_OBB,
     CROP_MODE_SEG,
 )
+from anylabeling.views.labeling.advanced.batch_annotation_check.checks.aux_config import (
+    AuxCheckConfig,
+)
 from anylabeling.views.labeling.advanced.batch_annotation_check.dock import (
     AnnotationInspectorDock,
+)
+from anylabeling.views.labeling.advanced.batch_annotation_check.select_labels_dialog import (
+    prompt_select_inspector_labels,
 )
 from anylabeling.views.labeling.logger import logger
 
@@ -73,129 +79,6 @@ class InspectorBuildWorker(QtCore.QObject):
             self.finished.emit(False, str(e))
 
 
-class InspectorFpWorker(QtCore.QObject):
-    progress = QtCore.pyqtSignal(int, int, str)
-    status = QtCore.pyqtSignal(str)
-    finished = QtCore.pyqtSignal(bool, str, object)  # ok, err, results
-
-    def __init__(
-        self,
-        *,
-        items: list,
-        threshold: float,
-        label_prompts: Optional[Dict[str, str]] = None,
-    ) -> None:
-        super().__init__()
-        self._items = list(items or [])
-        self._threshold = float(threshold)
-        self._label_prompts = dict(label_prompts or {})
-        self._cancel = False
-
-    def request_cancel(self) -> None:
-        self._cancel = True
-
-    @QtCore.pyqtSlot()
-    def run(self) -> None:
-        try:
-            from anylabeling.views.labeling.advanced.batch_annotation_check.checks.clip_fp import (
-                run_fp_check_on_crops,
-            )
-
-            results = run_fp_check_on_crops(
-                self._items,
-                threshold=self._threshold,
-                label_prompts=self._label_prompts,
-                on_progress=lambda i, n, p: self.progress.emit(i, n, p),
-                should_cancel=lambda: bool(self._cancel),
-                on_message=lambda m: self.status.emit(str(m)),
-            )
-            self.finished.emit(True, "", results)
-        except Exception as e:  # noqa: BLE001
-            self.finished.emit(False, str(e), [])
-
-
-def _apply_suspect_fp_marks(results: List[Dict[str, Any]]) -> int:
-    """Write/clear ``suspect_fp`` on label JSON shapes. Returns updated file count."""
-    if not results:
-        return 0
-    from anylabeling.views.labeling.advanced.batch_annotation_check.cropper import (
-        make_shape_key,
-    )
-    from anylabeling.views.labeling.advanced.compare.annotation_compare import (
-        COMPARE_STATUS,
-        STATUS_SUSPECT_FP,
-    )
-    from anylabeling.views.labeling.advanced.compare.annotation_compare_io import (
-        read_label_json,
-        write_label_json,
-    )
-
-    by_json: Dict[str, List[Dict[str, Any]]] = {}
-    for row in results:
-        if not isinstance(row, dict):
-            continue
-        if row.get("error"):
-            continue
-        if row.get("passed") is None:
-            continue
-        path = str(row.get("label_json_path") or "")
-        if not path:
-            continue
-        by_json.setdefault(path, []).append(row)
-
-    updated_files = 0
-    for path, rows in by_json.items():
-        if not osp.isfile(path):
-            continue
-        data = read_label_json(path)
-        shapes = data.get("shapes")
-        if not isinstance(shapes, list):
-            continue
-        changed = False
-        for row in rows:
-            key = str(row.get("shape_key") or "").strip()
-            try:
-                shape_index = int(row.get("shape_index", -1))
-            except Exception:
-                shape_index = -1
-            is_suspect = row.get("passed") is False
-            target = None
-            if key:
-                for shape in shapes:
-                    if not isinstance(shape, dict):
-                        continue
-                    sk = make_shape_key(
-                        label=shape.get("label", ""),
-                        shape_type=shape.get("shape_type", ""),
-                        points=shape.get("points"),
-                    )
-                    if sk == key:
-                        target = shape
-                        break
-            if target is None and 0 <= shape_index < len(shapes):
-                cand = shapes[shape_index]
-                if isinstance(cand, dict):
-                    target = cand
-            if target is None:
-                continue
-            attrs = target.get("attributes")
-            if not isinstance(attrs, dict):
-                attrs = {}
-                target["attributes"] = attrs
-            cur = attrs.get(COMPARE_STATUS)
-            if is_suspect:
-                if cur != STATUS_SUSPECT_FP:
-                    attrs[COMPARE_STATUS] = STATUS_SUSPECT_FP
-                    changed = True
-            elif cur == STATUS_SUSPECT_FP:
-                del attrs[COMPARE_STATUS]
-                changed = True
-        if changed:
-            write_label_json(path, data)
-            updated_files += 1
-    return updated_files
-
-
 class _BatchCheckWidgetMethods:
     """Mixin-style methods; install() attaches them to a LabelingWidget instance."""
 
@@ -223,12 +106,21 @@ class _BatchCheckWidgetMethods:
         if not picked:
             self.actions.batch_annotation_check.setChecked(False)
             return
-        labels, crop_mode, obb_rectify, range_start, range_end, padding_px = picked
+        (
+            labels,
+            crop_mode,
+            obb_rectify,
+            range_start,
+            range_end,
+            padding_px,
+            aux_cfg,
+        ) = picked
         self._inspector_crop_mode = crop_mode
         self._inspector_obb_rectify = obb_rectify
         self._inspector_range_start = int(range_start)
         self._inspector_range_end = int(range_end)
         self._inspector_padding_px = int(padding_px)
+        self._inspector_aux_config = aux_cfg
 
         # Choose: import existing cache dir or build a new session cache.
         choice = QMessageBox(self)
@@ -299,6 +191,8 @@ class _BatchCheckWidgetMethods:
             self._inspector_padding_px = max(
                 0, min(256, int(self._inspector_padding_px))
             )
+            self._inspector_aux_config = cache.get_aux_check_config()
+            self._run_inspector_aux_checks()
             self._inspector_enabled = True
             dock = self._ensure_inspector_dock()
             dock.show()
@@ -376,172 +270,38 @@ class _BatchCheckWidgetMethods:
         return paths[start - 1 : end]
 
     def _prompt_select_inspector_labels(self) -> Optional[tuple]:
-        dlg = QtWidgets.QDialog(self)
-        dlg.setWindowTitle(self.tr("Select labels"))
-        dlg.setModal(True)
-        layout = QtWidgets.QVBoxLayout(dlg)
-        layout.setContentsMargins(10, 10, 10, 10)
-
-        hint = QtWidgets.QLabel(
-            self.tr("Select one or more labels to inspect.")
-        )
-        layout.addWidget(hint)
-
-        mode_hint = QtWidgets.QLabel(
-            self.tr(
-                "Crop mode: HBB = axis-aligned box; OBB = rotated box (PNG); "
-                "SEG = polygon mask (PNG)."
-            )
-        )
-        mode_hint.setWordWrap(True)
-        mode_hint.setStyleSheet("color: #666;")
-        layout.addWidget(mode_hint)
-
-        mode_row = QtWidgets.QHBoxLayout()
-        rb_hbb = QtWidgets.QRadioButton(self.tr("HBB (horizontal box)"))
-        rb_obb = QtWidgets.QRadioButton(self.tr("OBB (oriented box)"))
-        rb_seg = QtWidgets.QRadioButton(self.tr("SEG (segmentation)"))
-        rb_hbb.setChecked(True)
-        mode_row.addWidget(rb_hbb)
-        mode_row.addWidget(rb_obb)
-        mode_row.addWidget(rb_seg)
-        mode_row.addStretch(1)
-        layout.addLayout(mode_row)
-
-        obb_rectify_cb = QtWidgets.QCheckBox(
-            self.tr("OBB: rectify to upright (0°/180°, HBB-like)")
-        )
-        obb_rectify_cb.setEnabled(False)
-        obb_rectify_cb.setToolTip(
-            self.tr(
-                "When enabled, warped OBB crops are deskewed. "
-                "When off, crops keep the original rotation with transparency."
-            )
-        )
-        layout.addWidget(obb_rectify_cb)
-
-        def _sync_obb_rectify() -> None:
-            obb_rectify_cb.setEnabled(rb_obb.isChecked())
-
-        rb_obb.toggled.connect(_sync_obb_rectify)
-
-        cur_idx, img_total = self._inspector_image_index_bounds()
-        range_hint = QtWidgets.QLabel(
-            self.tr(
-                "Image index range (1 = first in folder, inclusive). "
-                "Only images in this range are included when building the cache."
-            )
-        )
-        range_hint.setWordWrap(True)
-        range_hint.setStyleSheet("color: #666;")
-        layout.addWidget(range_hint)
-
-        range_row = QtWidgets.QHBoxLayout()
-        range_row.addWidget(QtWidgets.QLabel(self.tr("From:")))
-        spin_from = QtWidgets.QSpinBox()
-        spin_from.setRange(1, max(1, img_total))
-        spin_from.setValue(max(1, cur_idx))
-        spin_from.setToolTip(self.tr("First image index (1-based)."))
-        range_row.addWidget(spin_from)
-        range_row.addWidget(QtWidgets.QLabel(self.tr("To:")))
-        spin_to = QtWidgets.QSpinBox()
-        spin_to.setRange(1, max(1, img_total))
-        spin_to.setValue(max(1, img_total))
-        spin_to.setToolTip(self.tr("Last image index (1-based)."))
-        range_row.addWidget(spin_to)
-        total_lbl = QtWidgets.QLabel(
-            self.tr("Total: {n}").format(n=img_total)
-        )
-        range_row.addWidget(total_lbl)
-        range_row.addStretch(1)
-        layout.addLayout(range_row)
-
-        pad_row = QtWidgets.QHBoxLayout()
-        pad_row.addWidget(QtWidgets.QLabel(self.tr("Crop padding (px):")))
-        spin_padding = QtWidgets.QSpinBox()
-        spin_padding.setRange(0, 256)
-        spin_padding.setValue(4)
-        spin_padding.setToolTip(
-            self.tr(
-                "Expand each crop rectangle by this many pixels on all sides "
-                "(clamped to the image border). Applies to HBB, OBB, and SEG."
-            )
-        )
-        pad_row.addWidget(spin_padding)
-        pad_row.addStretch(1)
-        layout.addLayout(pad_row)
-
-        lw = QtWidgets.QListWidget()
-        lw.setSelectionMode(
-            QtWidgets.QAbstractItemView.SelectionMode.MultiSelection
-        )
-        labels = []
+        labels: List[str] = []
         try:
             for i in range(self.unique_label_list.count()):
                 it = self.unique_label_list.item(i)
                 if it is None:
                     continue
-                # UniqueLabelQListWidget stores label in UserRole.
                 v = it.data(Qt.ItemDataRole.UserRole)
-                if isinstance(v, str) and v:
-                    labels.append(v)
+                if isinstance(v, str) and v.strip():
+                    labels.append(v.strip())
         except Exception:
             labels = []
-        for t in labels:
-            lw.addItem(QtWidgets.QListWidgetItem(t))
-        layout.addWidget(lw, 1)
-
-        btn_row = QtWidgets.QHBoxLayout()
-        ok = QtWidgets.QPushButton(self.tr("OK"))
-        cancel = QtWidgets.QPushButton(self.tr("Cancel"))
-
-        def _try_accept() -> None:
-            if spin_from.value() > spin_to.value():
-                QMessageBox.warning(
-                    dlg,
-                    self.tr("Batch Annotation Check"),
-                    self.tr(
-                        "Invalid image range: start index must not be greater than end."
-                    ),
-                )
-                return
-            dlg.accept()
-
-        ok.clicked.connect(_try_accept)
-        cancel.clicked.connect(dlg.reject)
-        btn_row.addStretch(1)
-        btn_row.addWidget(ok)
-        btn_row.addWidget(cancel)
-        layout.addLayout(btn_row)
-
-        dlg.setMinimumSize(420, 440)
-        if dlg.exec() != QtWidgets.QDialog.DialogCode.Accepted:
-            return None
-        selected = [it.text() for it in lw.selectedItems()]
-        selected = [s for s in selected if s]
-        if not selected:
-            QMessageBox.information(
-                self,
-                self.tr("Batch Annotation Check"),
-                self.tr("No labels selected."),
-            )
-            return None
-        if rb_obb.isChecked():
-            crop_mode = CROP_MODE_OBB
-        elif rb_seg.isChecked():
-            crop_mode = CROP_MODE_SEG
-        else:
-            crop_mode = CROP_MODE_HBB
-        obb_rectify = bool(obb_rectify_cb.isChecked() and crop_mode == CROP_MODE_OBB)
-        return (
-            selected,
-            crop_mode,
-            obb_rectify,
-            int(spin_from.value()),
-            int(spin_to.value()),
-            int(spin_padding.value()),
+        cur_idx, img_total = self._inspector_image_index_bounds()
+        return prompt_select_inspector_labels(
+            self,
+            labels=labels,
+            img_total=img_total,
+            current_index_1=cur_idx,
         )
 
+    def _run_inspector_aux_checks(self) -> None:
+        cache = getattr(self, "_inspector_cache", None)
+        if cache is None:
+            return
+        aux: AuxCheckConfig = (
+            getattr(self, "_inspector_aux_config", None) or AuxCheckConfig()
+        )
+        try:
+            cache.set_aux_check_config(aux)
+            if aux.stat.enabled:
+                cache.apply_aux_stat_check(aux)
+        except Exception as e:
+            logger.warning("Auxiliary check failed: %s", e)
 
     def _ensure_inspector_dock(self) -> AnnotationInspectorDock:
         if self._inspector_dock is not None:
@@ -549,13 +309,16 @@ class _BatchCheckWidgetMethods:
         dock = AnnotationInspectorDock(self)
         dock.inspectorItemClicked.connect(self._on_inspector_item_clicked)
         dock.dockAboutToClose.connect(self._on_inspector_dock_close)
-        dock.fnItemClicked.connect(self._on_inspector_fn_item_clicked)
-        dock.exportCropsRequested.connect(self._on_inspector_export_crops)
+        dock.exportTypicalCropsRequested.connect(
+            lambda: self._on_inspector_export_crops(suspects_only=False)
+        )
+        dock.exportSuspectCropsRequested.connect(
+            lambda: self._on_inspector_export_crops(suspects_only=True)
+        )
         dock.clearSessionCropsRequested.connect(
             self._on_inspector_clear_session_crops
         )
         dock.endBatchCheckRequested.connect(self._on_inspector_end_from_dock)
-        # Chinese-CLIP FP UI is hidden for now; handlers kept for a later VLM phase.
         host = self._find_dock_host()
         if host is not None:
             host.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, dock)
@@ -563,285 +326,6 @@ class _BatchCheckWidgetMethods:
             dock.setFloating(True)
         self._inspector_dock = dock
         return dock
-
-    def _collect_inspector_labels(self) -> list:
-        labels = []
-        seen = set()
-        cache = getattr(self, "_inspector_cache", None)
-        if cache is None:
-            return labels
-        try:
-            for it in cache.get_all_crop_items():
-                lab = str(getattr(it, "label", "") or "").strip()
-                if lab and lab not in seen:
-                    seen.add(lab)
-                    labels.append(lab)
-        except Exception:
-            pass
-        if not labels:
-            for lab in list(getattr(self, "_inspector_labels_filter", None) or []):
-                s = str(lab or "").strip()
-                if s and s not in seen:
-                    seen.add(s)
-                    labels.append(s)
-        return labels
-
-    def _prompt_fp_label_phrases(
-        self, *, require_confirm: bool = True
-    ) -> Optional[Dict[str, str]]:
-        """Show label→phrase dialog. Returns mapping, or None if cancelled."""
-        if self._inspector_cache is None:
-            return None
-        from anylabeling.views.labeling.advanced.batch_annotation_check.fp_prompt_dialog import (
-            FpLabelPromptDialog,
-        )
-
-        labels = self._collect_inspector_labels()
-        if not labels:
-            QMessageBox.information(
-                self,
-                self.tr("Batch Annotation Check"),
-                self.tr("No labels available for phrase mapping."),
-            )
-            return None if require_confirm else {}
-        existing = {}
-        try:
-            existing = self._inspector_cache.get_fp_label_prompts()
-        except Exception:
-            existing = {}
-        dlg = FpLabelPromptDialog(
-            self, labels=labels, existing=existing
-        )
-        if dlg.exec() != QtWidgets.QDialog.DialogCode.Accepted:
-            return None
-        mapping = dlg.mapping()
-        try:
-            self._inspector_cache.set_fp_label_prompts(mapping)
-        except Exception as e:
-            logger.warning("Failed to save FP label prompts: %s", e)
-        return mapping
-
-    def _on_edit_fp_label_prompts(self) -> None:
-        if not self._inspector_enabled or self._inspector_cache is None:
-            return
-        self._prompt_fp_label_phrases(require_confirm=True)
-
-    def _on_run_fp_clip(self, threshold: float) -> None:
-        if getattr(self, "_inspector_fp_running", False):
-            return
-        if not self._inspector_enabled or self._inspector_cache is None:
-            return
-        items = self._inspector_cache.get_all_crop_items()
-        if not items:
-            QMessageBox.information(
-                self,
-                self.tr("Batch Annotation Check"),
-                self.tr("No crops available for FP check."),
-            )
-            return
-
-        label_prompts = self._prompt_fp_label_phrases(require_confirm=True)
-        if label_prompts is None:
-            return
-
-        progress = QtWidgets.QProgressDialog(
-            self.tr("Running Chinese-CLIP FP check (CPU)..."),
-            self.tr("Cancel"),
-            0,
-            max(1, len(items)),
-            self,
-        )
-        progress.setWindowTitle(self.tr("Batch Annotation Check"))
-        progress.setWindowModality(Qt.WindowModality.WindowModal)
-        progress.setMinimumDuration(0)
-        progress.setValue(0)
-
-        worker = InspectorFpWorker(
-            items=items,
-            threshold=float(threshold),
-            label_prompts=label_prompts,
-        )
-        thread = QtCore.QThread(self)
-        worker.moveToThread(thread)
-        self._inspector_fp_worker = worker
-        self._inspector_fp_thread = thread
-        self._inspector_fp_running = True
-        self._inspector_fp_progress = progress
-
-        def _on_progress(i: int, n: int, _name: str) -> None:
-            progress.setMaximum(max(1, n))
-            progress.setValue(min(i, n))
-
-        def _on_status(msg: str) -> None:
-            if msg:
-                progress.setLabelText(str(msg))
-
-        def _on_cancel() -> None:
-            try:
-                worker.request_cancel()
-            except Exception:
-                pass
-
-        def _cleanup() -> None:
-            self._inspector_fp_running = False
-            self._inspector_fp_worker = None
-            self._inspector_fp_thread = None
-            self._inspector_fp_progress = None
-            try:
-                progress.close()
-            except Exception:
-                pass
-
-        def _on_finished(ok: bool, err: str, results: object) -> None:
-            rows = results if isinstance(results, list) else []
-            try:
-                thread.quit()
-            except Exception:
-                pass
-            if not ok:
-                _cleanup()
-                QMessageBox.warning(
-                    self,
-                    self.tr("Batch Annotation Check"),
-                    self.tr("FP check failed: %s") % (err or "unknown"),
-                )
-                return
-            try:
-                self._inspector_cache.apply_fp_results(rows)
-            except Exception as e:
-                logger.warning("Failed to save FP results to cache: %s", e)
-            marked_files = 0
-            try:
-                marked_files = _apply_suspect_fp_marks(rows)
-            except Exception as e:
-                logger.warning("Failed to write suspect_fp marks: %s", e)
-            try:
-                self._sync_canvas_suspect_fp_from_results(rows)
-            except Exception:
-                pass
-            try:
-                self._refresh_inspector_for_current_image()
-            except Exception:
-                pass
-            _cleanup()
-
-            n_fail = sum(1 for r in rows if isinstance(r, dict) and r.get("passed") is False)
-            n_err = sum(1 for r in rows if isinstance(r, dict) and r.get("error"))
-            n_ok = sum(1 for r in rows if isinstance(r, dict) and r.get("passed") is True)
-            QMessageBox.information(
-                self,
-                self.tr("Batch Annotation Check"),
-                self.tr(
-                    "Chinese-CLIP FP check finished.\n"
-                    "Match: {ok}\n"
-                    "Suspect FP: {fail}\n"
-                    "Errors: {err}\n"
-                    "Label files updated: {files}"
-                ).format(ok=n_ok, fail=n_fail, err=n_err, files=marked_files),
-            )
-
-        progress.canceled.connect(_on_cancel)
-        worker.progress.connect(_on_progress)
-        worker.status.connect(_on_status)
-        worker.finished.connect(_on_finished)
-        thread.started.connect(worker.run)
-        thread.finished.connect(thread.deleteLater)
-        thread.start()
-
-    def _sync_canvas_suspect_fp_from_results(self, results: List[Dict[str, Any]]) -> None:
-        """Update in-memory canvas shapes for the currently open image."""
-        if not results or not getattr(self, "filename", None):
-            return
-        from anylabeling.views.labeling.advanced.batch_annotation_check.cropper import (
-            shape_key_from_shape,
-        )
-        from anylabeling.views.labeling.advanced.compare.annotation_compare import (
-            COMPARE_STATUS,
-            STATUS_SUSPECT_FP,
-        )
-
-        cur = osp.normcase(osp.normpath(osp.abspath(str(self.filename))))
-        relevant = []
-        for row in results:
-            if not isinstance(row, dict):
-                continue
-            ip = str(row.get("image_path") or "")
-            if not ip:
-                continue
-            try:
-                if osp.normcase(osp.normpath(osp.abspath(ip))) != cur:
-                    continue
-            except Exception:
-                continue
-            relevant.append(row)
-        if not relevant:
-            return
-
-        shapes = list(getattr(self.canvas, "shapes", None) or [])
-        changed = False
-        for row in relevant:
-            if row.get("error") or row.get("passed") is None:
-                continue
-            key = str(row.get("shape_key") or "").strip()
-            is_suspect = row.get("passed") is False
-            target = None
-            if key:
-                for shape in shapes:
-                    try:
-                        if shape_key_from_shape(shape) == key:
-                            target = shape
-                            break
-                    except Exception:
-                        continue
-            if target is None:
-                try:
-                    si = int(row.get("shape_index", -1))
-                except Exception:
-                    si = -1
-                if 0 <= si < len(shapes):
-                    target = shapes[si]
-            if target is None:
-                continue
-            attrs = getattr(target, "attributes", None)
-            if not isinstance(attrs, dict):
-                attrs = {}
-            cur_status = attrs.get(COMPARE_STATUS)
-            if is_suspect:
-                if cur_status != STATUS_SUSPECT_FP:
-                    attrs = dict(attrs)
-                    attrs[COMPARE_STATUS] = STATUS_SUSPECT_FP
-                    target.attributes = attrs
-                    changed = True
-            elif cur_status == STATUS_SUSPECT_FP:
-                attrs = dict(attrs)
-                del attrs[COMPARE_STATUS]
-                target.attributes = attrs
-                changed = True
-        if changed:
-            try:
-                self.set_dirty()
-            except Exception:
-                pass
-            try:
-                self.canvas.update()
-            except Exception:
-                pass
-
-
-    def _on_inspector_fn_item_clicked(
-        self, image_path: str, _label: str, bbox01: object
-    ) -> None:
-        if image_path and not self._paths_refer_same_image(
-            getattr(self, "filename", "") or "", image_path
-        ):
-            if not self._load_file_for_inspector_crop_nav(image_path):
-                return
-        try:
-            self.canvas.set_inspector_overlays_from_bbox01(bbox01)
-        except Exception:
-            pass
-
-
 
     def _find_dock_host(self):
         w = self
@@ -968,6 +452,13 @@ class _BatchCheckWidgetMethods:
             self.actions.batch_annotation_check.setChecked(False)
             return
 
+        try:
+            self._inspector_cache.set_aux_check_config(
+                getattr(self, "_inspector_aux_config", None) or AuxCheckConfig()
+            )
+        except Exception:
+            pass
+        self._run_inspector_aux_checks()
         self._inspector_enabled = True
         dock = self._ensure_inspector_dock()
         dock.show()
@@ -978,13 +469,10 @@ class _BatchCheckWidgetMethods:
         if not self._inspector_enabled or self._inspector_cache is None:
             return
         dock = self._ensure_inspector_dock()
-        items = self._inspector_cache.get_all_crop_items()
-        dock.set_items(items)
-        try:
-            fn_items = self._inspector_cache.get_all_fn_items()
-            dock.set_fn_items(fn_items)
-        except Exception:
-            pass
+        typical = self._inspector_cache.get_typical_crop_items()
+        suspects = self._inspector_cache.get_suspect_crop_items()
+        dock.set_items(typical)
+        dock.set_suspect_items(suspects)
 
 
     def _inspector_live_rebuild_current_image(self) -> None:
@@ -1019,6 +507,7 @@ class _BatchCheckWidgetMethods:
                 image_h=int(self.image.height()),
                 padding_px=int(getattr(self, "_inspector_padding_px", 4) or 4),
             )
+            self._run_inspector_aux_checks()
             self._refresh_inspector_for_current_image()
         except Exception:
             pass
@@ -1133,12 +622,18 @@ class _BatchCheckWidgetMethods:
         # _inspector_live_rebuild_current_image — list rebuild is too costly.
 
 
-    def _on_inspector_export_crops(self) -> None:
+    def _on_inspector_export_crops(self, *, suspects_only: bool) -> None:
         if not self._inspector_enabled or self._inspector_cache is None:
             return
+        if suspects_only:
+            title = self.tr("Export suspect crop thumbnails")
+            ok_tpl = self.tr("Exported %d suspect crop file(s) to:\n%s")
+        else:
+            title = self.tr("Export typical crop thumbnails")
+            ok_tpl = self.tr("Exported %d typical crop file(s) to:\n%s")
         dst_dir = QtWidgets.QFileDialog.getExistingDirectory(
             self,
-            self.tr("Export crop thumbnails"),
+            title,
             "",
             QtWidgets.QFileDialog.Option.ShowDirsOnly
             | QtWidgets.QFileDialog.Option.DontResolveSymlinks,
@@ -1146,7 +641,9 @@ class _BatchCheckWidgetMethods:
         if not dst_dir:
             return
         try:
-            n = self._inspector_cache.export_crops_to(dst_dir)
+            n = self._inspector_cache.export_crops_to(
+                dst_dir, suspects_only=suspects_only
+            )
         except Exception as e:
             QMessageBox.warning(
                 self,
@@ -1157,7 +654,7 @@ class _BatchCheckWidgetMethods:
         QMessageBox.information(
             self,
             self.tr("Batch Annotation Check"),
-            self.tr("Exported %d crop file(s) to:\n%s") % (n, dst_dir),
+            ok_tpl % (n, dst_dir),
         )
 
     def _on_inspector_clear_session_crops(self) -> None:

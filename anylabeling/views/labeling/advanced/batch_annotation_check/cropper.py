@@ -168,6 +168,68 @@ CROP_MODE_OBB = "obb"
 CROP_MODE_SEG = "seg"
 
 
+def _edge_lengths_rotation(points: List[List[float]]) -> Optional[Tuple[float, float]]:
+    quad = _quad_points_as_float(points)
+    if quad is None:
+        return None
+    e01 = float(np.linalg.norm(quad[1] - quad[0]))
+    e12 = float(np.linalg.norm(quad[2] - quad[1]))
+    if e01 < 1e-3 or e12 < 1e-3:
+        return None
+    long_side = max(e01, e12)
+    short_side = min(e01, e12)
+    return long_side, short_side
+
+
+def shape_relative_geometry(
+    shape_type: str,
+    points: List[List[float]],
+    img_w: int,
+    img_h: int,
+    crop_mode: str,
+) -> Optional[Dict[str, float]]:
+    """
+    Relative size features for auxiliary statistical checks.
+
+    OBB (rotation) uses side lengths of the quad; other types use padded AABB.
+    """
+    iw = max(1, int(img_w))
+    ih = max(1, int(img_h))
+    mode = str(crop_mode or CROP_MODE_HBB).lower()
+    st = str(shape_type or "").lower()
+
+    long_px: Optional[float] = None
+    short_px: Optional[float] = None
+
+    if mode == CROP_MODE_OBB and st == "rotation":
+        edges = _edge_lengths_rotation(points)
+        if edges is not None:
+            long_px, short_px = edges
+    if long_px is None or short_px is None:
+        bbox = shape_to_bbox(points, iw, ih, padding_px=0)
+        if bbox is None:
+            return None
+        w = float(bbox.w)
+        h = float(bbox.h)
+        long_px = max(w, h)
+        short_px = min(w, h) if max(w, h) > 0 else 0.0
+
+    denom = float(max(iw, ih))
+    rel_long = long_px / denom
+    rel_short = short_px / denom
+    rel_aspect = long_px / short_px if short_px > 1e-6 else 0.0
+    bbox = shape_to_bbox(points, iw, ih, padding_px=0)
+    rel_area = 0.0
+    if bbox is not None:
+        rel_area = float(bbox.w * bbox.h) / float(iw * ih)
+    return {
+        "rel_long": rel_long,
+        "rel_short": rel_short,
+        "rel_aspect": rel_aspect,
+        "rel_area": rel_area,
+    }
+
+
 def shape_eligible_for_crop_mode(shape_type: str, crop_mode: str) -> bool:
     st = str(shape_type or "").strip().lower()
     mode = str(crop_mode or CROP_MODE_HBB).strip().lower()

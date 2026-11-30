@@ -611,82 +611,67 @@ Warnings:
 </context><context>
     <name>AnnotationInspectorDock</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="81" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="78" />
         <source>Batch Annotation Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="94" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="91" />
         <source>Click a crop to open its image and highlight the annotation.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="107" />
-        <source>Minimum probability that the crop matches the positive phrase versus distractors (cabinet/pipe/background…). Lower = fewer suspects; higher = stricter.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="116" />
-        <source>Label phrases…</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="119" />
-        <source>Map annotation labels to short Chinese phrases for Chinese-CLIP (e.g. person → 人).</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="130" />
-        <source>Run FP check (Chinese-CLIP)</source>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="98" />
+        <source>Typical crops (excludes suspects)</source>
         <translation type="unfinished" />
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="133" />
-        <source>Contrastive Chinese-CLIP check (CPU): positive phrase vs distractors. Suspect FP if another class wins or probability is below the threshold. Confirm label phrases before running.</source>
+        <source>Suspect mislabels: flagged by auxiliary checks. Click to open the image and highlight the annotation.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="154" />
-        <source>All crops (dataset)</source>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="184" />
+        <source>Export typical crops…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="188" />
-        <source>FN candidates (yellow): click to show overlay on the image.</source>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="187" />
+        <source>Copy typical (non-suspect) session crop thumbnails to a folder.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="235" />
-        <source>Export crops…</source>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="197" />
+        <source>Export suspect crops…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="237" />
-        <source>Copy all session crop thumbnails to a folder.</source>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="200" />
+        <source>Copy suspect mislabel session crop thumbnails to a folder.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="245" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="210" />
         <source>Clear session crops</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="248" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="213" />
         <source>Delete all thumbnails generated in this batch-check session.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="256" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="221" />
         <source>End Batch Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="259" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="224" />
         <source>Close batch annotation check (you can also use the Advanced menu toggle).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="498" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\dock.py" line="481" />
         <source>Annotation deleted (crop kept for reference)</source>
         <translation type="unfinished" />
     </message>
@@ -4921,28 +4906,6 @@ Original images backed up to:
         <translation>エクスポート先ディレクトリを選択</translation>
     </message>
 </context><context>
-    <name>FpLabelPromptDialog</name>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="25" />
-        <source>Chinese-CLIP label phrases</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="36" />
-        <source>Map each annotation label to a short Chinese phrase for Chinese-CLIP. Example: person → 人. Leave blank to use the label text as-is.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="48" />
-        <source>Label</source>
-        <translation type="unfinished">ラベル</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\fp_prompt_dialog.py" line="48" />
-        <source>Chinese phrase</source>
-        <translation type="unfinished" />
-    </message>
-</context><context>
     <name>FrameExtractionDialog</name>
     <message>
         <location filename="..\..\views\labeling\utils\video.py" line="44" />
@@ -6333,58 +6296,64 @@ Original images backed up to:
 </context><context>
     <name>InstanceOcclusionDialog</name>
     <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="110" />
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="37" />
         <source>Instance Occlusion</source>
         <translation>インスタンス遮蔽</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="62" />
-        <source>Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="72" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="66" />
         <source>Search:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="75" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="119" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="69" />
         <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="121" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="86" />
         <source>Select All</source>
         <translation type="unfinished">すべて選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="95" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="122" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="89" />
         <source>Clear</source>
         <translation type="unfinished">クリア</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="98" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="123" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
         <source>Refresh Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="101" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="125" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="95" />
         <source>Reload labels from the open dataset.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="223" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="110" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="112" />
+        <source>Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="244" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="128" />
         <source>Select at least one label.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="136" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="157" />
         <source>{label} ({count})</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="220" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="241" />
         <source>{count} label(s) showing masks.</source>
         <translation type="unfinished" />
     </message>
@@ -9176,230 +9145,214 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>オブジェクトの説明</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="249" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="127" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="116" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="131" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="120" />
         <source>Dataset Statistics</source>
         <translation type="unfinished">データセット統計</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="172" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="157" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="117" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="176" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="161" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="121" />
         <source>No images loaded.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="128" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="132" />
         <source>Failed to open dialog: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="221" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="204" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="139" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="143" />
         <source>Please open an image folder first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="148" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="152" />
         <source>Failed to open: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="156" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="160" />
         <source>Annotation Compare</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="171" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="175" />
         <source>Model Evaluation</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="186" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="190" />
         <source>Clear Compare Results</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="187" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="191" />
         <source>Please load an image folder before proceeding!</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="203" />
-        <source>Instance Occlusion</source>
-        <translation>インスタンス遮蔽</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="220" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="222" />
         <source>Jump by Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="253" />
         <source>Batch image quality metrics and annotation distribution</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="254" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="256" />
         <source>Dataset Split…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="264" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="266" />
         <source>Write train/val/test/all.txt lists by ratio</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="267" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
         <source>Batch Annotation Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="271" />
         <source>Build/browse crop cache and highlight annotations (batch QA)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="276" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="278" />
         <source>Label Deduplication…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="285" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="287" />
         <source>Remove same-class high-IoU duplicate boxes</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="288" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="290" />
         <source>Dataset Rename…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="297" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="299" />
         <source>Batch-rename images and sync JSON / imagePath</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="300" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
         <source>Annotation Compare…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="304" />
         <source>Compare GT JSON with YOLO predictions</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="305" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
         <source>Model Evaluation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="309" />
         <source>Mark false negatives / false positives vs GT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="310" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
         <source>Clear Compare Results…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
         <source>Clear annotation-compare and model-eval marks</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="315" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
         <source>Sticker</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="319" />
         <source>Auto overlay materials to address insufficient samples</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="320" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
         <source>Dataset Desensitization</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="324" />
         <source>Pixelate masked regions on the current image for dataset privacy</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="327" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="329" />
         <source>Annotation Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="336" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="338" />
         <source>Move images/JSON by bounding-box size thresholds</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="339" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="341" />
         <source>Dataset Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="348" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="350" />
         <source>Copy or move images/JSON by selected labels or empty annotations</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="353" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="355" />
         <source>Dataset Dedup…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="362" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="364" />
         <source>Find near-duplicate images in the open folder and delete extras</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="368" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="370" />
         <source>Refined Matting…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="377" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="379" />
         <source>Export RGBA crops via RMBG: fine (crop then refine) or fast (full image then crop)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="383" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="385" />
         <source>Image Augmentation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="392" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="394" />
         <source>Apply one photometric augmentation per image and save images with JSON</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="398" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
         <source>Jump by Labels…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="402" />
         <source>Select labels and jump to previous/next image containing any of them</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="405" />
-        <source>Instance Occlusion…</source>
-        <translation>インスタンス遮蔽…</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="407" />
-        <source>Show semi-transparent masks only for selected instance labels</source>
-        <translation>選択したインスタンスラベルのみ半透明マスクを表示</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\utils\export.py" line="116" />
@@ -14639,6 +14592,180 @@ The main application remains available.</source>
         <translation>削除</translation>
     </message>
 </context><context>
+    <name>SelectInspectorLabelsDialog</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="42" />
+        <source>Select labels</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="51" />
+        <source>Select one or more labels to inspect.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="55" />
+        <source>Crop mode: HBB = axis-aligned box; OBB = rotated box (PNG); SEG = polygon mask (PNG).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="64" />
+        <source>HBB (horizontal box)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="65" />
+        <source>OBB (oriented box)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="66" />
+        <source>SEG (segmentation)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="75" />
+        <source>OBB: rectify to upright (0°/180°, HBB-like)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="85" />
+        <source>Image index range (1 = first in folder, inclusive). Only images in this range are included when building the cache.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="93" />
+        <source>From:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="98" />
+        <source>To:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="104" />
+        <source>Total: {n}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="110" />
+        <source>Crop padding (px):</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="118" />
+        <source>Auxiliary checks</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="121" />
+        <source>Statistical metrics (size outliers)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="124" />
+        <source>Per label: relative area and aspect ratio are z-scored, binned, and grouped into dense scale modes. Tiny islands and tail distances within large islands are flagged.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="134" />
+        <source>Min samples per label:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="139" />
+        <source>Skip statistical check for this label when instance count is below this.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="146" />
+        <source>Min island size (instances):</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="152" />
+        <source>Connected grid regions with fewer instances are treated as suspect.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="159" />
+        <source>Grid bins per axis:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="167" />
+        <source>Large-island tail percentile:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="174" />
+        <source>Within each large island, instances farther than this in-cluster distance percentile are also flagged.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="182" />
+        <source>Relative area</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="184" />
+        <source>Bounding-box area divided by image area (scale within the image).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="188" />
+        <source>Aspect ratio</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="190" />
+        <source>Long side divided by short side (shape, scale-invariant).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="199" />
+        <source>Image feature check (coming soon)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="203" />
+        <source>Multimodal model check (coming soon)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="218" />
+        <source>OK</source>
+        <translation type="unfinished">OK</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="219" />
+        <source>Cancel</source>
+        <translation type="unfinished">キャンセル</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="259" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="250" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="240" />
+        <source>Batch Annotation Check</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="241" />
+        <source>Invalid image range: start index must not be greater than end.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="251" />
+        <source>No labels selected.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="260" />
+        <source>Select at least one metric (relative area or aspect ratio).</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
     <name>SettingsDialog</name>
     <message>
         <location filename="..\..\views\labeling\settings\dialog.py" line="393" />
@@ -17866,257 +17993,135 @@ Response preview:
 </context><context>
     <name>_BatchCheckWidgetMethods</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="215" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="98" />
         <source>No images loaded</source>
         <translation type="unfinished">画像が読み込まれていません</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="216" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="99" />
         <source>Please load an image folder before using Batch Annotation Check.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1200" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1183" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1168" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1159" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1153" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="965" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="892" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="733" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="705" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="654" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="638" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="603" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="525" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="502" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="274" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="235" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="697" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="680" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="665" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="656" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="650" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="449" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="376" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="166" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="127" />
         <source>Batch Annotation Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="238" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="130" />
         <source>Use an existing crop cache, or build a new cache for the selected labels?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="243" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="135" />
         <source>Import cache…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="246" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="138" />
         <source>Build new</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1210" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="900" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="649" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="496" />
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="249" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="707" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="384" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="141" />
         <source>Cancel</source>
         <translation type="unfinished">キャンセル</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="262" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="154" />
         <source>Select Batch Annotation Check cache directory</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="275" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="167" />
         <source>Invalid cache directory. Expect index.json and crops/ under the folder.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="380" />
-        <source>Select labels</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="386" />
-        <source>Select one or more labels to inspect.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="391" />
-        <source>Crop mode: HBB = axis-aligned box; OBB = rotated box (PNG); SEG = polygon mask (PNG).</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="401" />
-        <source>HBB (horizontal box)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="402" />
-        <source>OBB (oriented box)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="403" />
-        <source>SEG (segmentation)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="412" />
-        <source>OBB: rectify to upright (0°/180°, HBB-like)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="416" />
-        <source>When enabled, warped OBB crops are deskewed. When off, crops keep the original rotation with transparency.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="430" />
-        <source>Image index range (1 = first in folder, inclusive). Only images in this range are included when building the cache.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="440" />
-        <source>From:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="444" />
-        <source>First image index (1-based).</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="446" />
-        <source>To:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="450" />
-        <source>Last image index (1-based).</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="453" />
-        <source>Total: {n}</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="460" />
-        <source>Crop padding (px):</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="465" />
-        <source>Expand each crop rectangle by this many pixels on all sides (clamped to the image border). Applies to HBB, OBB, and SEG.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="495" />
-        <source>OK</source>
-        <translation type="unfinished">OK</translation>
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="503" />
-        <source>Invalid image range: start index must not be greater than end.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="526" />
-        <source>No labels selected.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="604" />
-        <source>No labels available for phrase mapping.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="639" />
-        <source>No crops available for FP check.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="648" />
-        <source>Running Chinese-CLIP FP check (CPU)...</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="706" />
-        <source>FP check failed: %s</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="734" />
-        <source>Chinese-CLIP FP check finished.
-Match: {ok}
-Suspect FP: {fail}
-Errors: {err}
-Label files updated: {files}</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="893" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="377" />
         <source>No images in the selected index range.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="899" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="383" />
         <source>Building Batch Annotation Check cache...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="946" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="430" />
         <source>Building cache: %d/%d
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="966" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="450" />
         <source>Failed to build cache: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1141" />
-        <source>Export crop thumbnails</source>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="629" />
+        <source>Export suspect crop thumbnails</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1154" />
-        <source>Failed to export crops: %s</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1160" />
-        <source>Exported %d crop file(s) to:
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="630" />
+        <source>Exported %d suspect crop file(s) to:
 %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1169" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="632" />
+        <source>Export typical crop thumbnails</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="633" />
+        <source>Exported %d typical crop file(s) to:
+%s</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="651" />
+        <source>Failed to export crops: %s</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="666" />
         <source>Delete all crop thumbnails built in this session? The cache folder will be kept but the grid will be cleared.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1184" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="681" />
         <source>Failed to clear crops: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1202" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="699" />
         <source>Save Annotation Inspector cache directory?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1204" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="701" />
         <source>Save As...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1207" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="704" />
         <source>Don't Save</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="1228" />
+        <location filename="..\..\views\labeling\advanced\batch_annotation_check\widget_controller.py" line="725" />
         <source>Select a directory to save cache</source>
         <translation type="unfinished" />
     </message>

@@ -9145,7 +9145,7 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>オブジェクトの説明</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="253" />
         <location filename="..\..\views\labeling\advanced\bootstrap.py" line="131" />
         <location filename="..\..\views\labeling\advanced\bootstrap.py" line="120" />
         <source>Dataset Statistics</source>
@@ -9164,7 +9164,8 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="225" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="208" />
         <location filename="..\..\views\labeling\advanced\bootstrap.py" line="143" />
         <source>Please open an image folder first.</source>
         <translation type="unfinished" />
@@ -9195,163 +9196,178 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="222" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="207" />
+        <source>Instance Occlusion</source>
+        <translation type="unfinished">インスタンス遮蔽</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="224" />
         <source>Jump by Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="253" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="255" />
         <source>Batch image quality metrics and annotation distribution</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="256" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="258" />
         <source>Dataset Split…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="266" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="268" />
         <source>Write train/val/test/all.txt lists by ratio</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="271" />
         <source>Batch Annotation Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="271" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="273" />
         <source>Build/browse crop cache and highlight annotations (batch QA)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="278" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="280" />
         <source>Label Deduplication…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="287" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="289" />
         <source>Remove same-class high-IoU duplicate boxes</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="290" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="292" />
         <source>Dataset Rename…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="299" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="301" />
         <source>Batch-rename images and sync JSON / imagePath</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="304" />
         <source>Annotation Compare…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="304" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="306" />
         <source>Compare GT JSON with YOLO predictions</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="309" />
         <source>Model Evaluation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="309" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="311" />
         <source>Mark false negatives / false positives vs GT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
         <source>Clear Compare Results…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="316" />
         <source>Clear annotation-compare and model-eval marks</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="319" />
         <source>Sticker</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="319" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="321" />
         <source>Auto overlay materials to address insufficient samples</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="324" />
         <source>Dataset Desensitization</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="324" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="326" />
         <source>Pixelate masked regions on the current image for dataset privacy</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="329" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="331" />
         <source>Annotation Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="338" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="340" />
         <source>Move images/JSON by bounding-box size thresholds</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="341" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="343" />
         <source>Dataset Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="350" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="352" />
         <source>Copy or move images/JSON by selected labels or empty annotations</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="355" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="357" />
         <source>Dataset Dedup…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="364" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="366" />
         <source>Find near-duplicate images in the open folder and delete extras</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="370" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="372" />
         <source>Refined Matting…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="379" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="381" />
         <source>Export RGBA crops via RMBG: fine (crop then refine) or fast (full image then crop)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="385" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="387" />
         <source>Image Augmentation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="394" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="396" />
         <source>Apply one photometric augmentation per image and save images with JSON</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="402" />
         <source>Jump by Labels…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="402" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="404" />
         <source>Select labels and jump to previous/next image containing any of them</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="409" />
+        <source>Instance Occlusion…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="411" />
+        <source>Show semi-transparent masks only for selected instance labels</source>
         <translation type="unfinished" />
     </message>
     <message>

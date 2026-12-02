@@ -85,6 +85,7 @@ def _install_widget_controllers(widget) -> None:
     widget._instance_occlusion_dialog = None
     widget._instance_occlusion_active = False
     widget._instance_occlusion_labels = set()
+    widget._instance_occlusion_mask_area_sort = True
     widget._annotation_compare_active = False
     widget._annotation_compare_classes = []
     widget._review_marks_mode = "annotation"
@@ -204,8 +205,10 @@ def _open_instance_occlusion(widget) -> None:
     ):
         QMessageBox.information(
             widget,
-            widget.tr("Instance Occlusion"),
-            widget.tr("Please open an image folder first."),
+            QCoreApplication.translate("LabelingWidget", "Instance Occlusion"),
+            QCoreApplication.translate(
+                "LabelingWidget", "Please open an image folder first."
+            ),
         )
         return
     from anylabeling.views.labeling.advanced.ops.instance_mask_dialog import (
@@ -403,20 +406,19 @@ def register_advanced_menu(widget: Any) -> None:
             "Select labels and jump to previous/next image containing any of them"
         ),
     )
-    _instance_occlusion_title = "Instance Occlusion…"
-    _instance_occlusion_tip = (
-        "Show semi-transparent masks only for selected instance labels"
-    )
     instance_occlusion = action(
-        _instance_occlusion_title,
+        QCoreApplication.translate("LabelingWidget", "Instance Occlusion…"),
         lambda: _open_instance_occlusion(widget),
-        tip=_instance_occlusion_tip,
+        tip=QCoreApplication.translate(
+            "LabelingWidget",
+            "Show semi-transparent masks only for selected instance labels",
+        ),
     )
     bind_menu_action_i18n(
         widget,
         instance_occlusion,
-        _instance_occlusion_title,
-        _instance_occlusion_tip,
+        "Instance Occlusion…",
+        "Show semi-transparent masks only for selected instance labels",
     )
 
     try:

@@ -6349,31 +6349,31 @@ Original images backed up to:
     <message>
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="66" />
         <source>Search:</source>
-        <translation type="unfinished">搜索：</translation>
+        <translation>搜索：</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="119" />
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="69" />
         <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
-        <translation type="unfinished">模糊筛选标签（如 car、c a r、red car）…</translation>
+        <translation>模糊筛选标签（如 car、c a r、red car）…</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="121" />
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="86" />
         <source>Select All</source>
-        <translation type="unfinished">全选</translation>
+        <translation>全选</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="122" />
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="89" />
         <source>Clear</source>
-        <translation type="unfinished">清除</translation>
+        <translation>清除</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="123" />
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
         <source>Refresh Labels</source>
-        <translation type="unfinished">刷新标签</translation>
+        <translation>刷新标签</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="125" />
@@ -6390,7 +6390,7 @@ Original images backed up to:
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="244" />
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="128" />
         <source>Select at least one label.</source>
-        <translation type="unfinished">请至少选择一个标签。</translation>
+        <translation>请至少选择一个标签。</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="157" />
@@ -9210,7 +9210,7 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>对象文本描述</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="251" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="253" />
         <location filename="..\..\views\labeling\advanced\bootstrap.py" line="131" />
         <location filename="..\..\views\labeling\advanced\bootstrap.py" line="120" />
         <source>Dataset Statistics</source>
@@ -9229,7 +9229,8 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>无法打开对话框：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="225" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="208" />
         <location filename="..\..\views\labeling\advanced\bootstrap.py" line="143" />
         <source>Please open an image folder first.</source>
         <translation>请先打开图片文件夹。</translation>
@@ -9260,164 +9261,179 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>请先加载图片文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="222" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="207" />
+        <source>Instance Occlusion</source>
+        <translation>实例遮挡</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="224" />
         <source>Jump by Labels</source>
         <translation>按标签跳转</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="253" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="255" />
         <source>Batch image quality metrics and annotation distribution</source>
         <translation>批量图像质量指标与标注分布统计</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="256" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="258" />
         <source>Dataset Split…</source>
         <translation>数据集划分…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="266" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="268" />
         <source>Write train/val/test/all.txt lists by ratio</source>
         <translation>按权重比例生成 train/val/test/all.txt 列表</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="271" />
         <source>Batch Annotation Check</source>
         <translation>批量标注检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="271" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="273" />
         <source>Build/browse crop cache and highlight annotations (batch QA)</source>
         <translation>构建/浏览裁图缓存并高亮标注（批量质检）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="278" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="280" />
         <source>Label Deduplication…</source>
         <translation>标注去重…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="287" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="289" />
         <source>Remove same-class high-IoU duplicate boxes</source>
         <translation>移除同类高 IoU 重复框</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="290" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="292" />
         <source>Dataset Rename…</source>
         <translation>数据集批量重命名…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="299" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="301" />
         <source>Batch-rename images and sync JSON / imagePath</source>
         <translation>批量重命名图片并同步 JSON / imagePath</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="304" />
         <source>Annotation Compare…</source>
         <translation>标注比对…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="304" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="306" />
         <source>Compare GT JSON with YOLO predictions</source>
         <translation>将 GT JSON 与 YOLO 预测结果比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="309" />
         <source>Model Evaluation…</source>
         <translation>模型评测…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="309" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="311" />
         <source>Mark false negatives / false positives vs GT</source>
         <translation>相对 GT 标记误报与漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
         <source>Clear Compare Results…</source>
         <translation>清除比对/评测结果…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="316" />
         <source>Clear annotation-compare and model-eval marks</source>
         <translation>清除标注比对与模型评测标记</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="319" />
         <source>Sticker</source>
         <translation>素材自动贴图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="319" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="321" />
         <source>Auto overlay materials to address insufficient samples</source>
         <translation>自动贴图以缓解样本不足</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="324" />
         <source>Dataset Desensitization</source>
         <translation>数据脱敏</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="324" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="326" />
         <source>Pixelate masked regions on the current image for dataset privacy</source>
         <translation>对当前图像蒙版区域打马赛克以保护隐私</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="329" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="331" />
         <source>Annotation Filter…</source>
         <translation>标注过滤…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="338" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="340" />
         <source>Move images/JSON by bounding-box size thresholds</source>
         <translation>按包围盒尺寸阈值移动图片/JSON</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="341" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="343" />
         <source>Dataset Filter…</source>
         <translation>数据筛选…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="350" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="352" />
         <source>Copy or move images/JSON by selected labels or empty annotations</source>
         <translation>按所选标签或空标注复制/移动图片与 JSON</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="355" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="357" />
         <source>Dataset Dedup…</source>
         <translation>数据集去重…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="364" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="366" />
         <source>Find near-duplicate images in the open folder and delete extras</source>
         <translation>在当前打开的文件夹中查找近重复图片并删除多余项</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="370" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="372" />
         <source>Refined Matting…</source>
         <translation>精细抠图…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="379" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="381" />
         <source>Export RGBA crops via RMBG: fine (crop then refine) or fast (full image then crop)</source>
         <translation>用 RMBG 导出 RGBA 素材：精细（先裁后抠）或快速（全图抠图再裁）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="385" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="387" />
         <source>Image Augmentation…</source>
         <translation>数据增强…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="394" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="396" />
         <source>Apply one photometric augmentation per image and save images with JSON</source>
         <translation>每张原图只做一种图像增强，并保存增强后的图片和标注</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="402" />
         <source>Jump by Labels…</source>
         <translation>按标签跳转…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="402" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="404" />
         <source>Select labels and jump to previous/next image containing any of them</source>
         <translation>选择标签并跳到包含任一类别的上一张/下一张图片</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="409" />
+        <source>Instance Occlusion…</source>
+        <translation>实例遮挡…</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="411" />
+        <source>Show semi-transparent masks only for selected instance labels</source>
+        <translation>仅为选中的实例标签显示半透明掩码</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\utils\export.py" line="116" />

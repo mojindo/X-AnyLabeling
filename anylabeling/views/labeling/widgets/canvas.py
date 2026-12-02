@@ -14,8 +14,12 @@ from PyQt6.QtGui import QWheelEvent
 
 from anylabeling.services.auto_labeling.types import AutoLabelingMode
 from anylabeling.views.labeling.advanced.ops.instance_mask import (
+    instance_occlusion_passive_canvas,
     mask_painting_enabled,
-    should_draw_shape_mask,
+    mask_shape_peel_suppressed,
+    mask_shapes_in_draw_order,
+    clear_mask_peel_state,
+    update_mask_peel_at_point,
 )
 from anylabeling.views.labeling.utils.colormap import label_colormap
 from anylabeling.views.labeling.utils.theme import get_theme
@@ -208,6 +212,7 @@ class Canvas(
         self.snapping = True
         self.h_shape_is_selected = False
         self.h_shape_is_hovered = None
+        self._instance_mask_peel_suppress: frozenset[int] = frozenset()
         self._selected_group_id = None
         self._hovered_group_id = None
         self.allowed_oop_shape_types = ["rotation", "quadrilateral", "cuboid"]
@@ -663,6 +668,7 @@ class Canvas(
         self._clear_space_pan_state()
         self.store_moving_shape()
         self.un_highlight()
+        clear_mask_peel_state(self)
         self._hovered_group_id = None
         self.restore_cursor()
         self.shape_hover_changed.emit()
@@ -2541,6 +2547,13 @@ class Canvas(
         self.show_shape.emit(-1, -1, pos)
 
         self._hovered_group_id = None
+
+        if instance_occlusion_passive_canvas(self):
+            self.un_highlight()
+            update_mask_peel_at_point(self, pos)
+            self.override_cursor(CURSOR_DEFAULT)
+            self.prev_move_point = pos
+            return
 
         rotation_handle_shape = self._rotation_handle_shape_at(pos)
         if rotation_handle_shape is not None:
@@ -4823,10 +4836,7 @@ class Canvas(
 
         # Draw shape masks
         if mask_painting_enabled(self):
-            for shape in self.shapes:
-                if not should_draw_shape_mask(shape, self):
-                    continue
-
+            for shape in mask_shapes_in_draw_order(self):
                 mask_path = QtGui.QPainterPath()
                 if shape.shape_type == "polygon":
                     mask_path.addPolygon(QtGui.QPolygonF(shape.points))
@@ -4958,10 +4968,21 @@ class Canvas(
             if (
                 shape.selected or not self._hide_backround
             ) and self.is_visible(shape):
-                shape.hovered = shape == self.h_shape
+                peel = mask_shape_peel_suppressed(self, shape)
+                if instance_occlusion_passive_canvas(self):
+                    shape.hovered = False
+                else:
+                    shape.hovered = shape == self.h_shape
                 shape.fill = (
-                    self._fill_drawing
-                    and (shape.selected or shape == self.h_shape)
+                    not peel
+                    and self._fill_drawing
+                    and (
+                        shape.selected
+                        or (
+                            not instance_occlusion_passive_canvas(self)
+                            and shape == self.h_shape
+                        )
+                    )
                     and not (self.moving_shape and shape.selected)
                 )
                 # Brush-edited shapes are drawn from their mask instead.

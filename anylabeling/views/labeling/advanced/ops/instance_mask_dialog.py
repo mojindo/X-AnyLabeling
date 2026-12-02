@@ -18,6 +18,9 @@ from PyQt6.QtWidgets import (
     QVBoxLayout,
 )
 
+from anylabeling.views.labeling.advanced.ops.instance_mask import (
+    clear_mask_peel_state,
+)
 from anylabeling.views.labeling.advanced.ops.label_jump import (
     collect_available_labels_with_counts,
     fuzzy_match_label,
@@ -51,6 +54,11 @@ class InstanceOcclusionDialog(QDialog):
 
     def closeEvent(self, event) -> None:
         self._set_mode_active(False)
+        parent = self._parent
+        if parent is not None:
+            canvas = getattr(parent, "canvas", None)
+            if canvas is not None:
+                clear_mask_peel_state(canvas)
         super().closeEvent(event)
 
     def _build_ui(self) -> None:

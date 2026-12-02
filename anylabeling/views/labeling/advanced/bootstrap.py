@@ -399,6 +399,29 @@ def register_advanced_menu(widget: Any) -> None:
             "Apply one photometric augmentation per image and save images with JSON",
         ),
     )
+    merged_yolo_export = action(
+        QCoreApplication.translate("LabelingWidget", "Merged YOLO Export…"),
+        lambda: _guarded(
+            widget,
+            "Merged YOLO Export",
+            lambda w: __import__(
+                "anylabeling.views.labeling.advanced.ops.merged_yolo_export_dialog",
+                fromlist=["open_merged_yolo_export_dialog"],
+            ).open_merged_yolo_export_dialog(w),
+        ),
+        tip=QCoreApplication.translate(
+            "LabelingWidget",
+            "Export YOLO labels by mapping many dataset labels to each "
+            "class in classes.txt",
+        ),
+    )
+    bind_menu_action_i18n(
+        widget,
+        merged_yolo_export,
+        "Merged YOLO Export…",
+        "Export YOLO labels by mapping many dataset labels to each "
+        "class in classes.txt",
+    )
     label_jump = action(
         QCoreApplication.translate("LabelingWidget","Jump by Labels…"),
         lambda: _open_label_jump(widget),
@@ -444,6 +467,7 @@ def register_advanced_menu(widget: Any) -> None:
             dataset_dedup,
             dataset_augment,
             refined_matting,
+            merged_yolo_export,
             label_jump,
             instance_occlusion,
         ),

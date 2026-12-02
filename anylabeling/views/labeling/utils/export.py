@@ -294,6 +294,7 @@ def export_yolo_annotation(self, mode):
             )
             popup.show_popup(self, popup_height=65, position="center")
             return
+        _export_yolo_after_converter_ready(self, mode, converter)
 
     elif mode in ["hbb", "obb", "seg"]:
         filter = QCoreApplication.translate(
@@ -310,7 +311,21 @@ def export_yolo_annotation(self, mode):
         if not self.classes_file:
             return
         converter = LabelConverter(classes_file=self.classes_file)
+        _export_yolo_after_converter_ready(self, mode, converter)
 
+
+def export_merged_yolo_annotation(self, mode, classes_file, label_alias_map):
+    """YOLO export with dataset labels mapped to fewer classes from classes.txt."""
+    if not _check_export_ready(self):
+        return
+    if mode not in ("hbb", "obb", "seg"):
+        return
+    converter = LabelConverter(classes_file=classes_file)
+    converter.set_label_alias_map(label_alias_map)
+    _export_yolo_after_converter_ready(self, mode, converter)
+
+
+def _export_yolo_after_converter_ready(self, mode, converter):
     source_root = _get_yolo_source_root(
         self.filename, getattr(self, "last_open_dir", None)
     )

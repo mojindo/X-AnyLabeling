@@ -17,7 +17,7 @@ import xml.etree.ElementTree as ET
 from datetime import date
 from itertools import chain
 from PIL import Image
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 from anylabeling.app_info import __version__
 from anylabeling.views.labeling.logger import logger
@@ -137,6 +137,24 @@ class LabelConverter:
                     self.pose_classes[class_name] = keypoint_name
                 self.classes = list(self.pose_classes.keys())
             logger.info(f"Loading pose classes: {self.pose_classes}")
+
+        self.label_alias_map: Optional[Dict[str, str]] = None
+
+    def set_label_alias_map(self, mapping: Optional[Dict[str, str]]) -> None:
+        """Map dataset label names to export class names from classes.txt."""
+        self.label_alias_map = dict(mapping) if mapping else None
+
+    def yolo_class_index(self, dataset_label: str) -> Optional[int]:
+        if self.label_alias_map is not None:
+            export_name = self.label_alias_map.get(dataset_label)
+            if export_name is None:
+                return None
+            if export_name not in self.classes:
+                return None
+            return self.classes.index(export_name)
+        if dataset_label not in self.classes:
+            return None
+        return self.classes.index(dataset_label)
 
     #################################################
     #                Helper Methods                 #
@@ -1454,9 +1472,9 @@ class LabelConverter:
                         )
                         points = rectangle_from_diagonal(points)
 
-                    if label not in self.classes:
+                    class_index = self.yolo_class_index(label)
+                    if class_index is None:
                         continue
-                    class_index = self.classes.index(label)
 
                     x_center = (points[0][0] + points[2][0]) / (
                         2 * image_width
@@ -1481,9 +1499,9 @@ class LabelConverter:
                     )
                     if len(points) < 3:
                         continue
-                    if label not in self.classes:
+                    class_index = self.yolo_class_index(label)
+                    if class_index is None:
                         continue
-                    class_index = self.classes.index(label)
                     norm_points = points / image_size
                     f.write(
                         f"{class_index} "
@@ -1520,9 +1538,9 @@ class LabelConverter:
                         for i in range(8)
                     ]
                     x0, y0, x1, y1, x2, y2, x3, y3 = normalized_coords
-                    if label not in self.classes:
+                    class_index = self.yolo_class_index(label)
+                    if class_index is None:
                         continue
-                    class_index = self.classes.index(label)
                     f.write(
                         f"{class_index} {x0} {y0} {x1} {y1} {x2} {y2} {x3} {y3}\n"
                     )

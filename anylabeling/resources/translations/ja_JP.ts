@@ -1244,99 +1244,99 @@ Example: person.car.bicycle</source>
 </context><context>
     <name>Canvas</name>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="287" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="292" />
         <source>Loading...</source>
         <translation>読み込み中...</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1696" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1702" />
         <source>Auto Labeling</source>
         <translation>自動ラベリング</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1699" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1705" />
         <source>Magic Wand</source>
         <translation>マジックワンド</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1700" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1706" />
         <source>Drawing</source>
         <translation>描画</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1702" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1708" />
         <source>Editing</source>
         <translation>編集中</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1704" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1710" />
         <source>Unknown</source>
         <translation>不明</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1788" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1794" />
         <source>Click &amp; drag to erase points of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の頂点を消去</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1993" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1999" />
         <source>Click or drag to rotate shape '%s'</source>
         <translation>クリックまたはドラッグして図形「%s」を回転</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2585" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2598" />
         <source>Click &amp; drag to adjust cuboid depth of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の直方体の奥行きを調整</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2592" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2605" />
         <source>Click &amp; drag to adjust rear edge of cuboid shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の直方体の後端を調整</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2669" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2599" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2682" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2612" />
         <source>Click &amp; drag to move point of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の頂点を移動</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2729" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2617" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2742" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2630" />
         <source>Click &amp; drag to move shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' を移動</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2637" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2650" />
         <source>Click &amp; drag to adjust cuboid %s face of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の直方体の %s 面を調整</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2691" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2704" />
         <source>Click to create point of shape '%s'</source>
         <translation>クリックして図形 '%s' の頂点を作成</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2721" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2734" />
         <source>Locked shape '%s'</source>
         <translation>図形「%s」はロックされています</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2724" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2737" />
         <source>Click &amp; drag to move shape '%s %s'</source>
         <translation>クリックしてドラッグし、図形「%s %s」を移動</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3828" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3841" />
         <source>Group %s · %d shapes</source>
         <translation>グループ %s · %d 個のオブジェクト</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3830" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3843" />
         <source>Locked %s</source>
         <translation>%s はロックされています</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3832" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3845" />
         <source>Click &amp; drag to move %s</source>
         <translation>クリックしてドラッグし、%s を移動</translation>
     </message>
@@ -6296,64 +6296,64 @@ Original images backed up to:
 </context><context>
     <name>InstanceOcclusionDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="110" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="37" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="118" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="40" />
         <source>Instance Occlusion</source>
         <translation>インスタンス遮蔽</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="66" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="74" />
         <source>Search:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="119" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="69" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="127" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="77" />
         <source>Fuzzy filter labels (e.g. car, c a r, red car)…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="121" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="86" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="129" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="94" />
         <source>Select All</source>
         <translation type="unfinished">すべて選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="122" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="89" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="130" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="97" />
         <source>Clear</source>
         <translation type="unfinished">クリア</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="123" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="92" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="131" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="100" />
         <source>Refresh Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="125" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="95" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="133" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="103" />
         <source>Reload labels from the open dataset.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="112" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="120" />
         <source>Select one or more instance labels. Only checked labels show semi-transparent masks on the canvas (same as View → Show Masks); other labels are drawn without masks.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="244" />
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="128" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="252" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="136" />
         <source>Select at least one label.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="157" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="165" />
         <source>{label} ({count})</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="241" />
+        <location filename="..\..\views\labeling\advanced\ops\instance_mask_dialog.py" line="249" />
         <source>{count} label(s) showing masks.</source>
         <translation type="unfinished" />
     </message>
@@ -8621,16 +8621,16 @@ Enter キーを押して検索します。</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\widgets\relation_dialog.py" line="124" />
-        <location filename="..\..\views\labeling\utils\export.py" line="519" />
-        <location filename="..\..\views\labeling\utils\export.py" line="502" />
-        <location filename="..\..\views\labeling\utils\export.py" line="374" />
+        <location filename="..\..\views\labeling\utils\export.py" line="534" />
+        <location filename="..\..\views\labeling\utils\export.py" line="517" />
+        <location filename="..\..\views\labeling\utils\export.py" line="389" />
         <location filename="..\..\views\labeling\label_widget.py" line="3249" />
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\widgets\relation_dialog.py" line="245" />
-        <location filename="..\..\views\labeling\utils\export.py" line="380" />
+        <location filename="..\..\views\labeling\utils\export.py" line="395" />
         <location filename="..\..\views\labeling\label_widget.py" line="3253" />
         <source>OK</source>
         <translation>OK</translation>
@@ -9145,228 +9145,238 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>オブジェクトの説明</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="253" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="131" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="120" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="254" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="132" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="121" />
         <source>Dataset Statistics</source>
         <translation type="unfinished">データセット統計</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="176" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="161" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="121" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="177" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="162" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="122" />
         <source>No images loaded.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="132" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="133" />
         <source>Failed to open dialog: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="225" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="208" />
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="143" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="226" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="209" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="144" />
         <source>Please open an image folder first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="152" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="153" />
         <source>Failed to open: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="160" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="161" />
         <source>Annotation Compare</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="175" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="176" />
         <source>Model Evaluation</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="190" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="191" />
         <source>Clear Compare Results</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="191" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="192" />
         <source>Please load an image folder before proceeding!</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="207" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="208" />
         <source>Instance Occlusion</source>
         <translation type="unfinished">インスタンス遮蔽</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="224" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="225" />
         <source>Jump by Labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="255" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="256" />
         <source>Batch image quality metrics and annotation distribution</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="258" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="259" />
         <source>Dataset Split…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="268" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="269" />
         <source>Write train/val/test/all.txt lists by ratio</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="271" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="272" />
         <source>Batch Annotation Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="273" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="274" />
         <source>Build/browse crop cache and highlight annotations (batch QA)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="280" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="281" />
         <source>Label Deduplication…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="289" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="290" />
         <source>Remove same-class high-IoU duplicate boxes</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="292" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="293" />
         <source>Dataset Rename…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="301" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="302" />
         <source>Batch-rename images and sync JSON / imagePath</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="304" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="305" />
         <source>Annotation Compare…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="306" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="307" />
         <source>Compare GT JSON with YOLO predictions</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="309" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="310" />
         <source>Model Evaluation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="311" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="312" />
         <source>Mark false negatives / false positives vs GT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="314" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="315" />
         <source>Clear Compare Results…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="316" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="317" />
         <source>Clear annotation-compare and model-eval marks</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="319" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="320" />
         <source>Sticker</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="321" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="322" />
         <source>Auto overlay materials to address insufficient samples</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="324" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="325" />
         <source>Dataset Desensitization</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="326" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="327" />
         <source>Pixelate masked regions on the current image for dataset privacy</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="331" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="332" />
         <source>Annotation Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="340" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="341" />
         <source>Move images/JSON by bounding-box size thresholds</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="343" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="344" />
         <source>Dataset Filter…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="352" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="353" />
         <source>Copy or move images/JSON by selected labels or empty annotations</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="357" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="358" />
         <source>Dataset Dedup…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="366" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="367" />
         <source>Find near-duplicate images in the open folder and delete extras</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="372" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="373" />
         <source>Refined Matting…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="381" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="382" />
         <source>Export RGBA crops via RMBG: fine (crop then refine) or fast (full image then crop)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="387" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="388" />
         <source>Image Augmentation…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="396" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="397" />
         <source>Apply one photometric augmentation per image and save images with JSON</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="402" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="403" />
+        <source>Merged YOLO Export…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="412" />
+        <source>Export YOLO labels by mapping many dataset labels to each class in classes.txt</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="426" />
         <source>Jump by Labels…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="404" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="428" />
         <source>Select labels and jump to previous/next image containing any of them</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="409" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="433" />
         <source>Instance Occlusion…</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="411" />
+        <location filename="..\..\views\labeling\advanced\bootstrap.py" line="435" />
         <source>Show semi-transparent masks only for selected instance labels</source>
         <translation type="unfinished" />
     </message>
@@ -9422,58 +9432,58 @@ Please ensure that the bounding box label is listed under classes in the pose YA
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="299" />
+        <location filename="..\..\views\labeling\utils\export.py" line="300" />
         <source>Classes Files (*.txt);;All Files (*)</source>
         <translation>クラスファイル (*.txt);;すべてのファイル (*)</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="304" />
+        <location filename="..\..\views\labeling\utils\export.py" line="305" />
         <source>Select a specific classes file</source>
         <translation>クラスファイルを選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="320" />
+        <location filename="..\..\views\labeling\utils\export.py" line="335" />
         <source>Export options</source>
         <translation>エクスポートオプション</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="331" />
+        <location filename="..\..\views\labeling\utils\export.py" line="346" />
         <source>Export path</source>
         <translation>エクスポート先</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="347" />
-        <location filename="..\..\views\labeling\utils\export.py" line="341" />
+        <location filename="..\..\views\labeling\utils\export.py" line="362" />
+        <location filename="..\..\views\labeling\utils\export.py" line="356" />
         <source>Select Export Directory</source>
         <translation>エクスポート先ディレクトリを選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="357" />
+        <location filename="..\..\views\labeling\utils\export.py" line="372" />
         <source>Browse</source>
         <translation>参照</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="445" />
+        <location filename="..\..\views\labeling\utils\export.py" line="460" />
         <source>Out-of-bounds OBBs</source>
         <translation>境界外の回転バウンディングボックス</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="450" />
+        <location filename="..\..\views\labeling\utils\export.py" line="465" />
         <source>Detected %d oriented bounding boxes with points outside the image boundaries. Keep them?</source>
         <translation>画像境界外の点を含む回転バウンディングボックスを %d 個検出しました。保持しますか？</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="474" />
+        <location filename="..\..\views\labeling\utils\export.py" line="489" />
         <source>Output Directory Exists!</source>
         <translation>出力ディレクトリは既に存在します！</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="479" />
+        <location filename="..\..\views\labeling\utils\export.py" line="494" />
         <source>Directory already exists. Choose an action:</source>
         <translation>ディレクトリは既に存在します。操作を選択してください：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="485" />
+        <location filename="..\..\views\labeling\utils\export.py" line="500" />
         <source>• Yes    - Merge with existing files
 • No     - Delete existing directory
 • Cancel - Abort export</source>
@@ -9482,27 +9492,27 @@ Please ensure that the bounding box label is listed under classes in the pose YA
 • キャンセル - エクスポートを中止</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="494" />
+        <location filename="..\..\views\labeling\utils\export.py" line="509" />
         <source>Yes</source>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="498" />
+        <location filename="..\..\views\labeling\utils\export.py" line="513" />
         <source>No</source>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="518" />
+        <location filename="..\..\views\labeling\utils\export.py" line="533" />
         <source>Exporting...</source>
         <translation>エクスポート中...</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="526" />
+        <location filename="..\..\views\labeling\utils\export.py" line="541" />
         <source>Progress</source>
         <translation>進行状況</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\utils\export.py" line="567" />
+        <location filename="..\..\views\labeling\utils\export.py" line="582" />
         <source>Exporting annotations successfully!
 Results have been saved to:
 %s</source>
@@ -9535,6 +9545,204 @@ Results have been saved to:
         <location filename="..\..\views\labeling\widgets\relation_dialog.py" line="106" />
         <source>Object</source>
         <translation>客体</translation>
+    </message>
+</context><context>
+    <name>MergedYoloExportDialog</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="476" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="469" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="461" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="455" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="429" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="422" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="412" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="389" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="375" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="229" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="222" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="61" />
+        <source>Merged YOLO Export</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="82" />
+        <source>Choose a classes.txt (export class order = YOLO class id). For each export class, check dataset labels to merge into it. Each dataset label can belong to at most one export class. Unmapped labels are omitted from export.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="93" />
+        <source>Format:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="102" />
+        <source>classes.txt:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="107" />
+        <source>Browse…</source>
+        <translation type="unfinished">参照…</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="115" />
+        <source>Inspection: hover an export class to see mapped dataset labels.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="119" />
+        <source>Import mapping…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="122" />
+        <source>Export mapping…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="133" />
+        <source>Export classes</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="151" />
+        <source>Search:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="153" />
+        <source>Filter dataset labels…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="176" />
+        <source>Cancel</source>
+        <translation type="unfinished">キャンセル</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="179" />
+        <source>Export…</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="208" />
+        <source>Select classes file</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="210" />
+        <source>Classes Files (*.txt);;All Files (*)</source>
+        <translation type="unfinished">クラスファイル (*.txt);;すべてのファイル (*)</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="223" />
+        <source>Failed to load classes file:
+{}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="230" />
+        <source>The classes file is empty.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="252" />
+        <source>{name} (id {idx}, {n} labels)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="271" />
+        <source>(No dataset labels mapped)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="276" />
+        <source>… and {n} more</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="295" />
+        <source>Select an export class to assign dataset labels.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="299" />
+        <source>Dataset labels for export class «{name}»:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="311" />
+        <source>{label} ({count})</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="315" />
+        <source> → {owner}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="365" />
+        <source>Mapped dataset labels: {n}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="376" />
+        <source>Load classes.txt before importing a mapping file.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="381" />
+        <source>Import mapping</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="437" />
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="383" />
+        <source>YAML mapping (*.yaml *.yml);;All Files (*)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="413" />
+        <source>Mapping imported with notes:
+{}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="423" />
+        <source>Load classes.txt before exporting a mapping file.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="430" />
+        <source>No mappings to export.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="435" />
+        <source>Export mapping</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="456" />
+        <source>Failed to save mapping file:
+{}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="462" />
+        <source>Mapping saved to:
+{}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="470" />
+        <source>Please select a valid classes.txt first.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="477" />
+        <source>Assign at least one dataset label to an export class.</source>
+        <translation type="unfinished" />
     </message>
 </context><context>
     <name>Model</name>

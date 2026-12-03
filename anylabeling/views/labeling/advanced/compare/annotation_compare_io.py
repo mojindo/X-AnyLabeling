@@ -254,6 +254,42 @@ def collect_gt_labels_from_images(
     return labels
 
 
+def collect_gt_label_box_counts(
+    image_paths: List[str],
+    output_dir: Optional[str],
+) -> Dict[str, int]:
+    counts: Dict[str, int] = {}
+    for image_path in image_paths:
+        lp = get_label_file_path(image_path, output_dir)
+        if not osp.isfile(lp):
+            continue
+        data = read_label_json(lp)
+        shapes = data.get("shapes")
+        if not isinstance(shapes, list):
+            continue
+        for shape in shapes:
+            if not isinstance(shape, dict):
+                continue
+            lbl = str(shape.get("label") or "").strip()
+            if lbl:
+                counts[lbl] = counts.get(lbl, 0) + 1
+    return counts
+
+
+def load_pred_shapes_for_image(
+    *,
+    image_path: str,
+    pred_dir: str,
+    classes: List[str],
+) -> List[Dict[str, Any]]:
+    stem = osp.splitext(osp.basename(image_path))[0]
+    pred_txt = osp.join(pred_dir, stem + ".txt")
+    if not osp.isfile(pred_txt):
+        return []
+    img_w, img_h = image_size(image_path)
+    return parse_yolo_txt(pred_txt, classes, img_w, img_h)
+
+
 def process_one_image(
     *,
     image_path: str,
@@ -261,7 +297,6 @@ def process_one_image(
     pred_dir: str,
     classes: List[str],
     settings: CompareSettings,
-    common_labels: Optional[set] = None,
 ) -> Tuple[Optional[List[Dict[str, Any]]], CompareStats, Optional[str], bool]:
     """Compare one image. A missing label JSON counts as an empty annotation.
 
@@ -278,25 +313,19 @@ def process_one_image(
     if not isinstance(gt_shapes, list):
         gt_shapes = []
 
-    stem = osp.splitext(osp.basename(image_path))[0]
-    pred_txt = osp.join(pred_dir, stem + ".txt")
     img_w, img_h = image_size(image_path)
-    pred_shapes: List[Dict[str, Any]] = []
-    if osp.isfile(pred_txt):
-        pred_shapes = parse_yolo_txt(pred_txt, classes, img_w, img_h)
+    pred_shapes = load_pred_shapes_for_image(
+        image_path=image_path,
+        pred_dir=pred_dir,
+        classes=classes,
+    )
 
-    # No JSON means "annotation is empty": every prediction counts, even labels
-    # that no other GT file uses, so those boxes are flagged as missed.
-    if had_label:
-        cmp_labels = common_labels
-    else:
-        cmp_labels = {str(c).strip() for c in classes if str(c).strip()}
     merged, st = compare_shapes(
         gt_shapes,
         pred_shapes,
         settings,
-        common_labels=cmp_labels,
         classes=classes,
+        image_size=(img_w, img_h),
     )
     return merged, st, None, had_label
 
@@ -359,19 +388,6 @@ def run_batch_compare(
     )
     result.errors.extend(ensure_errors)
 
-    gt_labels_all = collect_gt_labels_from_images(image_paths, output_dir)
-    class_set = {str(c).strip() for c in classes if str(c).strip()}
-    common_labels = gt_labels_all & class_set
-    if not gt_labels_all:
-        # No GT anywhere: treat every image as an empty annotation, so prediction
-        # boxes are still compared (all pred-only marks) instead of skipped.
-        common_labels = set(class_set)
-    elif class_set and not common_labels:
-        result.errors.append(
-            "No overlapping labels between ground-truth JSON and classes.txt; "
-            "compare skipped for all shapes."
-        )
-
     total = len(pairs)
     val_records: List[Tuple[int, List[Dict[str, Any]], List[Dict[str, Any]]]] = []
     for i, (image_path, label_path) in enumerate(pairs):
@@ -383,7 +399,6 @@ def run_batch_compare(
             pred_dir=pred_dir,
             classes=classes,
             settings=settings,
-            common_labels=common_labels,
         )
         if err:
             result.errors.append(f"{osp.basename(image_path)}: {err}")
@@ -396,12 +411,11 @@ def run_batch_compare(
             gt_shapes = data.get("shapes")
             if not isinstance(gt_shapes, list):
                 gt_shapes = []
-            stem = osp.splitext(osp.basename(image_path))[0]
-            pred_txt = osp.join(pred_dir, stem + ".txt")
-            img_w, img_h = image_size(image_path)
-            pred_shapes: List[Dict[str, Any]] = []
-            if osp.isfile(pred_txt):
-                pred_shapes = parse_yolo_txt(pred_txt, classes, img_w, img_h)
+            pred_shapes = load_pred_shapes_for_image(
+                image_path=image_path,
+                pred_dir=pred_dir,
+                classes=classes,
+            )
             val_records.append((i, gt_shapes, pred_shapes))
 
             write_review_label(label_path, merged, image_path)
@@ -416,7 +430,8 @@ def run_batch_compare(
         result.val_metrics = compute_det_val_metrics(
             val_records,
             match_mode=settings.match_mode,
-            common_labels=common_labels if common_labels else None,
+            settings=settings,
+            classes=classes,
         )
     except Exception as e:
         logger.exception("Failed to compute YOLO-val metrics")

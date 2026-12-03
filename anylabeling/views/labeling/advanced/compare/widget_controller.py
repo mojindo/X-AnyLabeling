@@ -110,9 +110,9 @@ class _CompareWidgetMethods:
                 )
                 btn.setToolTip(
                     tr_compare(
-                        "Open previous image with model false alarms (误报)"
+                        "Open previous image with model false alarms"
                         if prev
-                        else "Open next image with model false alarms (误报)"
+                        else "Open next image with model false alarms"
                     )
                 )
             else:
@@ -140,9 +140,9 @@ class _CompareWidgetMethods:
                 )
                 btn.setToolTip(
                     tr_compare(
-                        "Open previous image with model misses (漏报)"
+                        "Open previous image with model misses"
                         if prev
-                        else "Open next image with model misses (漏报)"
+                        else "Open next image with model misses"
                     )
                 )
             else:
@@ -248,7 +248,24 @@ class _CompareWidgetMethods:
             elif status in PENDING_GT_STATUSES:
                 fp_count += 1
 
-        self._accept_all_pending_compare_on_canvas()
+        merged = bool(getattr(self, "_compare_merged_mode", False))
+        if merged and fn_count > 0:
+            reply = QMessageBox.warning(
+                self,
+                tr_compare("Annotation Compare Review"),
+                tr_compare(
+                    "Merged export mode: %1 prediction-side mark(s) need a "
+                    "manual dataset label (reject or change label). "
+                    "Accept GT-side marks only on this image?"
+                ).replace("%1", str(fn_count)),
+                QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
+                QMessageBox.StandardButton.No,
+            )
+            if reply != QMessageBox.StandardButton.Yes:
+                return False
+            self._accept_gt_pending_compare_on_canvas()
+        else:
+            self._accept_all_pending_compare_on_canvas()
         self.set_dirty()
         try:
             self.save_file()
@@ -316,8 +333,8 @@ class _CompareWidgetMethods:
             tr_compare("Clear This Check"),
             tr_compare(
                 "Clear all suspect marks on this image?\n\n"
-                "• Delete pred-side marks (漏标/误报): %d\n"
-                "• Clear GT-side flags (误标/漏报): %d"
+                "• Delete pred-side marks (missed / false-alarm): %d\n"
+                "• Clear GT-side flags (false-label / miss): %d"
             )
             % (fn_count, fp_count),
             QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
@@ -657,6 +674,34 @@ class _CompareWidgetMethods:
             gt_action=FP_KEEP,
         )
 
+    def _accept_gt_pending_compare_on_canvas(self) -> None:
+        from anylabeling.views.labeling.advanced.compare.annotation_compare import (
+            PENDING_GT_STATUSES,
+            FP_KEEP,
+            get_compare_status,
+        )
+
+        for shape in list(self.canvas.shapes):
+            if get_compare_status(shape) in PENDING_GT_STATUSES:
+                self._apply_compare_review_for_shape(shape, FP_KEEP, None)
+
+    def _compare_review_label_choices(self) -> list:
+        labels: set = set()
+        ull = getattr(self, "unique_label_list", None)
+        if ull is not None:
+            from PyQt6.QtCore import Qt
+
+            for i in range(ull.count()):
+                item = ull.item(i)
+                if item is None:
+                    continue
+                text = item.data(Qt.ItemDataRole.UserRole)
+                if text:
+                    labels.add(str(text).strip())
+        if not labels:
+            labels |= set(getattr(self, "_annotation_compare_classes", None) or [])
+        return sorted(labels, key=str.casefold)
+
 
     def _clear_all_pending_compare_on_canvas(self) -> None:
         from anylabeling.views.labeling.advanced.compare.annotation_compare import (
@@ -739,11 +784,30 @@ class _CompareWidgetMethods:
             AnnotationCompareReviewDialog,
         )
 
+        from anylabeling.views.labeling.advanced.compare.annotation_compare import (
+            PENDING_PRED_STATUSES,
+            REVIEW_MODE_ANNOTATION,
+            merged_export_fine_label_choices,
+        )
+
         status = get_compare_status(shape)
         if status not in PENDING_REVIEW_STATUSES:
             return
         if self._annotation_compare_dialog_open:
             return
+
+        merged = bool(getattr(self, "_compare_merged_mode", False))
+        is_annotation = (
+            getattr(self, "_review_marks_mode", REVIEW_MODE_ANNOTATION)
+            != "model_eval"
+        )
+        if merged and is_annotation and status in PENDING_PRED_STATUSES:
+            label_choices = merged_export_fine_label_choices(
+                str(shape.label or ""),
+                getattr(self, "_compare_label_to_export", None),
+            )
+        else:
+            label_choices = self._compare_review_label_choices()
 
         self._annotation_compare_dialog_open = True
         try:
@@ -751,10 +815,14 @@ class _CompareWidgetMethods:
                 self,
                 status=status,
                 label=str(shape.label or ""),
-                class_names=getattr(self, "_annotation_compare_classes", None),
+                class_names=label_choices,
                 default_action=AnnotationCompareReviewDialog.last_action_for(
                     status
                 ),
+                merged_mode=merged
+                and is_annotation
+                and status in PENDING_PRED_STATUSES,
+                label_to_export=getattr(self, "_compare_label_to_export", None),
             )
             if dlg.exec() != QDialog.DialogCode.Accepted:
                 return

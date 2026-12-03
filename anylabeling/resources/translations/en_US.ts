@@ -197,166 +197,214 @@ Review the prompt before generating.</translation>
 </context><context>
     <name>AnnotationCompareDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="561" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="544" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="539" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="507" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="393" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="334" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="316" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="309" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="302" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="289" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="282" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="130" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="711" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="694" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="689" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="648" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="534" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="475" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="457" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="434" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="425" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="418" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="405" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="394" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="330" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="320" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="128" />
         <source>Annotation Compare</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="141" />
-        <source>Compare current dataset JSON (ground truth) with uploaded YOLO predictions. Only labels that appear in both GT and classes.txt are compared. Yellow = suspect missed label; Red = suspect false label.</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="139" />
+        <source>Compare current dataset JSON (ground truth) with uploaded YOLO predictions. Standard mode uses classes.txt for prediction scope; GT labels outside that list are skipped. Merged mode uses a mapping YAML from merged YOLO export. Yellow = suspect missed label; Red = suspect false label.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="164" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="156" />
-        <source>Browse…</source>
-        <translation type="unfinished">Browse…</translation>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="157" />
+        <source>From:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="159" />
-        <source>Prediction labels:</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="162" />
+        <source>First image index in the open dataset (1 = first), inclusive.</source>
         <translation type="unfinished" />
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="167" />
-        <source>classes.txt:</source>
+        <source>To:</source>
         <translation type="unfinished" />
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="172" />
-        <source>Match mode:</source>
+        <source>Last image index in the open dataset, inclusive.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="180" />
-        <source>Match threshold:</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="177" />
+        <source>Dataset total: %d</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="188" />
-        <source>IOS dedup threshold:</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="183" />
+        <source>Only images within this index range are compared; images outside the range are skipped.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="191" />
-        <source>False-label check (误标)</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="196" />
+        <source>Image range:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="194" />
-        <source>Mark unmatched GT boxes as suspect false labels (red). When unchecked, those boxes are not flagged in the label file.</source>
-        <translation type="unfinished" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="212" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="204" />
+        <source>Browse…</source>
+        <translation type="unfinished">Browse…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="199" />
-        <source>Missed-label check (漏标)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="202" />
-        <source>Add unmatched prediction boxes as suspect missed labels (yellow). When unchecked, they are not written to the label file.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="210" />
-        <source>Checks:</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="207" />
+        <source>Prediction labels:</source>
         <translation type="unfinished" />
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="215" />
+        <source>classes.txt:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="224" />
+        <source>Match mode:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="232" />
+        <source>Match threshold:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="240" />
+        <source>IOS dedup threshold:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="253" />
+        <source>False-label check</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="256" />
+        <source>Mark unmatched GT boxes as suspect false labels (red). When unchecked, those boxes are not flagged in the label file.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="261" />
+        <source>Missed-label check</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="264" />
+        <source>Add unmatched prediction boxes as suspect missed labels (yellow). When unchecked, they are not written to the label file.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="272" />
+        <source>Checks:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="277" />
         <source>One-click clear: delete all suspect missed-label boxes (yellow); keep suspect false-label boxes (red) and remove their compare flags.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="285" />
         <source>Clear compare results</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="230" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="292" />
         <source>Close</source>
         <translation type="unfinished">Close</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="233" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="295" />
         <source>Run compare</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="246" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="321" />
+        <source>Invalid image range: start index must not be greater than end.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="331" />
+        <source>No images in the selected range.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="342" />
         <source>Select YOLO label folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="260" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="356" />
         <source>Select classes.txt</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="262" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="358" />
         <source>Text files (*.txt);;All files (*)</source>
         <translation type="unfinished">Text files (*.txt);;All files (*)</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="535" />
         <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="394" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="282" />
         <source>No images loaded.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="290" />
-        <source>Please enable at least one of: false-label check (误标) or missed-label check (漏标).</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="406" />
+        <source>Please enable at least one of: false-label check or missed-label check.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="303" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="419" />
         <source>Please select a valid prediction label folder.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="310" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="426" />
         <source>Please select a valid classes.txt file.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="458" />
         <source>Run compare on %d image(s)? Original JSON will be backed up first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="328" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="469" />
         <source>Comparing...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="416" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="329" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="557" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="470" />
         <source>Cancel</source>
         <translation type="unfinished">Cancel</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="553" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="487" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="482" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="456" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="421" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="703" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="628" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="623" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="597" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="562" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="541" />
         <source>Clear Compare Results</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="401" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="542" />
         <source>Clear compare / model-eval results on %d image(s)?
 
 • Delete all suspect missed-label / false-alarm boxes
@@ -366,37 +414,37 @@ Original JSON will be backed up first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="415" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="556" />
         <source>Clearing...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="440" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="581" />
         <source>Clearing: %s (%d / %d)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="507" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="457" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="648" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="598" />
         <source>Failed: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="464" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="605" />
         <source>Cleared compare / model-eval results on %d file(s).
-Removed pred-side marks (漏标/误报): %d
-Cleared GT-side flags (误标/漏报): %d
+Removed pred-side marks (missed / false-alarm): %d
+Cleared GT-side flags (false-label / miss): %d
 Backup: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="476" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="617" />
         <source>Done.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="540" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="483" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="690" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="624" />
         <source>%s
 
 Warnings:
@@ -404,90 +452,108 @@ Warnings:
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="492" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="633" />
         <source>Comparing: %s (%d / %d)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="554" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="704" />
         <source>Clear is still running. Cancel from the progress dialog.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="562" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="712" />
         <source>Compare is still running. Cancel from the progress dialog.</source>
         <translation type="unfinished" />
     </message>
 </context><context>
     <name>AnnotationCompareReviewDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="67" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="72" />
         <source>Annotation Compare Review</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="84" />
-        <source>False alarm (误报)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="86" />
-        <source>Suspect missed label (疑是漏标)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="90" />
-        <source>Accept with current label</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="89" />
+        <source>False alarm</source>
         <translation type="unfinished" />
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="91" />
+        <source>Suspect missed label</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="95" />
+        <source>Accept with current label</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="101" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="96" />
         <source>Accept with a different label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="92" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="97" />
         <source>Reject (delete this box)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="96" />
-        <source>Miss (漏报)</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="106" />
+        <source>Miss</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="98" />
-        <source>Suspect false label (疑是误标)</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="108" />
+        <source>Suspect false label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="112" />
         <source>Confirm false label — delete box</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="103" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="113" />
         <source>Confirm false label — change label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="104" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="114" />
         <source>Not false label — keep as-is</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="123" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="130" />
+        <source>Choose a fine-grained label under this export class, or type a new label.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="137" />
         <source>New label (when changing label):</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="154" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="144" />
+        <source>Export class “%1” — pick a fine label or type a new one</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="209" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="195" />
         <source>Annotation Compare</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="155" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="196" />
         <source>Please enter a label name.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="210" />
+        <source>Cannot accept the export class name “%1” as the final label. Choose a mapped fine-grained label or type another dataset label.</source>
         <translation type="unfinished" />
     </message>
 </context><context>
@@ -2285,6 +2351,161 @@ Example: person.car.bicycle</source>
         <source>Permanently delete the following project(s)?
 
 {names}</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
+    <name>CompareBatchSummary</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="53" />
+        <source>Processed %d image(s).
+Matched: %d, suspect missed labels: %d, suspect false labels: %d.
+Backup: %s</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="58" />
+        <source>Processed %d image(s).
+Matched: %d, misses: %d, false alarms: %d.
+Backup: %s</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="63" />
+        <source>Created %d empty label file(s) for images without JSON.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="64" />
+        <source>%d warning(s).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="65" />
+        <source>YOLO-val metrics (overlap=%s):
+  Precision: %s
+  Recall: %s
+  mAP50: %s
+  mAP50-95: %s
+  (%d images, %d GT, %d pred, %d class(es))</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
+    <name>CompareDialogShared</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="32" />
+        <source>Prediction filter:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="33" />
+        <source>Enable prediction edge filter (missed labels / false alarms only)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="34" />
+        <source>When enabled, edge-touching elongated predictions still match ground truth (false-label / miss checks unchanged). They will not be added as missed-label or false-alarm marks when unmatched.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="39" />
+        <source>Edge margin (px):</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="40" />
+        <source>Aspect ratio &gt;</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="41" />
+        <source>Edges:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="42" />
+        <source>Left</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="43" />
+        <source>Right</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="44" />
+        <source>Top</source>
+        <translation type="unfinished">Top</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="45" />
+        <source>Bottom</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="46" />
+        <source>Select at least one image edge for prediction filter.</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
+    <name>ComparePreflight</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="79" />
+        <source>classes.txt is empty.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="80" />
+        <source>Mapping file has no mappings section.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="81" />
+        <source>Merged export mode requires a valid label mapping.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="82" />
+        <source>classes in the mapping file differ from the selected classes.txt.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="85" />
+        <source>%1 mapping(s) point to export classes not in classes.txt.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="86" />
+        <source>No mappings apply to the selected classes.txt.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="87" />
+        <source>classes.txt has names not used as export classes in the mapping: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="90" />
+        <source>Mapping defines export classes missing from classes.txt: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="93" />
+        <source>GT labels not listed in the mapping will be skipped: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="94" />
+        <source>No GT label names appear in classes.txt (fine-grained GT with merged classes.txt?). Enable merged export mode or fix classes.txt.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="98" />
+        <source>GT labels outside classes.txt will not participate: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="99" />
+        <source>classes.txt includes classes with no GT boxes in this project; predictions for them will still be checked for misses.</source>
         <translation type="unfinished" />
     </message>
 </context><context>
@@ -10071,158 +10292,159 @@ Results have been saved to:
 </context><context>
     <name>ModelEvalDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="416" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="407" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="402" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="371" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="308" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="289" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="282" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="275" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="262" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="255" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="106" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="475" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="466" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="461" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="421" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="358" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="339" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="316" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="300" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="287" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="280" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="101" />
         <source>Model Evaluation</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="117" />
-        <source>Evaluate model predictions against dataset JSON (ground truth). Only labels that appear in both GT and classes.txt are compared. Yellow = false alarm (误报); Red = miss (漏报).</source>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="112" />
+        <source>Evaluate model predictions against dataset JSON (ground truth). Uses the same label scope rules as annotation compare (standard or merged mapping). Yellow = false alarm; Red = miss.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="140" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="132" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="135" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="127" />
         <source>Browse…</source>
         <translation type="unfinished">Browse…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="135" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="130" />
         <source>Prediction labels:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="143" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="138" />
         <source>classes.txt:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="148" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="147" />
         <source>Match mode:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="156" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="155" />
         <source>Match threshold:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="164" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="163" />
         <source>IOS dedup threshold:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="167" />
-        <source>Miss check (漏报)</source>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="176" />
+        <source>Miss check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="170" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="179" />
         <source>Mark unmatched GT boxes as model misses (red). When unchecked, those boxes are not flagged.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="175" />
-        <source>False-alarm check (误报)</source>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="184" />
+        <source>False-alarm check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="178" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="187" />
         <source>Add unmatched prediction boxes as false alarms (yellow). When unchecked, they are not written to the label file.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="186" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="195" />
         <source>Checks:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="191" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="200" />
         <source>Use Advanced → Clear Compare Results to clear both annotation compare marks and model evaluation marks.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="201" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="210" />
         <source>Close</source>
         <translation type="unfinished">Close</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="204" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="213" />
         <source>Run evaluation</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="217" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="226" />
         <source>Select YOLO label folder</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="231" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="240" />
         <source>Select classes.txt</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="233" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="242" />
         <source>Text files (*.txt);;All files (*)</source>
         <translation type="unfinished">Text files (*.txt);;All files (*)</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="255" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="280" />
         <source>No images loaded.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="263" />
-        <source>Please enable at least one of: miss check (漏报) or false-alarm check (误报).</source>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="288" />
+        <source>Please enable at least one of: miss check or false-alarm check.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="276" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="301" />
         <source>Please select a valid prediction label folder.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="283" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="308" />
         <source>Please select a valid classes.txt file.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="290" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="340" />
         <source>Run model evaluation on %d image(s)? Original JSON will be backed up first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="302" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="352" />
         <source>Evaluating...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="303" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="353" />
         <source>Cancel</source>
         <translation type="unfinished">Cancel</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="354" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="404" />
         <source>Evaluating: %s (%d / %d)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="371" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="421" />
         <source>Failed: %s</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="403" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="462" />
         <source>%s
 
 Warnings:
@@ -10230,7 +10452,7 @@ Warnings:
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="417" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="476" />
         <source>Evaluation is still running. Cancel from the progress dialog.</source>
         <translation type="unfinished" />
     </message>
@@ -18551,340 +18773,365 @@ Response preview:
 </context><context>
     <name>_CompareWidgetMethods</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="18" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="110" />
         <source>Browse Mode</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="19" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="111" />
         <source>Browse mode: keep unreviewed suspect marks and switch images without confirmation. Uncheck to require confirmation before switching.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="23" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="115" />
         <source>Accept This Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="24" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="116" />
         <source>Accept all suspect marks on this image: keep missed-label boxes as annotations; keep false-label boxes and clear their flags.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="28" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="120" />
         <source>Clear This Check</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="29" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="121" />
         <source>Clear all suspect marks on this image: delete missed-label / false-alarm boxes; keep false-label / miss boxes and remove flags.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="33" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="125" />
         <source>Clear Dataset Checks</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="34" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="126" />
         <source>Clear compare / model-eval marks on the whole dataset (same as Advanced → Clear Compare Results).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="38" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="130" />
         <source>Prev Missed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="39" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="131" />
         <source>Next Missed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="40" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="132" />
         <source>Prev False-Label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="41" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="133" />
         <source>Next False-Label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="42" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="134" />
         <source>Open previous image with suspect missed labels (annotation compare)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="43" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="135" />
         <source>Open next image with suspect missed labels (annotation compare)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="44" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="136" />
         <source>Open previous image with suspect false labels (annotation compare)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="45" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="137" />
         <source>Open next image with suspect false labels (annotation compare)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="46" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="138" />
         <source>Mode:</source>
         <translation type="unfinished">Mode:</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="47" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="139" />
         <source>Shortcuts:</source>
         <translation type="unfinished">Shortcuts:</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="48" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="140" />
         <source>Settings</source>
         <translation type="unfinished">Settings</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="49" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="141" />
         <source>Previous</source>
         <translation type="unfinished">Previous</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="50" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="142" />
         <source>Next</source>
         <translation type="unfinished">Next</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="51" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="143" />
         <source>Model Evaluation Review</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="52" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="144" />
         <source>Annotation Compare Review</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="53" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="145" />
         <source>Next false alarm</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="54" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="146" />
         <source>Next miss</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="55" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="147" />
         <source>Next missed</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="56" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="148" />
         <source>Next false-label</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="57" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="149" />
         <source>Browse mode on</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="58" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="150" />
         <source>Browse mode off</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="59" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="151" />
         <source>Prev False Alarm</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="60" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="152" />
         <source>Next False Alarm</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="61" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="153" />
         <source>Prev Miss</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="62" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="154" />
         <source>Next Miss</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="63" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="155" />
         <source>No image loaded.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="64" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="156" />
         <source>No unreviewed compare marks on this image.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="65" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="157" />
         <source>Unreviewed Compare Marks</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="66" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="158" />
         <source>Keep markers</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="67" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="159" />
         <source>Accept results</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="68" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="160" />
         <source>Cancel</source>
         <translation type="unfinished">Cancel</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="69" />
-        <source>Open previous image with model false alarms (误报)</source>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="161" />
+        <source>Open previous image with model false alarms</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="72" />
-        <source>Open next image with model false alarms (误报)</source>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="162" />
+        <source>Open next image with model false alarms</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="73" />
-        <source>Open previous image with model misses (漏报)</source>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="163" />
+        <source>Open previous image with model misses</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="74" />
-        <source>Open next image with model misses (漏报)</source>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="164" />
+        <source>Open next image with model misses</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="75" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="165" />
+        <source>Suspect missed label</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="166" />
+        <source>Suspect false label</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="167" />
+        <source>False alarm</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="168" />
+        <source>Miss</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="169" />
         <source>Open previous image with suspect missed labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="78" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="172" />
         <source>Open next image with suspect missed labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="79" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="173" />
         <source>Open previous image with suspect false labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="80" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="174" />
         <source>Open next image with suspect false labels</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="81" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="175" />
         <source>Accepted model-eval results: %d false alarm(s) kept, %d miss flag(s) cleared.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="85" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="179" />
         <source>Accepted compare results: %d missed label(s) kept, %d false-label flag(s) cleared.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="89" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="183" />
         <source>Clear all suspect marks on this image?
 
-• Delete pred-side marks (漏标/误报): %d
-• Clear GT-side flags (误标/漏报): %d</source>
+• Delete pred-side marks (missed / false-alarm): %d
+• Clear GT-side flags (false-label / miss): %d</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="94" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="188" />
         <source>Cleared this image: removed %d pred-side mark(s), cleared %d GT-side flag(s).</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="98" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="192" />
         <source>No more images with false alarms in this dataset.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="99" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="193" />
         <source>Already on the first image with false alarms in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="100" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="194" />
         <source>Already on the last image with false alarms in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="101" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="195" />
         <source>No more images with suspect missed labels in this dataset.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="196" />
         <source>Already on the first image with suspect missed labels in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="105" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="199" />
         <source>Already on the last image with suspect missed labels in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="108" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="202" />
         <source>No more images with misses in this dataset.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="109" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="203" />
         <source>Already on the first image with misses in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="110" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="204" />
         <source>Already on the last image with misses in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="111" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="205" />
         <source>No more images with suspect false labels in this dataset.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="112" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="206" />
         <source>Already on the first image with suspect false labels in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="115" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="209" />
         <source>Already on the last image with suspect false labels in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="118" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="212" />
         <source>No more images with suspect missed/false labels in this dataset.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="121" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="215" />
         <source>Already on the last image with compare issues in this pass.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="122" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="216" />
         <source>This image still has unreviewed suspect missed/false labels.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="125" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="219" />
+        <source>Merged export mode: %1 prediction-side mark(s) need a manual dataset label (reject or change label). Accept GT-side marks only on this image?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="224" />
         <source>Choose an action before switching images:
 • Keep markers — save and switch to the next image now
 • Accept results — apply to this image and stay here; switch manually after you verify</source>

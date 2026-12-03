@@ -25,11 +25,22 @@ from PyQt6.QtWidgets import (
     QVBoxLayout,
 )
 
-from anylabeling.views.labeling.advanced.compare.i18n import project_browse_start
+from anylabeling.views.labeling.advanced.compare.i18n import (
+    project_browse_start,
+    tr_compare_dialog,
+)
 from anylabeling.views.labeling.logger import logger
 from anylabeling.views.labeling.advanced.compare.annotation_compare import (
     REVIEW_MODE_MODEL_EVAL,
     CompareSettings,
+)
+from anylabeling.views.labeling.advanced.compare.compare_dialog_utils import (
+    add_merged_mapping_row,
+    add_pred_edge_filter_rows,
+    format_batch_result_summary,
+    pred_edge_filter_edges_valid,
+    pred_filter_settings_from_ui,
+    prepare_compare_settings,
 )
 from anylabeling.views.labeling.advanced.compare.annotation_compare_io import (
     run_batch_compare,
@@ -73,24 +84,7 @@ class _ModelEvalBatchWorker(QtCore.QThread):
                 settings=self._settings,
                 progress_cb=lambda i, n, name: self.progress.emit(i, n, name),
             )
-            st = result.stats_total
-            summary = (
-                f"Processed {result.images_processed} image(s).\n"
-                f"Matched: {st.matched}, miss (漏报): {st.suspect_fp}, "
-                f"false alarm (误报): {st.suspect_fn}.\n"
-                f"Backup: {result.backup_dir}"
-            )
-            if getattr(result, "created_labels", 0):
-                summary += (
-                    f"\nCreated {result.created_labels} empty label file(s) "
-                    "for images without JSON."
-                )
-            val_metrics = getattr(result, "val_metrics", None)
-            if val_metrics is not None:
-                summary += "\n\n" + val_metrics.format_summary()
-            if result.errors:
-                summary += f"\n\n{len(result.errors)} warning(s)."
-            self.finished.emit(True, summary, result)
+            self.finished.emit(True, "", result)
         except Exception as e:
             logger.error("Model evaluation batch failed: %s", e)
             self.finished.emit(False, str(e), None)
@@ -102,6 +96,7 @@ class ModelEvalDialog(QDialog):
         self.parent_widget = parent_widget
         self._worker: Optional[_ModelEvalBatchWorker] = None
         self._progress: Optional[QtWidgets.QProgressDialog] = None
+        self._last_compare_settings: Optional[CompareSettings] = None
 
         self.setWindowTitle(self.tr("Model Evaluation"))
         self.setMinimumWidth(560)
@@ -116,8 +111,8 @@ class ModelEvalDialog(QDialog):
         intro = QLabel(
             self.tr(
                 "Evaluate model predictions against dataset JSON (ground truth). "
-                "Only labels that appear in both GT and classes.txt are compared. "
-                "Yellow = false alarm (误报); Red = miss (漏报)."
+                "Uses the same label scope rules as annotation compare (standard "
+                "or merged mapping). Yellow = false alarm; Red = miss."
             )
         )
         intro.setWordWrap(True)
@@ -142,6 +137,10 @@ class ModelEvalDialog(QDialog):
         cls_row.addWidget(cls_btn)
         form.addRow(self.tr("classes.txt:"), cls_row)
 
+        self._merged_cb, self._mapping_edit, _ = add_merged_mapping_row(
+            form, self, tr=self.tr
+        )
+
         self.mode_combo = QComboBox()
         self.mode_combo.addItem("ios (IoMin)", "ios")
         self.mode_combo.addItem("iou", "iou")
@@ -163,8 +162,18 @@ class ModelEvalDialog(QDialog):
         self.dedup_spin.setStyleSheet(get_spinbox_style())
         form.addRow(self.tr("IOS dedup threshold:"), self.dedup_spin)
 
+        (
+            self._pred_filter_cb,
+            self._pred_filter_margin,
+            self._pred_filter_aspect,
+            self._pred_filter_edge_left,
+            self._pred_filter_edge_right,
+            self._pred_filter_edge_top,
+            self._pred_filter_edge_bottom,
+        ) = add_pred_edge_filter_rows(form)
+
         check_row = QHBoxLayout()
-        self.check_miss_cb = QCheckBox(self.tr("Miss check (漏报)"))
+        self.check_miss_cb = QCheckBox(self.tr("Miss check"))
         self.check_miss_cb.setChecked(True)
         self.check_miss_cb.setToolTip(
             self.tr(
@@ -172,7 +181,7 @@ class ModelEvalDialog(QDialog):
                 "When unchecked, those boxes are not flagged."
             )
         )
-        self.check_false_cb = QCheckBox(self.tr("False-alarm check (误报)"))
+        self.check_false_cb = QCheckBox(self.tr("False-alarm check"))
         self.check_false_cb.setChecked(True)
         self.check_false_cb.setToolTip(
             self.tr(
@@ -237,14 +246,30 @@ class ModelEvalDialog(QDialog):
 
     def _settings(self) -> CompareSettings:
         mode = self.mode_combo.currentData() or "ios"
+        filt = pred_filter_settings_from_ui(
+            self._pred_filter_cb,
+            self._pred_filter_margin,
+            self._pred_filter_aspect,
+            self._pred_filter_edge_left,
+            self._pred_filter_edge_right,
+            self._pred_filter_edge_top,
+            self._pred_filter_edge_bottom,
+        )
+        filt_on, filt_margin, filt_aspect, e_l, e_r, e_t, e_b = filt
         return CompareSettings(
             match_mode=str(mode),
             match_thresh=float(self.match_spin.value()),
             dedup_ios_thresh=float(self.dedup_spin.value()),
-            # check_fp gates unmatched GT → 漏报; check_fn gates unmatched pred → 误报
             check_fp=bool(self.check_miss_cb.isChecked()),
             check_fn=bool(self.check_false_cb.isChecked()),
             review_mode=REVIEW_MODE_MODEL_EVAL,
+            pred_edge_filter_enabled=filt_on,
+            pred_edge_filter_margin=filt_margin,
+            pred_edge_filter_aspect=filt_aspect,
+            pred_edge_filter_left=e_l,
+            pred_edge_filter_right=e_r,
+            pred_edge_filter_top=e_t,
+            pred_edge_filter_bottom=e_b,
         )
 
     def _run_eval(self) -> None:
@@ -261,8 +286,8 @@ class ModelEvalDialog(QDialog):
                 self,
                 self.tr("Model Evaluation"),
                 self.tr(
-                    "Please enable at least one of: miss check (漏报) "
-                    "or false-alarm check (误报)."
+                    "Please enable at least one of: miss check "
+                    "or false-alarm check."
                 ),
             )
             return
@@ -283,6 +308,31 @@ class ModelEvalDialog(QDialog):
                 self.tr("Please select a valid classes.txt file."),
             )
             return
+
+        settings = self._settings()
+        if not pred_edge_filter_edges_valid(settings):
+            QMessageBox.warning(
+                self,
+                self.tr("Model Evaluation"),
+                tr_compare_dialog(
+                    "Select at least one image edge for prediction filter."
+                ),
+            )
+            return
+
+        settings, ok_prep = prepare_compare_settings(
+            self,
+            base=settings,
+            merged_cb=self._merged_cb,
+            mapping_edit=self._mapping_edit,
+            classes_path=classes_path,
+            image_paths=image_list,
+            output_dir=getattr(parent, "output_dir", None),
+            tr=self.tr,
+        )
+        if not ok_prep or settings is None:
+            return
+        self._last_compare_settings = settings
 
         reply = QMessageBox.question(
             parent,
@@ -319,7 +369,7 @@ class ModelEvalDialog(QDialog):
             output_dir=getattr(parent, "output_dir", None),
             pred_dir=pred_dir,
             classes_path=classes_path,
-            settings=self._settings(),
+            settings=settings,
         )
         self._worker.progress.connect(self._on_progress)
         self._worker.finished.connect(self._on_finished)
@@ -374,6 +424,13 @@ class ModelEvalDialog(QDialog):
 
         parent._annotation_compare_active = True
         parent._review_marks_mode = REVIEW_MODE_MODEL_EVAL
+        st = self._last_compare_settings
+        parent._compare_merged_mode = bool(
+            getattr(st, "merged_mode", False) if st else False
+        )
+        parent._compare_label_to_export = dict(
+            getattr(st, "label_to_export", None) or {}
+        )
         if hasattr(parent, "_sync_compare_issue_nav_enabled"):
             parent._sync_compare_issue_nav_enabled()
         parent._annotation_compare_classes = []
@@ -395,6 +452,8 @@ class ModelEvalDialog(QDialog):
             except Exception:
                 pass
 
+        if result is not None:
+            msg = format_batch_result_summary(result, model_eval=True)
         if result is not None and getattr(result, "errors", None):
             detail = "\n".join(result.errors[:8])
             QMessageBox.warning(

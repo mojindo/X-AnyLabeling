@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing import List, Optional
+from typing import Dict, List, Optional
 
 from PyQt6 import QtWidgets
 from PyQt6.QtCore import Qt
@@ -29,6 +29,7 @@ from anylabeling.views.labeling.advanced.compare.annotation_compare import (
     STATUS_MODEL_MISS,
     STATUS_SUSPECT_FN,
     STATUS_SUSPECT_FP,
+    is_valid_merged_fn_relabel,
 )
 from anylabeling.views.labeling.utils.style import get_dialog_style
 
@@ -55,12 +56,16 @@ class AnnotationCompareReviewDialog(QDialog):
         label: str,
         class_names: Optional[List[str]] = None,
         default_action: Optional[str] = None,
+        merged_mode: bool = False,
+        label_to_export: Optional[Dict[str, str]] = None,
     ):
         super().__init__(parent)
         self._status = status
         self._label = label
         self._class_names = list(class_names or [])
         self._default_action = default_action
+        self._merged_mode = bool(merged_mode)
+        self._label_to_export = dict(label_to_export or {})
         self._action: Optional[str] = None
         self._new_label: Optional[str] = None
 
@@ -81,9 +86,9 @@ class AnnotationCompareReviewDialog(QDialog):
 
         if self._status in PENDING_PRED_STATUSES:
             if self._status == STATUS_MODEL_FALSE:
-                title = self.tr("False alarm (误报)")
+                title = self.tr("False alarm")
             else:
-                title = self.tr("Suspect missed label (疑是漏标)")
+                title = self.tr("Suspect missed label")
             layout.addWidget(QLabel(f"<b>{title}</b> — {self._label}"))
             self._group = QButtonGroup(self)
             opts = [
@@ -91,11 +96,16 @@ class AnnotationCompareReviewDialog(QDialog):
                 (self.tr("Accept with a different label"), FN_ACCEPT_NEW_LABEL),
                 (self.tr("Reject (delete this box)"), FN_REJECT),
             ]
+            if self._merged_mode:
+                opts = [
+                    (self.tr("Accept with a different label"), FN_ACCEPT_NEW_LABEL),
+                    (self.tr("Reject (delete this box)"), FN_REJECT),
+                ]
         else:
             if self._status == STATUS_MODEL_MISS:
-                title = self.tr("Miss (漏报)")
+                title = self.tr("Miss")
             else:
-                title = self.tr("Suspect false label (疑是误标)")
+                title = self.tr("Suspect false label")
             layout.addWidget(QLabel(f"<b>{title}</b> — {self._label}"))
             self._group = QButtonGroup(self)
             opts = [
@@ -115,12 +125,31 @@ class AnnotationCompareReviewDialog(QDialog):
             self._group.addButton(rb, i)
             layout.addWidget(rb)
 
+        if self._merged_mode and self._status in PENDING_PRED_STATUSES:
+            tip = QLabel(
+                self.tr(
+                    "Choose a fine-grained label under this export class, "
+                    "or type a new label."
+                )
+            )
+            tip.setWordWrap(True)
+            layout.addWidget(tip)
+        layout.addWidget(QLabel(self.tr("New label (when changing label):")))
         self._label_combo: Optional[QComboBox] = QComboBox()
         self._label_combo.setEditable(True)
         if self._class_names:
             self._label_combo.addItems(self._class_names)
-        self._label_combo.setCurrentText(self._label)
-        layout.addWidget(QLabel(self.tr("New label (when changing label):")))
+        if self._merged_mode and self._status in PENDING_PRED_STATUSES:
+            self._label_combo.setPlaceholderText(
+                self.tr(
+                    "Export class “%1” — pick a fine label or type a new one"
+                ).replace("%1", self._label)
+            )
+            self._label_combo.setCurrentText(
+                self._class_names[0] if self._class_names else ""
+            )
+        else:
+            self._label_combo.setCurrentText(self._label)
         layout.addWidget(self._label_combo)
 
         default_action = self._default_action
@@ -132,7 +161,19 @@ class AnnotationCompareReviewDialog(QDialog):
                     default_set = True
                     break
         if not default_set and self._group.buttons():
-            self._group.buttons()[0].setChecked(True)
+            pick = 0
+            if self._merged_mode and self._status in PENDING_PRED_STATUSES:
+                pick = 0
+            elif (
+                default_action == FN_ACCEPT_LABEL
+                and self._merged_mode
+                and self._status in PENDING_PRED_STATUSES
+            ):
+                pick = 0
+            if pick < len(self._group.buttons()):
+                self._group.buttons()[pick].setChecked(True)
+            else:
+                self._group.buttons()[0].setChecked(True)
 
         buttons = QDialogButtonBox(
             QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel
@@ -153,6 +194,24 @@ class AnnotationCompareReviewDialog(QDialog):
                     self,
                     self.tr("Annotation Compare"),
                     self.tr("Please enter a label name."),
+                )
+                return
+            if (
+                self._merged_mode
+                and self._status in PENDING_PRED_STATUSES
+                and self._action == FN_ACCEPT_NEW_LABEL
+                and not is_valid_merged_fn_relabel(
+                    self._label, self._new_label, self._label_to_export
+                )
+            ):
+                QtWidgets.QMessageBox.warning(
+                    self,
+                    self.tr("Annotation Compare"),
+                    self.tr(
+                        "Cannot accept the export class name “%1” as the final "
+                        "label. Choose a mapped fine-grained label or type "
+                        "another dataset label."
+                    ).replace("%1", self._label),
                 )
                 return
         self.accept()

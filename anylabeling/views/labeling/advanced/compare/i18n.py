@@ -8,6 +8,98 @@ from typing import Any, Optional
 from PyQt6.QtCore import QCoreApplication, QObject
 
 _COMPARE_CTX = "_CompareWidgetMethods"
+_PREFLIGHT_CTX = "ComparePreflight"
+_BATCH_SUMMARY_CTX = "CompareBatchSummary"
+_DIALOG_SHARED_CTX = "CompareDialogShared"
+
+
+def tr_preflight(source: str) -> str:
+    return QCoreApplication.translate(_PREFLIGHT_CTX, source)
+
+
+def tr_batch_summary(source: str) -> str:
+    return QCoreApplication.translate(_BATCH_SUMMARY_CTX, source)
+
+
+def tr_compare_dialog(source: str) -> str:
+    return QCoreApplication.translate(_DIALOG_SHARED_CTX, source)
+
+
+class CompareDialogShared(QObject):
+    """Shared compare / model-eval dialog strings (harvest)."""
+
+    def _pylupdate_catalog(self) -> None:
+        self.tr("Prediction filter:")
+        self.tr("Enable prediction edge filter (missed labels / false alarms only)")
+        self.tr(
+            "When enabled, edge-touching elongated predictions still match "
+            "ground truth (false-label / miss checks unchanged). They will not "
+            "be added as missed-label or false-alarm marks when unmatched."
+        )
+        self.tr("Edge margin (px):")
+        self.tr("Aspect ratio >")
+        self.tr("Edges:")
+        self.tr("Left")
+        self.tr("Right")
+        self.tr("Top")
+        self.tr("Bottom")
+        self.tr("Select at least one image edge for prediction filter.")
+
+
+class CompareBatchSummary(QObject):
+    """Harvest strings for batch result / val-metrics summaries."""
+
+    def _pylupdate_catalog(self) -> None:
+        self.tr(
+            "Processed %d image(s).\n"
+            "Matched: %d, suspect missed labels: %d, suspect false labels: %d.\n"
+            "Backup: %s"
+        )
+        self.tr(
+            "Processed %d image(s).\n"
+            "Matched: %d, misses: %d, false alarms: %d.\n"
+            "Backup: %s"
+        )
+        self.tr("Created %d empty label file(s) for images without JSON.")
+        self.tr("%d warning(s).")
+        self.tr(
+            "YOLO-val metrics (overlap=%s):\n"
+            "  Precision: %s\n"
+            "  Recall: %s\n"
+            "  mAP50: %s\n"
+            "  mAP50-95: %s\n"
+            "  (%d images, %d GT, %d pred, %d class(es))"
+        )
+
+
+class ComparePreflight(QObject):
+    """Translation catalog for compare preflight (harvest only)."""
+
+    def _pylupdate_catalog(self) -> None:
+        self.tr("classes.txt is empty.")
+        self.tr("Mapping file has no mappings section.")
+        self.tr("Merged export mode requires a valid label mapping.")
+        self.tr(
+            "classes in the mapping file differ from the selected classes.txt."
+        )
+        self.tr("%1 mapping(s) point to export classes not in classes.txt.")
+        self.tr("No mappings apply to the selected classes.txt.")
+        self.tr(
+            "classes.txt has names not used as export classes in the mapping: %1"
+        )
+        self.tr(
+            "Mapping defines export classes missing from classes.txt: %1"
+        )
+        self.tr("GT labels not listed in the mapping will be skipped: %1")
+        self.tr(
+            "No GT label names appear in classes.txt (fine-grained GT with "
+            "merged classes.txt?). Enable merged export mode or fix classes.txt."
+        )
+        self.tr("GT labels outside classes.txt will not participate: %1")
+        self.tr(
+            "classes.txt includes classes with no GT boxes in this project; "
+            "predictions for them will still be checked for misses."
+        )
 
 
 class _CompareWidgetMethods(QObject):
@@ -66,12 +158,14 @@ class _CompareWidgetMethods(QObject):
         self.tr("Keep markers")
         self.tr("Accept results")
         self.tr("Cancel")
-        self.tr(
-            "Open previous image with model false alarms (误报)"
-        )
-        self.tr("Open next image with model false alarms (误报)")
-        self.tr("Open previous image with model misses (漏报)")
-        self.tr("Open next image with model misses (漏报)")
+        self.tr("Open previous image with model false alarms")
+        self.tr("Open next image with model false alarms")
+        self.tr("Open previous image with model misses")
+        self.tr("Open next image with model misses")
+        self.tr("Suspect missed label")
+        self.tr("Suspect false label")
+        self.tr("False alarm")
+        self.tr("Miss")
         self.tr(
             "Open previous image with suspect missed labels"
         )
@@ -88,8 +182,8 @@ class _CompareWidgetMethods(QObject):
         )
         self.tr(
             "Clear all suspect marks on this image?\n\n"
-            "• Delete pred-side marks (漏标/误报): %d\n"
-            "• Clear GT-side flags (误标/漏报): %d"
+            "• Delete pred-side marks (missed / false-alarm): %d\n"
+            "• Clear GT-side flags (false-label / miss): %d"
         )
         self.tr(
             "Cleared this image: removed %d pred-side mark(s), "
@@ -123,7 +217,11 @@ class _CompareWidgetMethods(QObject):
             "This image still has unreviewed suspect missed/false labels."
         )
         self.tr(
-            "Choose an action before switching images:\n"
+            "Merged export mode: %1 prediction-side mark(s) need a manual "
+            "dataset label (reject or change label). "
+            "Accept GT-side marks only on this image?"
+        )
+        self.tr("Choose an action before switching images:\n"
             "• Keep markers — save and switch to the next image now\n"
             "• Accept results — apply to this image and stay here; "
             "switch manually after you verify"

@@ -19,12 +19,26 @@ from PyQt6.QtWidgets import (
     QLineEdit,
     QMessageBox,
     QPushButton,
+    QSpinBox,
     QVBoxLayout,
+    QWidget,
 )
 
-from anylabeling.views.labeling.advanced.compare.i18n import project_browse_start
+from anylabeling.views.labeling.advanced.compare.i18n import (
+    project_browse_start,
+    tr_compare_dialog,
+)
 from anylabeling.views.labeling.logger import logger
 from anylabeling.views.labeling.advanced.compare.annotation_compare import CompareSettings
+from anylabeling.views.labeling.advanced.compare.compare_dialog_utils import (
+    add_merged_mapping_row,
+    add_pred_edge_filter_rows,
+    format_batch_result_summary,
+    pred_edge_filter_edges_valid,
+    pred_filter_settings_from_ui,
+    prepare_compare_settings,
+    slice_image_paths_by_index_range,
+)
 from anylabeling.views.labeling.advanced.compare.annotation_compare_io import (
     ClearCompareResult,
     run_batch_clear_compare_results,
@@ -96,24 +110,7 @@ class _CompareBatchWorker(QtCore.QThread):
                 settings=self._settings,
                 progress_cb=lambda i, n, name: self.progress.emit(i, n, name),
             )
-            st = result.stats_total
-            summary = (
-                f"Processed {result.images_processed} image(s).\n"
-                f"Matched: {st.matched}, suspect missed (漏标): {st.suspect_fn}, "
-                f"suspect false label (误标): {st.suspect_fp}.\n"
-                f"Backup: {result.backup_dir}"
-            )
-            if getattr(result, "created_labels", 0):
-                summary += (
-                    f"\nCreated {result.created_labels} empty label file(s) "
-                    "for images without JSON."
-                )
-            val_metrics = getattr(result, "val_metrics", None)
-            if val_metrics is not None:
-                summary += "\n\n" + val_metrics.format_summary()
-            if result.errors:
-                summary += f"\n\n{len(result.errors)} warning(s)."
-            self.finished.emit(True, summary, result)
+            self.finished.emit(True, "", result)
         except Exception as e:
             logger.error("Annotation compare batch failed: %s", e)
             self.finished.emit(False, str(e), None)
@@ -126,6 +123,7 @@ class AnnotationCompareDialog(QDialog):
         self._worker: Optional[_CompareBatchWorker] = None
         self._clear_worker: Optional[_ClearCompareWorker] = None
         self._progress: Optional[QtWidgets.QProgressDialog] = None
+        self._last_compare_settings: Optional[CompareSettings] = None
 
         self.setWindowTitle(self.tr("Annotation Compare"))
         self.setMinimumWidth(560)
@@ -140,15 +138,65 @@ class AnnotationCompareDialog(QDialog):
         intro = QLabel(
             self.tr(
                 "Compare current dataset JSON (ground truth) with uploaded YOLO "
-                "predictions. Only labels that appear in both GT and classes.txt "
-                "are compared. Yellow = suspect missed label; Red = suspect false label."
+                "predictions. Standard mode uses classes.txt for prediction scope; "
+                "GT labels outside that list are skipped. Merged mode uses a "
+                "mapping YAML from merged YOLO export. Yellow = suspect missed label; "
+                "Red = suspect false label."
             )
         )
         intro.setWordWrap(True)
         root.addWidget(intro)
 
+        img_total = len(getattr(self.parent_widget, "image_list", []) or [])
+        img_cap = max(1, img_total)
+
         form = QFormLayout()
         form.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
+
+        range_row = QHBoxLayout()
+        range_row.addWidget(QLabel(self.tr("From:")))
+        self._range_from_spin = QSpinBox()
+        self._range_from_spin.setRange(1, img_cap)
+        self._range_from_spin.setValue(1)
+        self._range_from_spin.setToolTip(
+            self.tr(
+                "First image index in the open dataset (1 = first), inclusive."
+            )
+        )
+        range_row.addWidget(self._range_from_spin)
+        range_row.addWidget(QLabel(self.tr("To:")))
+        self._range_to_spin = QSpinBox()
+        self._range_to_spin.setRange(1, img_cap)
+        self._range_to_spin.setValue(img_cap if img_total else 1)
+        self._range_to_spin.setToolTip(
+            self.tr(
+                "Last image index in the open dataset, inclusive."
+            )
+        )
+        range_row.addWidget(self._range_to_spin)
+        self._range_total_label = QLabel(self.tr("Dataset total: %d") % img_total)
+        range_row.addWidget(self._range_total_label)
+        range_row.addStretch(1)
+        range_form = QWidget()
+        range_form.setLayout(range_row)
+        range_hint = QLabel(
+            self.tr(
+                "Only images within this index range are compared; "
+                "images outside the range are skipped."
+            )
+        )
+        range_hint.setWordWrap(True)
+        range_hint.setStyleSheet("color: #666; font-size: 11px;")
+        range_box = QVBoxLayout()
+        range_box.setSpacing(4)
+        range_box.addWidget(range_form)
+        range_box.addWidget(range_hint)
+        range_wrap = QWidget()
+        range_wrap.setLayout(range_box)
+        form.addRow(self.tr("Image range:"), range_wrap)
+
+        self._range_from_spin.valueChanged.connect(self._sync_image_range_spins)
+        self._range_to_spin.valueChanged.connect(self._sync_image_range_spins)
 
         self.pred_dir_edit = QLineEdit()
         pred_row = QHBoxLayout()
@@ -165,6 +213,10 @@ class AnnotationCompareDialog(QDialog):
         cls_btn.clicked.connect(self._browse_classes)
         cls_row.addWidget(cls_btn)
         form.addRow(self.tr("classes.txt:"), cls_row)
+
+        self._merged_cb, self._mapping_edit, _ = add_merged_mapping_row(
+            form, self, tr=self.tr
+        )
 
         self.mode_combo = QComboBox()
         self.mode_combo.addItem("ios (IoMin)", "ios")
@@ -187,8 +239,18 @@ class AnnotationCompareDialog(QDialog):
         self.dedup_spin.setStyleSheet(get_spinbox_style())
         form.addRow(self.tr("IOS dedup threshold:"), self.dedup_spin)
 
+        (
+            self._pred_filter_cb,
+            self._pred_filter_margin,
+            self._pred_filter_aspect,
+            self._pred_filter_edge_left,
+            self._pred_filter_edge_right,
+            self._pred_filter_edge_top,
+            self._pred_filter_edge_bottom,
+        ) = add_pred_edge_filter_rows(form)
+
         check_row = QHBoxLayout()
-        self.check_fp_cb = QCheckBox(self.tr("False-label check (误标)"))
+        self.check_fp_cb = QCheckBox(self.tr("False-label check"))
         self.check_fp_cb.setChecked(True)
         self.check_fp_cb.setToolTip(
             self.tr(
@@ -196,7 +258,7 @@ class AnnotationCompareDialog(QDialog):
                 "When unchecked, those boxes are not flagged in the label file."
             )
         )
-        self.check_fn_cb = QCheckBox(self.tr("Missed-label check (漏标)"))
+        self.check_fn_cb = QCheckBox(self.tr("Missed-label check"))
         self.check_fn_cb.setChecked(True)
         self.check_fn_cb.setToolTip(
             self.tr(
@@ -237,6 +299,40 @@ class AnnotationCompareDialog(QDialog):
         btns.addWidget(run_btn)
         root.addLayout(btns)
 
+    def _sync_image_range_spins(self) -> None:
+        lo = int(self._range_from_spin.value())
+        hi = int(self._range_to_spin.value())
+        self._range_to_spin.setMinimum(lo)
+        self._range_from_spin.setMaximum(hi)
+
+    def _dataset_image_paths(self) -> List[str]:
+        return list(getattr(self.parent_widget, "image_list", []) or [])
+
+    def _compare_image_paths(self) -> Optional[List[str]]:
+        image_list = self._dataset_image_paths()
+        if not image_list:
+            return None
+        from_one = int(self._range_from_spin.value())
+        to_one = int(self._range_to_spin.value())
+        if from_one > to_one:
+            QMessageBox.warning(
+                self,
+                self.tr("Annotation Compare"),
+                self.tr(
+                    "Invalid image range: start index must not be greater than end."
+                ),
+            )
+            return None
+        sliced = slice_image_paths_by_index_range(image_list, from_one, to_one)
+        if not sliced:
+            QMessageBox.information(
+                self,
+                self.tr("Annotation Compare"),
+                self.tr("No images in the selected range."),
+            )
+            return None
+        return sliced
+
     def _browse_pred_dir(self) -> None:
         start = project_browse_start(
             self.parent_widget, self.pred_dir_edit.text().strip()
@@ -266,21 +362,41 @@ class AnnotationCompareDialog(QDialog):
 
     def _settings(self) -> CompareSettings:
         mode = self.mode_combo.currentData() or "ios"
+        filt = pred_filter_settings_from_ui(
+            self._pred_filter_cb,
+            self._pred_filter_margin,
+            self._pred_filter_aspect,
+            self._pred_filter_edge_left,
+            self._pred_filter_edge_right,
+            self._pred_filter_edge_top,
+            self._pred_filter_edge_bottom,
+        )
+        filt_on, filt_margin, filt_aspect, e_l, e_r, e_t, e_b = filt
         return CompareSettings(
             match_mode=str(mode),
             match_thresh=float(self.match_spin.value()),
             dedup_ios_thresh=float(self.dedup_spin.value()),
             check_fp=bool(self.check_fp_cb.isChecked()),
             check_fn=bool(self.check_fn_cb.isChecked()),
+            pred_edge_filter_enabled=filt_on,
+            pred_edge_filter_margin=filt_margin,
+            pred_edge_filter_aspect=filt_aspect,
+            pred_edge_filter_left=e_l,
+            pred_edge_filter_right=e_r,
+            pred_edge_filter_top=e_t,
+            pred_edge_filter_bottom=e_b,
         )
 
     def _run_compare(self) -> None:
         parent = self.parent_widget
-        image_list = list(getattr(parent, "image_list", []) or [])
-        if not image_list:
+        if not self._dataset_image_paths():
             QMessageBox.information(
                 self, self.tr("Annotation Compare"), self.tr("No images loaded.")
             )
+            return
+
+        image_list = self._compare_image_paths()
+        if image_list is None:
             return
 
         if not self.check_fp_cb.isChecked() and not self.check_fn_cb.isChecked():
@@ -288,8 +404,8 @@ class AnnotationCompareDialog(QDialog):
                 self,
                 self.tr("Annotation Compare"),
                 self.tr(
-                    "Please enable at least one of: false-label check (误标) "
-                    "or missed-label check (漏标)."
+                    "Please enable at least one of: false-label check "
+                    "or missed-label check."
                 ),
             )
             return
@@ -310,6 +426,31 @@ class AnnotationCompareDialog(QDialog):
                 self.tr("Please select a valid classes.txt file."),
             )
             return
+
+        settings = self._settings()
+        if not pred_edge_filter_edges_valid(settings):
+            QMessageBox.warning(
+                self,
+                self.tr("Annotation Compare"),
+                tr_compare_dialog(
+                    "Select at least one image edge for prediction filter."
+                ),
+            )
+            return
+
+        settings, ok_prep = prepare_compare_settings(
+            self,
+            base=settings,
+            merged_cb=self._merged_cb,
+            mapping_edit=self._mapping_edit,
+            classes_path=classes_path,
+            image_paths=image_list,
+            output_dir=getattr(parent, "output_dir", None),
+            tr=self.tr,
+        )
+        if not ok_prep or settings is None:
+            return
+        self._last_compare_settings = settings
 
         reply = QMessageBox.question(
             parent,
@@ -345,7 +486,7 @@ class AnnotationCompareDialog(QDialog):
             output_dir=getattr(parent, "output_dir", None),
             pred_dir=pred_dir,
             classes_path=classes_path,
-            settings=self._settings(),
+            settings=settings,
         )
         self._worker.progress.connect(self._on_progress)
         self._worker.finished.connect(self._on_finished)
@@ -463,8 +604,8 @@ class AnnotationCompareDialog(QDialog):
         if isinstance(result, ClearCompareResult):
             msg = self.tr(
                 "Cleared compare / model-eval results on %d file(s).\n"
-                "Removed pred-side marks (漏标/误报): %d\n"
-                "Cleared GT-side flags (误标/漏报): %d\n"
+                "Removed pred-side marks (missed / false-alarm): %d\n"
+                "Cleared GT-side flags (false-label / miss): %d\n"
                 "Backup: %s"
             ) % (
                 result.files_updated,
@@ -515,6 +656,13 @@ class AnnotationCompareDialog(QDialog):
 
         parent._annotation_compare_active = True
         parent._review_marks_mode = REVIEW_MODE_ANNOTATION
+        st = self._last_compare_settings
+        parent._compare_merged_mode = bool(
+            getattr(st, "merged_mode", False) if st else False
+        )
+        parent._compare_label_to_export = dict(
+            getattr(st, "label_to_export", None) or {}
+        )
         if hasattr(parent, "_sync_compare_issue_nav_enabled"):
             parent._sync_compare_issue_nav_enabled()
         parent._annotation_compare_classes = []
@@ -532,6 +680,8 @@ class AnnotationCompareDialog(QDialog):
             except Exception:
                 pass
 
+        if result is not None:
+            msg = format_batch_result_summary(result, model_eval=False)
         if result is not None and getattr(result, "errors", None):
             detail = "\n".join(result.errors[:8])
             QMessageBox.warning(
@@ -649,8 +799,8 @@ def run_clear_compare_results_ui(parent) -> None:
         )
         msg = parent.tr(
             "Cleared compare / model-eval results on %d file(s).\n"
-            "Removed pred-side marks (漏标/误报): %d\n"
-            "Cleared GT-side flags (误标/漏报): %d\n"
+            "Removed pred-side marks (missed / false-alarm): %d\n"
+            "Cleared GT-side flags (false-label / miss): %d\n"
             "Backup: %s"
         ) % (
             result.files_updated,

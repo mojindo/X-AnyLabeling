@@ -194,6 +194,7 @@ def _advanced_paint_overlays(self, painter: QtGui.QPainter) -> None:
         if self._annotation_compare_review_active():
             from anylabeling.views.labeling.advanced.compare.annotation_compare import (
                 PENDING_REVIEW_STATUSES,
+                compare_review_rgb,
                 compare_status_display_text,
                 get_compare_status,
             )
@@ -214,8 +215,12 @@ def _advanced_paint_overlays(self, painter: QtGui.QPainter) -> None:
                 rect = self._compare_status_label_rect(shape, font, fm)
                 if rect is None:
                     continue
+                rgb = compare_review_rgb(status)
+                if rgb is None:
+                    continue
+                r, g, b = rgb
                 painter.fillRect(rect, QtGui.QColor(0, 0, 0, 160))
-                painter.setPen(QtGui.QColor(255, 255, 0))
+                painter.setPen(QtGui.QColor(r, g, b))
                 painter.drawText(
                     rect.adjusted(8, 0, 0, 0),
                     QtCore.Qt.AlignmentFlag.AlignVCenter

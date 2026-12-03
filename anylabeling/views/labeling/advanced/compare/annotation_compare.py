@@ -22,7 +22,8 @@ STATUS_MODEL_MISS = "model_miss"  # gt only — 漏报
 REVIEW_MODE_ANNOTATION = "annotation"
 REVIEW_MODE_MODEL_EVAL = "model_eval"
 
-# Review highlight colors (RGB): pred-side=yellow, gt-side=red
+# Review highlight (RGB): pred-side yellow box + status chip text;
+# gt-side red box + status chip text (annotation + model-eval).
 COLOR_SUSPECT_FN = (255, 220, 0)
 COLOR_SUSPECT_FP = (255, 51, 51)
 COLOR_MODEL_FALSE = COLOR_SUSPECT_FN
@@ -63,6 +64,17 @@ class CompareSettings:
     check_fp: bool = True  # unmatched GT → 误标 / 漏报
     check_fn: bool = True  # unmatched pred → 漏标 / 误报
     review_mode: str = REVIEW_MODE_ANNOTATION
+    merged_mode: bool = False
+    # dataset label -> export class (merged export); empty in standard mode
+    label_to_export: Dict[str, str] = field(default_factory=dict)
+    # Skip pred-side review marks only; filtered preds still join GT matching.
+    pred_edge_filter_enabled: bool = False
+    pred_edge_filter_margin: float = 5.0  # pixels to image border
+    pred_edge_filter_aspect: float = 3.0  # max(w/h, h/w) must exceed this
+    pred_edge_filter_left: bool = True
+    pred_edge_filter_right: bool = True
+    pred_edge_filter_top: bool = False
+    pred_edge_filter_bottom: bool = False
 
 
 @dataclass
@@ -88,16 +100,93 @@ class DetValMetrics:
     num_classes: int = 0
 
     def format_summary(self) -> str:
+        """English fallback; dialogs should use format_val_metrics_summary()."""
         mode = (self.match_mode or "iou").upper()
         return (
             f"YOLO-val metrics (overlap={mode}):\n"
-            f"  Precision (准确率): {self.precision:.4f}\n"
-            f"  Recall (召回率):    {self.recall:.4f}\n"
-            f"  mAP50:             {self.map50:.4f}\n"
-            f"  mAP50-95:          {self.map50_95:.4f}\n"
+            f"  Precision: {self.precision:.4f}\n"
+            f"  Recall:    {self.recall:.4f}\n"
+            f"  mAP50:     {self.map50:.4f}\n"
+            f"  mAP50-95:  {self.map50_95:.4f}\n"
             f"  ({self.num_images} images, {self.num_gt} GT, "
             f"{self.num_pred} pred, {self.num_classes} class(es))"
         )
+
+
+def pred_shape_touches_image_edge(
+    shape: Dict[str, Any],
+    img_w: int,
+    img_h: int,
+    margin: float,
+    *,
+    use_left: bool = True,
+    use_right: bool = True,
+    use_top: bool = True,
+    use_bottom: bool = True,
+) -> bool:
+    box = bbox_from_shape(shape)
+    if box is None or img_w <= 0 or img_h <= 0:
+        return False
+    if not (use_left or use_right or use_top or use_bottom):
+        return False
+    x0, y0, x1, y1 = box
+    m = max(0.0, float(margin))
+    if use_left and x0 <= m:
+        return True
+    if use_right and x1 >= img_w - m:
+        return True
+    if use_top and y0 <= m:
+        return True
+    if use_bottom and y1 >= img_h - m:
+        return True
+    return False
+
+
+def pred_shape_aspect_exceeds(shape: Dict[str, Any], aspect_min: float) -> bool:
+    box = bbox_from_shape(shape)
+    if box is None:
+        return False
+    x0, y0, x1, y1 = box
+    w = max(float(x1 - x0), 1e-9)
+    h = max(float(y1 - y0), 1e-9)
+    return max(w / h, h / w) > float(aspect_min)
+
+
+def is_pred_edge_aspect_filtered(
+    shape: Dict[str, Any],
+    img_w: int,
+    img_h: int,
+    settings: CompareSettings,
+) -> bool:
+    if not settings.pred_edge_filter_enabled:
+        return False
+    if not pred_shape_touches_image_edge(
+        shape,
+        img_w,
+        img_h,
+        settings.pred_edge_filter_margin,
+        use_left=settings.pred_edge_filter_left,
+        use_right=settings.pred_edge_filter_right,
+        use_top=settings.pred_edge_filter_top,
+        use_bottom=settings.pred_edge_filter_bottom,
+    ):
+        return False
+    return pred_shape_aspect_exceeds(shape, settings.pred_edge_filter_aspect)
+
+
+def filter_pred_shapes_edge_aspect(
+    pred_shapes: List[Dict[str, Any]],
+    img_w: int,
+    img_h: int,
+    settings: CompareSettings,
+) -> List[Dict[str, Any]]:
+    if not settings.pred_edge_filter_enabled:
+        return pred_shapes
+    return [
+        s
+        for s in pred_shapes
+        if not is_pred_edge_aspect_filtered(s, img_w, img_h, settings)
+    ]
 
 
 def load_classes_file(path: str) -> List[str]:
@@ -243,13 +332,79 @@ def _labels_aligned(
     pred_shapes: List[Dict[str, Any]],
     gi: int,
     pi: int,
-    same_class_only: bool,
+    settings: CompareSettings,
 ) -> bool:
-    if not same_class_only:
+    if not settings.same_class_only:
         return True
-    return str(gt_shapes[gi].get("label", "")) == str(
-        pred_shapes[pi].get("label", "")
-    )
+    gt_label = str(gt_shapes[gi].get("label", "")).strip()
+    pred_label = str(pred_shapes[pi].get("label", "")).strip()
+    if settings.merged_mode:
+        export = (settings.label_to_export or {}).get(gt_label, "")
+        return bool(export) and export == pred_label
+    return gt_label == pred_label
+
+
+def _class_set_from_classes(classes: Optional[Sequence[str]]) -> set:
+    return {str(c).strip() for c in (classes or ()) if str(c).strip()}
+
+
+def _gt_in_compare_scope(label: str, settings: CompareSettings, class_set: set) -> bool:
+    label = (label or "").strip()
+    if not label:
+        return False
+    if settings.merged_mode:
+        return label in (settings.label_to_export or {})
+    return label in class_set
+
+
+def merged_export_fine_label_choices(
+    export_class: str,
+    label_to_export: Optional[Dict[str, str]],
+) -> List[str]:
+    """Dataset labels under *export_class* for merged-mode FN relabel (editable combo).
+
+    The export class name itself is listed only when it appears as a mapped
+    dataset label for that same export class (same-name fine class).
+    """
+    ex = (export_class or "").strip()
+    mapping = dict(label_to_export or {})
+    if not ex or not mapping:
+        return []
+    fine = {
+        str(ds).strip()
+        for ds, val in mapping.items()
+        if str(val).strip() == ex and str(ds).strip()
+    }
+    if ex in mapping and str(mapping[ex]).strip() == ex:
+        fine.add(ex)
+    return sorted(fine, key=str.casefold)
+
+
+def is_valid_merged_fn_relabel(
+    export_class: str,
+    new_label: str,
+    label_to_export: Optional[Dict[str, str]],
+) -> bool:
+    """Reject accepting the bare export class name unless it is an allowed fine label."""
+    name = (new_label or "").strip()
+    ex = (export_class or "").strip()
+    if not name:
+        return False
+    allowed = set(merged_export_fine_label_choices(ex, label_to_export))
+    if name == ex and name not in allowed:
+        return False
+    return True
+
+
+def _metric_bucket_label(
+    label: str, settings: CompareSettings, class_set: set
+) -> str:
+    label = (label or "").strip()
+    if not label:
+        return ""
+    if settings.merged_mode:
+        return (settings.label_to_export or {}).get(label, "")
+    return label if label in class_set else ""
 
 
 def labels_in_shapes(shapes: Sequence[Dict[str, Any]]) -> set:
@@ -348,6 +503,8 @@ def compute_det_val_metrics(
     *,
     match_mode: str = "iou",
     common_labels: Optional[set] = None,
+    settings: Optional[CompareSettings] = None,
+    classes: Optional[Sequence[str]] = None,
 ) -> DetValMetrics:
     """Compute Precision / Recall / mAP50 / mAP50-95 like YOLO val.
 
@@ -361,6 +518,9 @@ def compute_det_val_metrics(
     if not image_records:
         return metrics
 
+    settings = settings or CompareSettings()
+    class_set = _class_set_from_classes(classes)
+
     # label -> img_id -> gt boxes
     gts: Dict[str, Dict[int, List[BBox]]] = {}
     # label -> list of (img_id, box, score)
@@ -371,7 +531,18 @@ def compute_det_val_metrics(
         gt_work = [
             s for s in gt_shapes if get_compare_status(s) != STATUS_SUSPECT_FN
         ]
-        if common_labels is not None:
+        if settings.merged_mode or class_set:
+            gt_cmp = [
+                s
+                for s in gt_work
+                if _gt_in_compare_scope(_shape_label(s), settings, class_set)
+            ]
+            pred_cmp = [
+                s
+                for s in pred_shapes
+                if _shape_label(s) in class_set
+            ]
+        elif common_labels is not None:
             gt_cmp, _ = _partition_by_common_labels(gt_work, common_labels)
             pred_cmp, _ = _partition_by_common_labels(pred_shapes, common_labels)
         else:
@@ -381,10 +552,10 @@ def compute_det_val_metrics(
             box = bbox_from_shape(shape)
             if box is None:
                 continue
-            label = _shape_label(shape)
-            if not label:
+            bucket = _metric_bucket_label(_shape_label(shape), settings, class_set)
+            if not bucket:
                 continue
-            gts.setdefault(label, {}).setdefault(img_id, []).append(box)
+            gts.setdefault(bucket, {}).setdefault(img_id, []).append(box)
             metrics.num_gt += 1
 
         for shape in pred_cmp:
@@ -392,7 +563,7 @@ def compute_det_val_metrics(
             if box is None:
                 continue
             label = _shape_label(shape)
-            if not label:
+            if not label or label not in class_set:
                 continue
             preds.setdefault(label, []).append(
                 (img_id, box, _shape_score(shape))
@@ -476,37 +647,44 @@ def match_gt_pred(
     gt_shapes: List[Dict[str, Any]],
     pred_shapes: List[Dict[str, Any]],
     settings: CompareSettings,
-) -> Tuple[np.ndarray, np.ndarray]:
-    """Many-to-one class-aware matching (val_error_export style)."""
+) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
+    """Class-aware match plus raw spatial overlap (any class).
+
+    Returns ``(gt_class_matched, pred_class_matched, pred_overlaps_any_gt,
+    gt_overlaps_any_pred)``.
+    """
     n_gt = len(gt_shapes)
     n_pr = len(pred_shapes)
     gt_matched = np.zeros(n_gt, dtype=bool)
     pred_matched = np.zeros(n_pr, dtype=bool)
+    pred_overlaps_gt = np.zeros(n_pr, dtype=bool)
+    gt_overlaps_pred = np.zeros(n_gt, dtype=bool)
     if n_gt == 0 or n_pr == 0:
-        return gt_matched, pred_matched
+        return gt_matched, pred_matched, pred_overlaps_gt, gt_overlaps_pred
 
     gt_boxes, gt_idx = _boxes_from_shapes(gt_shapes)
     pr_boxes, pr_idx = _boxes_from_shapes(pred_shapes)
     if gt_boxes.shape[0] == 0 or pr_boxes.shape[0] == 0:
-        return gt_matched, pred_matched
+        return gt_matched, pred_matched, pred_overlaps_gt, gt_overlaps_pred
 
-    overlap = box_overlap_matrix(gt_boxes, pr_boxes, mode=settings.match_mode)
+    overlap_raw = box_overlap_matrix(gt_boxes, pr_boxes, mode=settings.match_mode)
+    overlap_class = overlap_raw.copy()
     thr = float(settings.match_thresh)
 
     for gi_local, gi in enumerate(gt_idx):
         for pi_local, pi in enumerate(pr_idx):
-            if not _labels_aligned(
-                gt_shapes, pred_shapes, gi, pi, settings.same_class_only
-            ):
-                overlap[gi_local, pi_local] = 0.0
+            if not _labels_aligned(gt_shapes, pred_shapes, gi, pi, settings):
+                overlap_class[gi_local, pi_local] = 0.0
 
     for pi_local, pi in enumerate(pr_idx):
-        pred_matched[pi] = bool((overlap[:, pi_local] >= thr).any())
+        pred_matched[pi] = bool((overlap_class[:, pi_local] >= thr).any())
+        pred_overlaps_gt[pi] = bool((overlap_raw[:, pi_local] >= thr).any())
 
     for gi_local, gi in enumerate(gt_idx):
-        gt_matched[gi] = bool((overlap[gi_local, :] >= thr).any())
+        gt_matched[gi] = bool((overlap_class[gi_local, :] >= thr).any())
+        gt_overlaps_pred[gi] = bool((overlap_raw[gi_local, :] >= thr).any())
 
-    return gt_matched, pred_matched
+    return gt_matched, pred_matched, pred_overlaps_gt, gt_overlaps_pred
 
 
 def _status_pair_for_mode(review_mode: str) -> Tuple[str, str]:
@@ -522,34 +700,62 @@ def build_review_shapes(
     gt_matched: np.ndarray,
     pred_matched: np.ndarray,
     *,
+    pred_overlaps_any_gt: Optional[np.ndarray] = None,
+    gt_overlaps_any_pred: Optional[np.ndarray] = None,
     check_fp: bool = True,
     check_fn: bool = True,
     review_mode: str = REVIEW_MODE_ANNOTATION,
+    settings: Optional[CompareSettings] = None,
+    image_size: Optional[Tuple[int, int]] = None,
 ) -> List[Dict[str, Any]]:
-    """Only unmatched boxes get review marks; matched boxes keep GT as-is.
+    """Write review marks from class-aware and spatial matching.
 
-    ``check_fp`` / ``check_fn`` gate which suspect marks are written. Unmatched
-    GT without ``check_fp`` stays as a normal box (no compare flag). Unmatched
-    pred without ``check_fn`` is not appended.
+    Annotation compare (标注比对):
+      漏标 — pred only, no overlapping GT in scope.
+      错标 — GT with no class-matching pred (no pred or wrong class).
 
-    Annotation compare: pred→漏标, GT→误标.
-    Model eval: pred→误报, GT→漏报.
+    Model evaluation (模型评测):
+      错报 — pred without class match (no GT or wrong class vs overlapping GT).
+      漏报 — GT with no overlapping pred at all.
     """
     pred_status, gt_status = _status_pair_for_mode(review_mode)
+    is_eval = str(review_mode) == REVIEW_MODE_MODEL_EVAL
     out: List[Dict[str, Any]] = []
     for i, gt in enumerate(gt_shapes):
         s = strip_compare_metadata(gt)
         if not gt_matched[i] and check_fp:
-            attrs = s.setdefault("attributes", {})
-            if not isinstance(attrs, dict):
-                attrs = {}
-                s["attributes"] = attrs
-            attrs[COMPARE_STATUS] = gt_status
+            mark_gt = True
+            if is_eval and gt_overlaps_any_pred is not None and bool(
+                gt_overlaps_any_pred[i]
+            ):
+                mark_gt = False
+            if mark_gt:
+                attrs = s.setdefault("attributes", {})
+                if not isinstance(attrs, dict):
+                    attrs = {}
+                    s["attributes"] = attrs
+                attrs[COMPARE_STATUS] = gt_status
         out.append(s)
 
     if check_fn:
+        img_w, img_h = (0, 0)
+        if image_size and len(image_size) >= 2:
+            img_w, img_h = int(image_size[0]), int(image_size[1])
         for j, pred in enumerate(pred_shapes):
             if pred_matched[j]:
+                continue
+            if (
+                settings is not None
+                and img_w > 0
+                and img_h > 0
+                and is_pred_edge_aspect_filtered(pred, img_w, img_h, settings)
+            ):
+                continue
+            if (
+                not is_eval
+                and pred_overlaps_any_gt is not None
+                and bool(pred_overlaps_any_gt[j])
+            ):
                 continue
             s = copy.deepcopy(pred)
             attrs = s.setdefault("attributes", {})
@@ -739,14 +945,16 @@ def compare_review_rgb(status: Optional[str]) -> Optional[Tuple[int, int, int]]:
 
 
 def compare_status_display_text(status: Any) -> Optional[str]:
+    from anylabeling.views.labeling.advanced.compare.i18n import tr_compare
+
     if status == STATUS_SUSPECT_FN:
-        return "疑是漏标"
+        return tr_compare("Suspect missed label")
     if status == STATUS_SUSPECT_FP:
-        return "疑是误标"
+        return tr_compare("Suspect false label")
     if status == STATUS_MODEL_FALSE:
-        return "误报"
+        return tr_compare("False alarm")
     if status == STATUS_MODEL_MISS:
-        return "漏报"
+        return tr_compare("Miss")
     return None
 
 
@@ -787,40 +995,50 @@ def compare_shapes(
     *,
     common_labels: Optional[set] = None,
     classes: Optional[Sequence[str]] = None,
+    image_size: Optional[Tuple[int, int]] = None,
 ) -> Tuple[List[Dict[str, Any]], CompareStats]:
     review_mode = getattr(settings, "review_mode", REVIEW_MODE_ANNOTATION)
     pred_status, gt_status = _status_pair_for_mode(review_mode)
+    class_set = _class_set_from_classes(classes)
     # Pred-side pending boxes are not GT; exclude them on re-run.
     gt_work = [
         s for s in gt_shapes if get_compare_status(s) not in PENDING_PRED_STATUSES
     ]
-    common = (
-        common_labels
-        if common_labels is not None
-        else common_compare_labels(gt_work, pred_shapes, classes)
-    )
-    if not common:
+    if not class_set and not settings.merged_mode:
         passthrough = [strip_compare_metadata(copy.deepcopy(s)) for s in gt_work]
         return passthrough, CompareStats()
 
     gt_skip = [
         strip_compare_metadata(copy.deepcopy(s))
         for s in gt_work
-        if _shape_label(s) not in common
+        if not _gt_in_compare_scope(_shape_label(s), settings, class_set)
     ]
-    gt_cmp, _ = _partition_by_common_labels(gt_work, common)
-    pred_cmp, _ = _partition_by_common_labels(pred_shapes, common)
+    gt_cmp = [
+        s
+        for s in gt_work
+        if _gt_in_compare_scope(_shape_label(s), settings, class_set)
+    ]
+    pred_cmp = [s for s in pred_shapes if _shape_label(s) in class_set]
+    if not gt_cmp and not pred_cmp:
+        passthrough = [strip_compare_metadata(copy.deepcopy(s)) for s in gt_work]
+        return passthrough, CompareStats()
 
-    gt_matched, pred_matched = match_gt_pred(gt_cmp, pred_cmp, settings)
+    gt_matched, pred_matched, pred_overlaps_gt, gt_overlaps_pred = match_gt_pred(
+        gt_cmp, pred_cmp, settings
+    )
     n_matched = int(gt_matched.sum())
     merged = build_review_shapes(
         gt_cmp,
         pred_cmp,
         gt_matched,
         pred_matched,
+        pred_overlaps_any_gt=pred_overlaps_gt,
+        gt_overlaps_any_pred=gt_overlaps_pred,
         check_fp=bool(settings.check_fp),
         check_fn=bool(settings.check_fn),
         review_mode=review_mode,
+        settings=settings,
+        image_size=image_size,
     )
     merged = gt_skip + merged
     stats = CompareStats(

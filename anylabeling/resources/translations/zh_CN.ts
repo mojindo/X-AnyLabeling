@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE TS>
+<?xml version='1.0' encoding='utf-8'?>
 <TS version="2.0">
   <context>
     <name>AIDescriptionDialog</name>
@@ -197,166 +196,214 @@ Review the prompt before generating.</source>
 </context><context>
     <name>AnnotationCompareDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="561" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="544" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="539" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="507" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="393" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="334" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="316" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="309" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="302" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="289" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="282" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="130" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="711" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="694" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="689" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="648" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="534" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="475" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="457" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="434" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="425" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="418" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="405" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="394" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="330" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="320" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="128" />
         <source>Annotation Compare</source>
         <translation>标注比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="141" />
-        <source>Compare current dataset JSON (ground truth) with uploaded YOLO predictions. Only labels that appear in both GT and classes.txt are compared. Yellow = suspect missed label; Red = suspect false label.</source>
-        <translation>将当前数据集 JSON（真值）与上传的 YOLO 预测比对。仅比对在 GT 与 classes.txt 中均出现的标签。黄色=疑是漏标；红色=疑是误标。</translation>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="139" />
+        <source>Compare current dataset JSON (ground truth) with uploaded YOLO predictions. Standard mode uses classes.txt for prediction scope; GT labels outside that list are skipped. Merged mode uses a mapping YAML from merged YOLO export. Yellow = suspect missed label; Red = suspect false label.</source>
+        <translation>将当前数据集 JSON（真值）与上传的 YOLO 预测比对。标准模式按 classes.txt 界定预测范围，不在其中的 GT 标签不参与。合并模式使用合并导出 YOLO 的映射 YAML。黄色=疑是漏标；红色=疑是误标。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="164" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="156" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="157" />
+        <source>From:</source>
+        <translation>从：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="162" />
+        <source>First image index in the open dataset (1 = first), inclusive.</source>
+        <translation>当前打开数据集中的起始序号（1 = 第一张），含本张。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="167" />
+        <source>To:</source>
+        <translation>到：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="172" />
+        <source>Last image index in the open dataset, inclusive.</source>
+        <translation>当前打开数据集中的结束序号，含本张。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="177" />
+        <source>Dataset total: %d</source>
+        <translation>数据集共 %d 张</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="183" />
+        <source>Only images within this index range are compared; images outside the range are skipped.</source>
+        <translation>仅在此序号范围内的图片参与比对；范围外的图片不处理。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="196" />
+        <source>Image range:</source>
+        <translation>图片范围：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="212" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="204" />
         <source>Browse…</source>
         <translation>浏览…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="159" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="207" />
         <source>Prediction labels:</source>
         <translation>预测标签目录：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="167" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="215" />
         <source>classes.txt:</source>
         <translation>classes.txt：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="172" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="224" />
         <source>Match mode:</source>
         <translation>匹配模式：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="180" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="232" />
         <source>Match threshold:</source>
         <translation>匹配阈值：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="188" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="240" />
         <source>IOS dedup threshold:</source>
         <translation>IOS 去重阈值：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="191" />
-        <source>False-label check (误标)</source>
-        <translation>误标检查（误标）</translation>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="253" />
+        <source>False-label check</source>
+        <translation>误标检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="194" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="256" />
         <source>Mark unmatched GT boxes as suspect false labels (red). When unchecked, those boxes are not flagged in the label file.</source>
         <translation>将未匹配的 GT 框标为疑是误标（红）。未勾选时，标注文件中不会打标这些框。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="199" />
-        <source>Missed-label check (漏标)</source>
-        <translation>漏标检查（漏标）</translation>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="261" />
+        <source>Missed-label check</source>
+        <translation>漏标检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="202" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="264" />
         <source>Add unmatched prediction boxes as suspect missed labels (yellow). When unchecked, they are not written to the label file.</source>
         <translation>将未匹配的预测框作为疑是漏标（黄）写入。未勾选时不会写入标注文件。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="210" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="272" />
         <source>Checks:</source>
         <translation>检查项：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="215" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="277" />
         <source>One-click clear: delete all suspect missed-label boxes (yellow); keep suspect false-label boxes (red) and remove their compare flags.</source>
         <translation>一键清除：删除所有疑是漏标框（黄）；保留疑是误标框（红）并清除其比对标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="223" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="285" />
         <source>Clear compare results</source>
         <translation>清除比对结果</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="230" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="292" />
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="233" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="295" />
         <source>Run compare</source>
         <translation>运行比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="246" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="321" />
+        <source>Invalid image range: start index must not be greater than end.</source>
+        <translation>索引范围无效：起始不能大于结束。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="331" />
+        <source>No images in the selected range.</source>
+        <translation>所选范围内没有图片。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="342" />
         <source>Select YOLO label folder</source>
         <translation>选择 YOLO 标签文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="260" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="356" />
         <source>Select classes.txt</source>
         <translation>选择 classes.txt</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="262" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="358" />
         <source>Text files (*.txt);;All files (*)</source>
         <translation>文本文件 (*.txt);;所有文件 (*)</translation>
     </message>
     <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="535" />
         <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="394" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="282" />
         <source>No images loaded.</source>
         <translation>未加载图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="290" />
-        <source>Please enable at least one of: false-label check (误标) or missed-label check (漏标).</source>
-        <translation>请至少启用一项：误标检查（误标）或漏标检查（漏标）。</translation>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="406" />
+        <source>Please enable at least one of: false-label check or missed-label check.</source>
+        <translation>请至少启用一项：误标检查或漏标检查。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="303" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="419" />
         <source>Please select a valid prediction label folder.</source>
         <translation>请选择有效的预测标签文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="310" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="426" />
         <source>Please select a valid classes.txt file.</source>
         <translation>请选择有效的 classes.txt 文件。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="317" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="458" />
         <source>Run compare on %d image(s)? Original JSON will be backed up first.</source>
         <translation>对 %d 张图片运行比对？将先备份原始 JSON。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="328" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="469" />
         <source>Comparing...</source>
         <translation>比对中…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="416" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="329" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="557" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="470" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="553" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="487" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="482" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="456" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="421" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="400" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="703" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="628" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="623" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="597" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="562" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="541" />
         <source>Clear Compare Results</source>
         <translation>清除比对结果</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="401" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="542" />
         <source>Clear compare / model-eval results on %d image(s)?
 
 • Delete all suspect missed-label / false-alarm boxes
@@ -371,40 +418,40 @@ Original JSON will be backed up first.</source>
 将先备份原始 JSON。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="415" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="556" />
         <source>Clearing...</source>
         <translation>清除中…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="440" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="581" />
         <source>Clearing: %s (%d / %d)</source>
         <translation>清除中：%s（%d / %d）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="507" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="457" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="648" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="598" />
         <source>Failed: %s</source>
         <translation>失败：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="464" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="605" />
         <source>Cleared compare / model-eval results on %d file(s).
-Removed pred-side marks (漏标/误报): %d
-Cleared GT-side flags (误标/漏报): %d
+Removed pred-side marks (missed / false-alarm): %d
+Cleared GT-side flags (false-label / miss): %d
 Backup: %s</source>
         <translation>已清除 %d 个文件的比对/评测结果。
-已删预测侧标记（漏标/误报）：%d
-已清 GT 侧标记（误标/漏报）：%d
+已删除预测侧标记（漏标/误报）：%d
+已清除 GT 侧标记（误标/漏报）：%d
 备份：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="476" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="617" />
         <source>Done.</source>
         <translation>完成。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="540" />
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="483" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="690" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="624" />
         <source>%s
 
 Warnings:
@@ -415,91 +462,109 @@ Warnings:
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="492" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="633" />
         <source>Comparing: %s (%d / %d)</source>
         <translation>比对中：%s（%d / %d）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="554" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="704" />
         <source>Clear is still running. Cancel from the progress dialog.</source>
         <translation>清除仍在进行。请在进度对话框中取消。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="562" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_dialog.py" line="712" />
         <source>Compare is still running. Cancel from the progress dialog.</source>
         <translation>比对仍在进行。请在进度对话框中取消。</translation>
     </message>
 </context><context>
     <name>AnnotationCompareReviewDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="67" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="72" />
         <source>Annotation Compare Review</source>
         <translation>标注比对复核</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="84" />
-        <source>False alarm (误报)</source>
-        <translation>误报（误报）</translation>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="89" />
+        <source>False alarm</source>
+        <translation>误报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="86" />
-        <source>Suspect missed label (疑是漏标)</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="91" />
+        <source>Suspect missed label</source>
         <translation>疑是漏标</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="90" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="95" />
         <source>Accept with current label</source>
         <translation>接受当前标签</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="91" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="101" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="96" />
         <source>Accept with a different label</source>
         <translation>接受并更改标签</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="92" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="97" />
         <source>Reject (delete this box)</source>
         <translation>拒绝（删除此框）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="96" />
-        <source>Miss (漏报)</source>
-        <translation>漏报（漏报）</translation>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="106" />
+        <source>Miss</source>
+        <translation>漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="98" />
-        <source>Suspect false label (疑是误标)</source>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="108" />
+        <source>Suspect false label</source>
         <translation>疑是误标</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="112" />
         <source>Confirm false label — delete box</source>
         <translation>确认误标 — 删除框</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="103" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="113" />
         <source>Confirm false label — change label</source>
         <translation>确认误标 — 更改标签</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="104" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="114" />
         <source>Not false label — keep as-is</source>
         <translation>非误标 — 保持原样</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="123" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="130" />
+        <source>Choose a fine-grained label under this export class, or type a new label.</source>
+        <translation>请选择该导出大类下的细类标签，或输入新标签。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="137" />
         <source>New label (when changing label):</source>
         <translation>新标签（更改标签时）：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="154" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="144" />
+        <source>Export class “%1” — pick a fine label or type a new one</source>
+        <translation>导出大类「%1」— 选择细类或输入新标签</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="209" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="195" />
         <source>Annotation Compare</source>
         <translation>标注比对</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="155" />
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="196" />
         <source>Please enter a label name.</source>
         <translation>请输入标签名称。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\annotation_compare_review_dialog.py" line="210" />
+        <source>Cannot accept the export class name “%1” as the final label. Choose a mapped fine-grained label or type another dataset label.</source>
+        <translation>不能使用导出大类名「%1」作为最终标签。请选择映射中的细类，或输入其他数据集标签。</translation>
     </message>
 </context><context>
     <name>AnnotationFilterDialog</name>
@@ -2304,6 +2369,170 @@ Example: person.car.bicycle</source>
 {names}</translation>
     </message>
 </context><context>
+    <name>CompareBatchSummary</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="53" />
+        <source>Processed %d image(s).
+Matched: %d, suspect missed labels: %d, suspect false labels: %d.
+Backup: %s</source>
+        <translation>已处理 %d 张图片。
+匹配：%d，疑是漏标：%d，疑是误标：%d。
+备份：%s</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="58" />
+        <source>Processed %d image(s).
+Matched: %d, misses: %d, false alarms: %d.
+Backup: %s</source>
+        <translation>已处理 %d 张图片。
+匹配：%d，漏报：%d，误报：%d。
+备份：%s</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="63" />
+        <source>Created %d empty label file(s) for images without JSON.</source>
+        <translation>为无 JSON 的图片创建了 %d 个空标注文件。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="64" />
+        <source>%d warning(s).</source>
+        <translation>%d 条警告。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="65" />
+        <source>YOLO-val metrics (overlap=%s):
+  Precision: %s
+  Recall: %s
+  mAP50: %s
+  mAP50-95: %s
+  (%d images, %d GT, %d pred, %d class(es))</source>
+        <translation>YOLO-val 指标（重叠=%s）：
+  精确率：%s
+  召回率：%s
+  mAP50：%s
+  mAP50-95：%s
+  （%d 张图，%d 个 GT，%d 个预测，%d 个类）</translation>
+    </message>
+</context><context>
+    <name>CompareDialogShared</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="32" />
+        <source>Prediction filter:</source>
+        <translation>预测过滤：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="33" />
+        <source>Enable prediction edge filter (missed labels / false alarms only)</source>
+        <translation>启用预测边缘过滤（仅作用于漏标/误报）</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="34" />
+        <source>When enabled, edge-touching elongated predictions still match ground truth (false-label / miss checks unchanged). They will not be added as missed-label or false-alarm marks when unmatched.</source>
+        <translation>启用后，贴边细长预测仍参与与真值的匹配（误标/漏报规则不变）；仅当未匹配时不会写入漏标/误报标记。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="39" />
+        <source>Edge margin (px):</source>
+        <translation>边缘距离（像素）：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="40" />
+        <source>Aspect ratio &gt;</source>
+        <translation>长宽比 &gt;</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="41" />
+        <source>Edges:</source>
+        <translation>边缘：</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="42" />
+        <source>Left</source>
+        <translation>左</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="43" />
+        <source>Right</source>
+        <translation>右</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="44" />
+        <source>Top</source>
+        <translation>上</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="45" />
+        <source>Bottom</source>
+        <translation>下</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="46" />
+        <source>Select at least one image edge for prediction filter.</source>
+        <translation>请至少选择一条用于预测过滤的图像边缘。</translation>
+    </message>
+</context><context>
+    <name>ComparePreflight</name>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="79" />
+        <source>classes.txt is empty.</source>
+        <translation>classes.txt 为空。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="80" />
+        <source>Mapping file has no mappings section.</source>
+        <translation>映射文件缺少 mappings 段。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="81" />
+        <source>Merged export mode requires a valid label mapping.</source>
+        <translation>合并模式需要有效的标签映射。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="82" />
+        <source>classes in the mapping file differ from the selected classes.txt.</source>
+        <translation>映射文件中的 classes 与所选 classes.txt 不一致。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="85" />
+        <source>%1 mapping(s) point to export classes not in classes.txt.</source>
+        <translation>%1 条映射指向 classes.txt 中不存在的导出类。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="86" />
+        <source>No mappings apply to the selected classes.txt.</source>
+        <translation>没有映射适用于所选 classes.txt。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="87" />
+        <source>classes.txt has names not used as export classes in the mapping: %1</source>
+        <translation>classes.txt 中的名称未在映射中作为导出类使用：%1</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="90" />
+        <source>Mapping defines export classes missing from classes.txt: %1</source>
+        <translation>映射中的导出类在 classes.txt 中缺失：%1</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="93" />
+        <source>GT labels not listed in the mapping will be skipped: %1</source>
+        <translation>未列入映射的 GT 标签将跳过：%1</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="94" />
+        <source>No GT label names appear in classes.txt (fine-grained GT with merged classes.txt?). Enable merged export mode or fix classes.txt.</source>
+        <translation>GT 标签名均未出现在 classes.txt 中（细类 GT + 合并 classes？）。请启用合并导出模式或修正 classes.txt。</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="98" />
+        <source>GT labels outside classes.txt will not participate: %1</source>
+        <translation>不在 classes.txt 中的 GT 标签不参与：%1</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="99" />
+        <source>classes.txt includes classes with no GT boxes in this project; predictions for them will still be checked for misses.</source>
+        <translation>classes.txt 中含本项目无 GT 框的类；其预测仍会检查漏标/误报。</translation>
+    </message>
+</context><context>
     <name>ComponentDialog</name>
     <message>
         <location filename="..\..\views\labeling\vqa\dialogs.py" line="705" />
@@ -2579,7 +2808,7 @@ Example: person.car.bicycle</source>
     <message>
         <location filename="..\..\views\labeling\pointcloud\cuboid_viewport.py" line="993" />
         <source>Top</source>
-        <translation>俯视图</translation>
+        <translation>上</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\pointcloud\cuboid_viewport.py" line="994" />
@@ -4042,7 +4271,7 @@ Test isolation on: test files move to %s; all.txt = train + val only.</source>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\dataset_split_dialog.py" line="573" />
         <source> …</source>
-        <translation type="unfinished" />
+        <translation> …</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\dataset_split_dialog.py" line="576" />
@@ -5027,7 +5256,7 @@ Original images backed up to:
     <message>
         <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="111" />
         <source>Same Local / Interpreter / Remote as Training Mode on the Data tab.</source>
-        <translation>与数据页的训练模式共用本地 / 解释器 / 远程设置。</translation>
+        <translation>与 Data 页训练模式共用 Local / 解释器 / 远程设置。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\widgets\mytrain_widgets\free_infer_panel.py" line="130" />
@@ -9642,17 +9871,17 @@ Results have been saved to:
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="93" />
         <source>Format:</source>
-        <translation type="unfinished">格式：</translation>
+        <translation>格式：</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="102" />
         <source>classes.txt:</source>
-        <translation type="unfinished">classes.txt：</translation>
+        <translation>classes.txt：</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="107" />
         <source>Browse…</source>
-        <translation type="unfinished">浏览…</translation>
+        <translation>浏览…</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="115" />
@@ -9677,7 +9906,7 @@ Results have been saved to:
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="151" />
         <source>Search:</source>
-        <translation type="unfinished">搜索：</translation>
+        <translation>搜索：</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="153" />
@@ -9687,7 +9916,7 @@ Results have been saved to:
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="176" />
         <source>Cancel</source>
-        <translation type="unfinished">取消</translation>
+        <translation>取消</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="179" />
@@ -9702,7 +9931,7 @@ Results have been saved to:
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="210" />
         <source>Classes Files (*.txt);;All Files (*)</source>
-        <translation type="unfinished">类别文件 (*.txt);;所有文件 (*)</translation>
+        <translation>类别文件 (*.txt);;所有文件 (*)</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="223" />
@@ -9744,7 +9973,7 @@ Results have been saved to:
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="311" />
         <source>{label} ({count})</source>
-        <translation type="unfinished">{label}（{count}）</translation>
+        <translation>{label}（{count}）</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\ops\merged_yolo_export_dialog.py" line="315" />
@@ -10148,158 +10377,159 @@ Results have been saved to:
 </context><context>
     <name>ModelEvalDialog</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="416" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="407" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="402" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="371" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="308" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="289" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="282" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="275" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="262" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="255" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="106" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="475" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="466" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="461" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="421" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="358" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="339" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="316" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="307" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="300" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="287" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="280" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="101" />
         <source>Model Evaluation</source>
         <translation>模型评测</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="117" />
-        <source>Evaluate model predictions against dataset JSON (ground truth). Only labels that appear in both GT and classes.txt are compared. Yellow = false alarm (误报); Red = miss (漏报).</source>
-        <translation>将模型预测与数据集 JSON（真值）评测。仅评测 GT 与 classes.txt 中共有的标签。黄色=误报；红色=漏报。</translation>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="112" />
+        <source>Evaluate model predictions against dataset JSON (ground truth). Uses the same label scope rules as annotation compare (standard or merged mapping). Yellow = false alarm; Red = miss.</source>
+        <translation>将模型预测与数据集 JSON（真值）评测，标签范围规则与标注比对相同（标准或合并映射）。黄色=误报；红色=漏报。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="140" />
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="132" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="135" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="127" />
         <source>Browse…</source>
         <translation>浏览…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="135" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="130" />
         <source>Prediction labels:</source>
         <translation>预测标签目录：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="143" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="138" />
         <source>classes.txt:</source>
         <translation>classes.txt：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="148" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="147" />
         <source>Match mode:</source>
         <translation>匹配模式：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="156" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="155" />
         <source>Match threshold:</source>
         <translation>匹配阈值：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="164" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="163" />
         <source>IOS dedup threshold:</source>
         <translation>IOS 去重阈值：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="167" />
-        <source>Miss check (漏报)</source>
-        <translation>漏报检查（漏报）</translation>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="176" />
+        <source>Miss check</source>
+        <translation>漏报检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="170" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="179" />
         <source>Mark unmatched GT boxes as model misses (red). When unchecked, those boxes are not flagged.</source>
         <translation>将未匹配 GT 框标为模型漏报（红）。未勾选时不打标。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="175" />
-        <source>False-alarm check (误报)</source>
-        <translation>误报检查（误报）</translation>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="184" />
+        <source>False-alarm check</source>
+        <translation>误报检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="178" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="187" />
         <source>Add unmatched prediction boxes as false alarms (yellow). When unchecked, they are not written to the label file.</source>
         <translation>将未匹配预测框作为误报（黄）写入。未勾选时不写入标注文件。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="186" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="195" />
         <source>Checks:</source>
         <translation>检查项：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="191" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="200" />
         <source>Use Advanced → Clear Compare Results to clear both annotation compare marks and model evaluation marks.</source>
         <translation>使用「高级功能 → 清除比对/评测结果」可同时清除标注比对与模型评测标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="201" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="210" />
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="204" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="213" />
         <source>Run evaluation</source>
         <translation>运行评测</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="217" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="226" />
         <source>Select YOLO label folder</source>
         <translation>选择 YOLO 标签文件夹</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="231" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="240" />
         <source>Select classes.txt</source>
         <translation>选择 classes.txt</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="233" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="242" />
         <source>Text files (*.txt);;All files (*)</source>
         <translation>文本文件 (*.txt);;所有文件 (*)</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="255" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="280" />
         <source>No images loaded.</source>
         <translation>未加载图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="263" />
-        <source>Please enable at least one of: miss check (漏报) or false-alarm check (误报).</source>
-        <translation>请至少启用一项：漏报检查（漏报）或误报检查（误报）。</translation>
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="288" />
+        <source>Please enable at least one of: miss check or false-alarm check.</source>
+        <translation>请至少启用一项：漏报检查或误报检查。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="276" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="301" />
         <source>Please select a valid prediction label folder.</source>
         <translation>请选择有效的预测标签文件夹。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="283" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="308" />
         <source>Please select a valid classes.txt file.</source>
         <translation>请选择有效的 classes.txt 文件。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="290" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="340" />
         <source>Run model evaluation on %d image(s)? Original JSON will be backed up first.</source>
         <translation>对 %d 张图片运行模型评测？将先备份原始 JSON。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="302" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="352" />
         <source>Evaluating...</source>
         <translation>评测中…</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="303" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="353" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="354" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="404" />
         <source>Evaluating: %s (%d / %d)</source>
         <translation>评测中：%s（%d / %d）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="371" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="421" />
         <source>Failed: %s</source>
         <translation>失败：%s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="403" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="462" />
         <source>%s
 
 Warnings:
@@ -10310,7 +10540,7 @@ Warnings:
 %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="417" />
+        <location filename="..\..\views\labeling\advanced\compare\model_eval_dialog.py" line="476" />
         <source>Evaluation is still running. Cancel from the progress dialog.</source>
         <translation>评测仍在进行。请在进度对话框中取消。</translation>
     </message>
@@ -10602,7 +10832,7 @@ Python：{py}{extra}</translation>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="465" />
         <source>Remote: no SSH profile — configure on Data tab.</source>
-        <translation>远程：未配置 SSH — 请在 数据页设置。</translation>
+        <translation>远程：未配置 SSH — 请在 Data 页设置。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="476" />
@@ -10647,7 +10877,7 @@ Python：{py}{extra}</translation>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="513" />
         <source>Connection: not connected — Test Connection on Data tab</source>
-        <translation>连接状态：未连接 — 请在 数据页测试连接</translation>
+        <translation>连接状态：未连接 — 请在 Data 页测试连接</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="519" />
@@ -11430,47 +11660,47 @@ Restore project paths and show saved log offset?</source>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2994" />
         <location filename="..\..\views\training\mytrain_dialog.py" line="2887" />
         <source>Pretrained weights</source>
-        <translation type="unfinished" />
+        <translation>预训练权重</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2894" />
         <source>Upload local .pt when training starts</source>
-        <translation type="unfinished" />
+        <translation>训练开始时上传本地 .pt</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2897" />
         <source>Use existing .pt on remote server</source>
-        <translation type="unfinished" />
+        <translation>使用远程服务器上已有的 .pt</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2911" />
         <source>Path to a .pt weights file</source>
-        <translation type="unfinished" />
+        <translation>指向 .pt 权重文件的路径</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2916" />
         <source>Browse…</source>
-        <translation type="unfinished">浏览…</translation>
+        <translation>浏览…</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2944" />
         <source>Browse local .pt…</source>
-        <translation type="unfinished" />
+        <translation>浏览本地 .pt…</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2946" />
         <source>Set remote .pt path…</source>
-        <translation type="unfinished" />
+        <translation>设置远程 .pt 路径…</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2960" />
         <source>Remote weights (.pt)</source>
-        <translation type="unfinished" />
+        <translation>远程权重（.pt）</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2964" />
         <source>Absolute path to an existing .pt file on the server.</source>
-        <translation type="unfinished" />
+        <translation>服务器上已有 .pt 文件的绝对路径。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="3415" />
@@ -11488,12 +11718,13 @@ Restore project paths and show saved log offset?</source>
         <location filename="..\..\views\training\mytrain_dialog.py" line="2995" />
         <source>Remote file not found:
 %s</source>
-        <translation type="unfinished" />
+        <translation>远程文件不存在：
+%s</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="3002" />
         <source>Select weights (.pt)</source>
-        <translation type="unfinished" />
+        <translation>选择权重（.pt）</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="3010" />
@@ -11836,19 +12067,21 @@ train/val/test/all = %d/%d/%d/%d</translation>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4043" />
         <source>(not set)</source>
-        <translation type="unfinished">（未设置）</translation>
+        <translation>（未设置）</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4047" />
         <source>(no interpreter)</source>
-        <translation type="unfinished" />
+        <translation>（未选择解释器）</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4049" />
         <source>Mode: local interpreter
 Profile: {name}
 Python: {py}</source>
-        <translation type="unfinished" />
+        <translation>模式：本地解释器
+配置：{name}
+Python：{py}</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4060" />
@@ -11856,20 +12089,26 @@ Python: {py}</source>
 SSH: {user}@{host}
 Runtime: Conda "{env}"
 Python: {py}</source>
-        <translation type="unfinished" />
+        <translation>模式：远程
+SSH：{user}@{host}
+运行环境：Conda "{env}"
+Python：{py}</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4064" />
         <source>Mode: remote
 SSH: {user}@{host}
 Runtime: login shell (python on remote PATH)</source>
-        <translation type="unfinished" />
+        <translation>模式：远程
+SSH：{user}@{host}
+运行环境：登录 Shell（远程 PATH 上的 python）</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4068" />
         <source>Mode: local
 Python: {exe}</source>
-        <translation type="unfinished" />
+        <translation>模式：本地
+Python：{exe}</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4078" />
@@ -11878,7 +12117,11 @@ Python: {exe}</source>
 {summary}
 
 Continue?</source>
-        <translation type="unfinished" />
+        <translation>训练与推理将使用 Data 页配置的环境。
+
+{summary}
+
+继续？</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4093" />
@@ -11899,27 +12142,27 @@ Continue?</source>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4114" />
         <source>Basic Settings supply paths for placeholders only. Use {model}, {data}, {project}, {name}, {run_dir}, {device} where needed — nothing is appended if you omit them. Reference commands below are for prefill; the text you save runs as-is. Multi-line commands ending with \ are merged before run (recommended on Windows).</source>
-        <translation type="unfinished" />
+        <translation>基本设置仅提供占位符路径。按需使用 {model}、{data}、{project}、{name}、{run_dir}、{device} — 未写出的项不会自动追加。下方参考命令仅用于预填；保存的文本将原样执行。以 \ 结尾的多行命令会在运行前合并（Windows 上推荐）。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4127" />
         <source>Reference mode:</source>
-        <translation type="unfinished" />
+        <translation>参考模式：</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4133" />
         <source>Template:</source>
-        <translation type="unfinished" />
+        <translation>模板：</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4136" />
         <source>Use template</source>
-        <translation type="unfinished" />
+        <translation>使用模板</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4139" />
         <source>Save as template</source>
-        <translation type="unfinished" />
+        <translation>另存为模板</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4145" />
@@ -11948,37 +12191,37 @@ Continue?</source>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4232" />
         <location filename="..\..\views\training\mytrain_dialog.py" line="4220" />
         <source>Reference command</source>
-        <translation type="unfinished" />
+        <translation>参考命令</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4221" />
         <source>Select a template with a command first.</source>
-        <translation type="unfinished" />
+        <translation>请先选择包含命令的模板。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4233" />
         <source>Replace the current command with the selected template?</source>
-        <translation type="unfinished" />
+        <translation>用所选模板替换当前命令？</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4251" />
         <source>Enter a training command before saving a template.</source>
-        <translation type="unfinished" />
+        <translation>保存模板前请输入训练命令。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4257" />
         <source>Save template</source>
-        <translation type="unfinished" />
+        <translation>保存模板</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4258" />
         <source>Template name:</source>
-        <translation type="unfinished" />
+        <translation>模板名称：</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4292" />
         <source>Template saved. Use Save Config to persist presets.</source>
-        <translation type="unfinished" />
+        <translation>模板已保存。使用「保存配置」以持久化预设。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4308" />
@@ -11998,12 +12241,12 @@ Continue?</source>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4385" />
         <source>Set pretrained weights on the Data tab (dataset section).</source>
-        <translation type="unfinished" />
+        <translation>请在 Data 页（数据集区域）设置预训练权重。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4392" />
         <source>Generated from the dataset on the Data tab.</source>
-        <translation type="unfinished" />
+        <translation>由 Data 页数据集自动生成。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="4458" />
@@ -12343,7 +12586,7 @@ Re-open MyTrain and click Reattach Job to continue.</source>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="6209" />
         <source>Remote Conda Python: %s (PATH prepended when launching)</source>
-        <translation type="unfinished" />
+        <translation>远程 Conda Python：%s（启动时会 prepend PATH）</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="6217" />
@@ -12368,7 +12611,7 @@ Re-open MyTrain and click Reattach Job to continue.</source>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="6232" />
         <source>Placeholders in the command were filled from Basic Settings; no extra CLI arguments were appended.</source>
-        <translation type="unfinished" />
+        <translation>命令中的占位符已由基本设置填入；未追加额外 CLI 参数。</translation>
     </message>
     <message>
         <location filename="..\..\views\training\mytrain_dialog.py" line="6237" />
@@ -15150,62 +15393,62 @@ The main application remains available.</source>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="42" />
         <source>Select labels</source>
-        <translation type="unfinished">选择标签</translation>
+        <translation>选择标签</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="51" />
         <source>Select one or more labels to inspect.</source>
-        <translation type="unfinished">选择一个或多个要检查的标签。</translation>
+        <translation>选择一个或多个要检查的标签。</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="55" />
         <source>Crop mode: HBB = axis-aligned box; OBB = rotated box (PNG); SEG = polygon mask (PNG).</source>
-        <translation type="unfinished">裁图模式：HBB=水平框；OBB=旋转框（PNG）；SEG=多边形蒙版（PNG）。</translation>
+        <translation>裁图模式：HBB=水平框；OBB=旋转框（PNG）；SEG=多边形蒙版（PNG）。</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="64" />
         <source>HBB (horizontal box)</source>
-        <translation type="unfinished">HBB（水平框）</translation>
+        <translation>HBB（水平框）</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="65" />
         <source>OBB (oriented box)</source>
-        <translation type="unfinished">OBB（旋转框）</translation>
+        <translation>OBB（旋转框）</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="66" />
         <source>SEG (segmentation)</source>
-        <translation type="unfinished">SEG（分割）</translation>
+        <translation>SEG（分割）</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="75" />
         <source>OBB: rectify to upright (0°/180°, HBB-like)</source>
-        <translation type="unfinished">OBB：矫正为竖直（0°/180°，类 HBB）</translation>
+        <translation>OBB：矫正为竖直（0°/180°，类 HBB）</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="85" />
         <source>Image index range (1 = first in folder, inclusive). Only images in this range are included when building the cache.</source>
-        <translation type="unfinished">图片索引范围（1=文件夹首张，含端点）。仅范围内图片参与建缓存。</translation>
+        <translation>图片索引范围（1=文件夹首张，含端点）。仅范围内图片参与建缓存。</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="93" />
         <source>From:</source>
-        <translation type="unfinished">从：</translation>
+        <translation>从：</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="98" />
         <source>To:</source>
-        <translation type="unfinished">到：</translation>
+        <translation>到：</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="104" />
         <source>Total: {n}</source>
-        <translation type="unfinished">合计：{n}</translation>
+        <translation>合计：{n}</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="110" />
         <source>Crop padding (px):</source>
-        <translation type="unfinished">裁图外扩（像素）：</translation>
+        <translation>裁图外扩（像素）：</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="118" />
@@ -15290,29 +15533,29 @@ The main application remains available.</source>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="218" />
         <source>OK</source>
-        <translation type="unfinished">确认</translation>
+        <translation>确定</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="219" />
         <source>Cancel</source>
-        <translation type="unfinished">取消</translation>
+        <translation>取消</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="259" />
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="250" />
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="240" />
         <source>Batch Annotation Check</source>
-        <translation type="unfinished">批量标注检查</translation>
+        <translation>批量标注检查</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="241" />
         <source>Invalid image range: start index must not be greater than end.</source>
-        <translation type="unfinished">索引范围无效：起始不能大于结束。</translation>
+        <translation>索引范围无效：起始不能大于结束。</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="251" />
         <source>No labels selected.</source>
-        <translation type="unfinished">未选择标签。</translation>
+        <translation>未选择标签。</translation>
     </message>
     <message>
         <location filename="..\..\views\labeling\advanced\batch_annotation_check\select_labels_dialog.py" line="260" />
@@ -18715,349 +18958,374 @@ Response preview:
 </context><context>
     <name>_CompareWidgetMethods</name>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="18" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="110" />
         <source>Browse Mode</source>
         <translation>浏览模式</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="19" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="111" />
         <source>Browse mode: keep unreviewed suspect marks and switch images without confirmation. Uncheck to require confirmation before switching.</source>
         <translation>浏览模式：保留未复核标记并可直接切图；取消勾选则切图前需确认。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="23" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="115" />
         <source>Accept This Check</source>
         <translation>接受本次检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="24" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="116" />
         <source>Accept all suspect marks on this image: keep missed-label boxes as annotations; keep false-label boxes and clear their flags.</source>
         <translation>接受本图所有可疑标记：漏标框保留为标注；误标框保留并清除其标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="28" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="120" />
         <source>Clear This Check</source>
         <translation>清除本次检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="29" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="121" />
         <source>Clear all suspect marks on this image: delete missed-label / false-alarm boxes; keep false-label / miss boxes and remove flags.</source>
         <translation>清除本图所有可疑标记：删除漏标/误报框；保留误标/漏报框并去除标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="33" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="125" />
         <source>Clear Dataset Checks</source>
         <translation>清除全数据集检查</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="34" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="126" />
         <source>Clear compare / model-eval marks on the whole dataset (same as Advanced → Clear Compare Results).</source>
         <translation>清除整个数据集的比对/评测标记（同「高级功能 → 清除比对/评测结果」）。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="38" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="130" />
         <source>Prev Missed</source>
         <translation>上一疑漏</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="39" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="131" />
         <source>Next Missed</source>
         <translation>下一疑漏</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="40" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="132" />
         <source>Prev False-Label</source>
         <translation>上一误标</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="41" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="133" />
         <source>Next False-Label</source>
         <translation>下一误标</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="42" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="134" />
         <source>Open previous image with suspect missed labels (annotation compare)</source>
         <translation>打开上一张含疑漏标的图片（标注比对）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="43" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="135" />
         <source>Open next image with suspect missed labels (annotation compare)</source>
         <translation>打开下一张含疑漏标的图片（标注比对）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="44" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="136" />
         <source>Open previous image with suspect false labels (annotation compare)</source>
         <translation>打开上一张含疑误标的图片（标注比对）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="45" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="137" />
         <source>Open next image with suspect false labels (annotation compare)</source>
         <translation>打开下一张含疑误标的图片（标注比对）</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="46" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="138" />
         <source>Mode:</source>
         <translation>模式：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="47" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="139" />
         <source>Shortcuts:</source>
         <translation>快捷键：</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="48" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="140" />
         <source>Settings</source>
         <translation>设置</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="49" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="141" />
         <source>Previous</source>
         <translation>上一张</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="50" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="142" />
         <source>Next</source>
         <translation>下一张</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="51" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="143" />
         <source>Model Evaluation Review</source>
         <translation>模型评测复核</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="52" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="144" />
         <source>Annotation Compare Review</source>
         <translation>标注比对复核</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="53" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="145" />
         <source>Next false alarm</source>
         <translation>下一误报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="54" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="146" />
         <source>Next miss</source>
         <translation>下一漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="55" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="147" />
         <source>Next missed</source>
         <translation>下一疑漏</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="56" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="148" />
         <source>Next false-label</source>
         <translation>下一误标</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="57" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="149" />
         <source>Browse mode on</source>
         <translation>浏览模式开</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="58" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="150" />
         <source>Browse mode off</source>
         <translation>浏览模式关</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="59" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="151" />
         <source>Prev False Alarm</source>
         <translation>上一误报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="60" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="152" />
         <source>Next False Alarm</source>
         <translation>下一误报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="61" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="153" />
         <source>Prev Miss</source>
         <translation>上一漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="62" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="154" />
         <source>Next Miss</source>
         <translation>下一漏报</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="63" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="155" />
         <source>No image loaded.</source>
         <translation>未加载图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="64" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="156" />
         <source>No unreviewed compare marks on this image.</source>
         <translation>本图无未复核的比对标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="65" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="157" />
         <source>Unreviewed Compare Marks</source>
         <translation>未复核比对标记</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="66" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="158" />
         <source>Keep markers</source>
         <translation>保留标记</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="67" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="159" />
         <source>Accept results</source>
         <translation>接受结果</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="68" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="160" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="69" />
-        <source>Open previous image with model false alarms (误报)</source>
-        <translation>打开上一张含模型误报的图片</translation>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="161" />
+        <source>Open previous image with model false alarms</source>
+        <translation>打开上一张有误报的图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="72" />
-        <source>Open next image with model false alarms (误报)</source>
-        <translation>打开下一张含模型误报的图片</translation>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="162" />
+        <source>Open next image with model false alarms</source>
+        <translation>打开下一张有误报的图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="73" />
-        <source>Open previous image with model misses (漏报)</source>
-        <translation>打开上一张含模型漏报的图片</translation>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="163" />
+        <source>Open previous image with model misses</source>
+        <translation>打开上一张有漏报的图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="74" />
-        <source>Open next image with model misses (漏报)</source>
-        <translation>打开下一张含模型漏报的图片</translation>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="164" />
+        <source>Open next image with model misses</source>
+        <translation>打开下一张有漏报的图</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="75" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="165" />
+        <source>Suspect missed label</source>
+        <translation>疑是漏标</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="166" />
+        <source>Suspect false label</source>
+        <translation>疑是误标</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="167" />
+        <source>False alarm</source>
+        <translation>误报</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="168" />
+        <source>Miss</source>
+        <translation>漏报</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="169" />
         <source>Open previous image with suspect missed labels</source>
         <translation>打开上一张含疑漏标的图片</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="78" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="172" />
         <source>Open next image with suspect missed labels</source>
         <translation>打开下一张含疑漏标的图片</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="79" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="173" />
         <source>Open previous image with suspect false labels</source>
         <translation>打开上一张含疑误标的图片</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="80" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="174" />
         <source>Open next image with suspect false labels</source>
         <translation>打开下一张含疑误标的图片</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="81" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="175" />
         <source>Accepted model-eval results: %d false alarm(s) kept, %d miss flag(s) cleared.</source>
         <translation>已接受模型评测结果：保留 %d 个误报，清除 %d 个漏报标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="85" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="179" />
         <source>Accepted compare results: %d missed label(s) kept, %d false-label flag(s) cleared.</source>
         <translation>已接受比对结果：保留 %d 个漏标，清除 %d 个误标标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="89" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="183" />
         <source>Clear all suspect marks on this image?
 
-• Delete pred-side marks (漏标/误报): %d
-• Clear GT-side flags (误标/漏报): %d</source>
-        <translation>清除这张图上的全部可疑标记？
+• Delete pred-side marks (missed / false-alarm): %d
+• Clear GT-side flags (false-label / miss): %d</source>
+        <translation>清除本图所有疑标？
 
 • 删除预测侧标记（漏标/误报）：%d
-• 清除真值侧标记（误标/漏报）：%d</translation>
+• 清除 GT 侧标记（误标/漏报）：%d</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="94" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="188" />
         <source>Cleared this image: removed %d pred-side mark(s), cleared %d GT-side flag(s).</source>
         <translation>已清除本图：删除 %d 个预测侧标记，清除 %d 个 GT 侧标记。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="98" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="192" />
         <source>No more images with false alarms in this dataset.</source>
         <translation>数据集中不再有含误报的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="99" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="193" />
         <source>Already on the first image with false alarms in this pass.</source>
         <translation>本轮已到含误报的第一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="100" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="194" />
         <source>Already on the last image with false alarms in this pass.</source>
         <translation>本轮已到含误报的最后一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="101" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="195" />
         <source>No more images with suspect missed labels in this dataset.</source>
         <translation>数据集中不再有含疑漏标的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="102" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="196" />
         <source>Already on the first image with suspect missed labels in this pass.</source>
         <translation>本轮已到含疑漏标的第一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="105" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="199" />
         <source>Already on the last image with suspect missed labels in this pass.</source>
         <translation>本轮已到含疑漏标的最后一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="108" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="202" />
         <source>No more images with misses in this dataset.</source>
         <translation>数据集中不再有含漏报的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="109" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="203" />
         <source>Already on the first image with misses in this pass.</source>
         <translation>本轮已到含漏报的第一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="110" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="204" />
         <source>Already on the last image with misses in this pass.</source>
         <translation>本轮已到含漏报的最后一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="111" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="205" />
         <source>No more images with suspect false labels in this dataset.</source>
         <translation>数据集中不再有含疑误标的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="112" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="206" />
         <source>Already on the first image with suspect false labels in this pass.</source>
         <translation>本轮已到含疑误标的第一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="115" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="209" />
         <source>Already on the last image with suspect false labels in this pass.</source>
         <translation>本轮已到含疑误标的最后一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="118" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="212" />
         <source>No more images with suspect missed/false labels in this dataset.</source>
         <translation>数据集中不再有含疑漏标/误标的图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="121" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="215" />
         <source>Already on the last image with compare issues in this pass.</source>
         <translation>本轮已到含比对问题的最后一张图片。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="122" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="216" />
         <source>This image still has unreviewed suspect missed/false labels.</source>
         <translation>本图仍有未复核的疑漏标/误标。</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="125" />
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="219" />
+        <source>Merged export mode: %1 prediction-side mark(s) need a manual dataset label (reject or change label). Accept GT-side marks only on this image?</source>
+        <translation>合并导出模式：%1 个预测侧标记需手动指定数据集标签（拒绝或更改标签）。仅接受本图 GT 侧标记？</translation>
+    </message>
+    <message>
+        <location filename="..\..\views\labeling\advanced\compare\i18n.py" line="224" />
         <source>Choose an action before switching images:
 • Keep markers — save and switch to the next image now
 • Accept results — apply to this image and stay here; switch manually after you verify</source>
-        <translation>切换图片前请选择操作：
+        <translation>切换图片前请选择：
 • 保留标记 — 保存并立即切到下一张
-• 接受结果 — 应用到当前图片并留在此处；确认后再手动切换</translation>
+• 接受结果 — 应用到本图并停留；确认后手动切换</translation>
     </message>
 </context><context>
     <name>_DatasetRenameWorker</name>

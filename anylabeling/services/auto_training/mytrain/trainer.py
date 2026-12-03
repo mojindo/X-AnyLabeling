@@ -1519,6 +1519,7 @@ class TrainingManager:
                 resolved,
                 remote_log=remote_log,
                 exec_cwd=exec_cwd,
+                remote_python=remote_python or None,
             )
             code, out, err = ssh_client.exec(start_cmd, timeout=60)
             pid_line = (out or "").strip().splitlines()

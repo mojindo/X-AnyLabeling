@@ -211,7 +211,7 @@ def list_remote_conda_envs(
 def probe_remote_python(
     client: SSHClient, remote_python: str, timeout: float = 60.0
 ) -> Tuple[bool, str, Dict[str, Any]]:
-    """Check ultralytics/torch in a remote Python (same idea as local interpreter probe)."""
+    """Check torch (required) and optional ultralytics in remote Python."""
     import tempfile
     import time
 
@@ -221,7 +221,7 @@ def probe_remote_python(
 
     code = r"""import json
 import sys
-info = {"python": "", "ultralytics": False, "torch": "", "cuda": False, "device_count": 0, "error": ""}
+info = {"python": "", "ultralytics": False, "torch": "", "numpy": "", "cuda": False, "device_count": 0, "error": ""}
 try:
     info["python"] = sys.version.split()[0]
     try:
@@ -229,9 +229,13 @@ try:
         info["ultralytics"] = True
         info["ultralytics_version"] = getattr(ultralytics, "__version__", "")
     except Exception as e:
-        info["error"] = "ultralytics: %s" % e
-        print(json.dumps(info))
-        raise SystemExit(2)
+        info["ultralytics"] = False
+        info["ultralytics_error"] = str(e)
+    try:
+        import numpy as np
+        info["numpy"] = str(np.__version__)
+    except Exception as e:
+        info["numpy_error"] = str(e)
     try:
         import torch
         info["torch"] = str(torch.__version__)
@@ -292,17 +296,22 @@ except Exception as e:
         )
         return False, str(msg)[:400], payload
 
-    if not payload.get("ultralytics"):
-        return False, payload.get("error") or "ultralytics not importable", payload
+    if not payload.get("torch"):
+        return False, payload.get("error") or "PyTorch not available", payload
 
     py_v = payload.get("python") or "?"
-    ultra_v = payload.get("ultralytics_version") or "ok"
     torch_v = payload.get("torch") or "?"
+    numpy_v = payload.get("numpy") or "?"
     cuda = payload.get("cuda")
     n = payload.get("device_count") or 0
+    ultra = payload.get("ultralytics")
+    if ultra:
+        ultra_part = f"ultralytics {payload.get('ultralytics_version') or 'ok'}"
+    else:
+        ultra_part = "ultralytics not installed"
     msg = (
-        f"Python {py_v}, ultralytics {ultra_v}, "
-        f"torch {torch_v}, cuda={cuda}, GPUs={n}"
+        f"Python {py_v}, {ultra_part}, torch {torch_v}, numpy {numpy_v}, "
+        f"cuda={cuda}, GPUs={n}"
     )
     return True, msg, payload
 

@@ -4,6 +4,7 @@ import glob
 import os
 import platform
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -33,6 +34,7 @@ from PyQt6.QtWidgets import (
     QSizePolicy,
     QRadioButton,
     QButtonGroup,
+    QInputDialog,
 )
 
 from anylabeling.config import get_config
@@ -132,9 +134,12 @@ from anylabeling.services.auto_training.mytrain.remote.remote_trainer import (
     upload_model_if_local,
     count_local_images,
 )
+from anylabeling.services.auto_training.mytrain.command_presets import (
+    DEFAULT_COMMAND_PRESETS,
+    normalize_presets,
+)
 from anylabeling.services.auto_training.mytrain.custom_training import (
     bind_command_to_python,
-    bind_remote_command_to_python,
     build_path_context,
     format_train_log_terminal,
     is_windows_local_path,
@@ -212,6 +217,7 @@ class MyTrainDialog(QDialog):
         self.dataset_root = ""
         self.remote_dataset_root = ""
         self.remote_dataset_source = "upload"  # upload | remote
+        self.remote_model_source = "upload"  # upload | remote
         self.data_yaml_path = ""
         self.ssh_client = SSHClient()
         self.subdir_checkboxes = {}
@@ -228,6 +234,8 @@ class MyTrainDialog(QDialog):
         self._interp_row_widgets = []
         self._interp_loading = False
         self.interpreter_probe_info = None
+        self._command_presets = normalize_presets(DEFAULT_COMMAND_PRESETS)
+        self.remote_probe_info = None
 
         # Background jobs (export / predict / download) — keep UI responsive
         self._bg_busy = False
@@ -564,9 +572,13 @@ class MyTrainDialog(QDialog):
 
     def free_infer_start(self):
         panel = self.free_infer_panel
+        mode = panel.current_env_mode()
+        if not self._confirm_runtime_before_action(
+            self.tr("Free Inference"), mode=mode
+        ):
+            return
         weight = panel.current_weight()
         material = panel.material_path()
-        mode = panel.current_env_mode()
         if weight is None:
             QMessageBox.warning(
                 self,
@@ -1376,6 +1388,7 @@ class MyTrainDialog(QDialog):
                 self.interpreter_probe_info = None
         self._refresh_prepare_dataset_btn()
         self._sync_remote_dataset_source_ui()
+        self._sync_pretrained_model_source_ui()
         self._refresh_exec_cwd_hint()
         if (
             self.train_mode == "remote"
@@ -2278,8 +2291,9 @@ class MyTrainDialog(QDialog):
             return
         try:
             QApplication.setOverrideCursor(Qt.CursorShape.WaitCursor)
-            ok, message, _info = probe_remote_python(self.ssh_client, py)
+            ok, message, info = probe_remote_python(self.ssh_client, py)
             if ok:
+                self.remote_probe_info = dict(info or {})
                 self.remote_conda_status_label.setText(message)
                 QMessageBox.information(
                     self, self.tr("Conda"), message
@@ -2868,6 +2882,129 @@ class MyTrainDialog(QDialog):
         self.append_training_log(message)
         if self.tensorboard_url and hasattr(self, "open_tb_button"):
             self.open_tb_button.setVisible(True)
+
+    def init_pretrained_model_panel(self, parent_layout):
+        group = QGroupBox(self.tr("Pretrained weights"))
+        layout = QVBoxLayout(group)
+
+        self.model_remote_source_row = QWidget()
+        msrc = QHBoxLayout(self.model_remote_source_row)
+        msrc.setContentsMargins(0, 0, 0, 0)
+        self.rb_model_upload = QRadioButton(
+            self.tr("Upload local .pt when training starts")
+        )
+        self.rb_model_remote = QRadioButton(
+            self.tr("Use existing .pt on remote server")
+        )
+        self.rb_model_upload.setChecked(True)
+        self._model_source_group = QButtonGroup(self)
+        self._model_source_group.addButton(self.rb_model_upload)
+        self._model_source_group.addButton(self.rb_model_remote)
+        msrc.addWidget(self.rb_model_upload)
+        msrc.addWidget(self.rb_model_remote)
+        msrc.addStretch()
+        layout.addWidget(self.model_remote_source_row)
+
+        row = QHBoxLayout()
+        self.pretrained_model_edit = CustomLineEdit()
+        self.pretrained_model_edit.setPlaceholderText(
+            self.tr("Path to a .pt weights file")
+        )
+        self.pretrained_model_edit.textChanged.connect(
+            self._sync_pretrained_model_to_config
+        )
+        self.pretrained_model_browse_btn = SecondaryButton(self.tr("Browse…"))
+        self.pretrained_model_browse_btn.clicked.connect(self.browse_pretrained_model)
+        row.addWidget(self.pretrained_model_edit, 1)
+        row.addWidget(self.pretrained_model_browse_btn)
+        layout.addLayout(row)
+        parent_layout.addWidget(group)
+        self._sync_pretrained_model_source_ui()
+
+    def _sync_pretrained_model_to_config(self, text: str = "") -> None:
+        if "model" not in self.config_widgets:
+            return
+        value = (text if text is not None else self.pretrained_model_edit.text()).strip()
+        self.config_widgets["model"].setText(value)
+
+    def _remote_model_use_existing(self) -> bool:
+        return (
+            self.train_mode == "remote"
+            and getattr(self, "remote_model_source", "upload") == "remote"
+        )
+
+    def _sync_pretrained_model_source_ui(self) -> None:
+        remote = self.train_mode == "remote"
+        if hasattr(self, "model_remote_source_row"):
+            self.model_remote_source_row.setVisible(remote)
+        if remote:
+            existing = self._remote_model_use_existing()
+            if hasattr(self, "pretrained_model_browse_btn"):
+                self.pretrained_model_browse_btn.setText(
+                    self.tr("Browse local .pt…")
+                    if not existing
+                    else self.tr("Set remote .pt path…")
+                )
+
+    def _on_pretrained_model_source_changed(self, *_args) -> None:
+        self.remote_model_source = (
+            "remote" if self.rb_model_remote.isChecked() else "upload"
+        )
+        self._sync_pretrained_model_source_ui()
+
+    def browse_pretrained_model(self) -> None:
+        if self._remote_model_use_existing():
+            if not self._ensure_selected_server_ready():
+                return
+            dlg = QDialog(self)
+            dlg.setWindowTitle(self.tr("Remote weights (.pt)"))
+            dlg.setMinimumWidth(520)
+            lay = QVBoxLayout(dlg)
+            hint = QLabel(
+                self.tr("Absolute path to an existing .pt file on the server.")
+            )
+            hint.setWordWrap(True)
+            lay.addWidget(hint)
+            path_edit = CustomLineEdit()
+            path_edit.setText(
+                (self.pretrained_model_edit.text() or "").strip()
+            )
+            lay.addWidget(path_edit)
+            btn_row = QHBoxLayout()
+            ok = PrimaryButton(self.tr("OK"))
+            cancel = SecondaryButton(self.tr("Cancel"))
+            btn_row.addStretch()
+            btn_row.addWidget(cancel)
+            btn_row.addWidget(ok)
+            lay.addLayout(btn_row)
+            ok.clicked.connect(dlg.accept)
+            cancel.clicked.connect(dlg.reject)
+            if dlg.exec() != QDialog.DialogCode.Accepted:
+                return
+            remote_pt = path_edit.text().strip().replace("\\", "/")
+            if not remote_pt:
+                return
+            if self.ssh_client.connected:
+                code, out, _ = self.ssh_client.exec(
+                    f"test -f {shlex.quote(remote_pt)} && echo ok"
+                )
+                if "ok" not in (out or ""):
+                    QMessageBox.warning(
+                        self,
+                        self.tr("Pretrained weights"),
+                        self.tr("Remote file not found:\n%s") % remote_pt,
+                    )
+                    return
+            self.pretrained_model_edit.setText(remote_pt)
+            return
+        file_path, _ = QFileDialog.getOpenFileName(
+            self,
+            self.tr("Select weights (.pt)"),
+            self.pretrained_model_edit.text().strip() or "",
+            "Model Files (*.pt);;All Files (*)",
+        )
+        if file_path:
+            self.pretrained_model_edit.setText(file_path)
 
     def init_dataset_root_panel(self, parent_layout):
         group = QGroupBox(self.tr("Detect Dataset (make_dataset layout)"))
@@ -3706,6 +3843,10 @@ class MyTrainDialog(QDialog):
 
         self.init_mode_and_remote(scroll_layout)
         self.init_task_configuration(scroll_layout)
+        self.init_pretrained_model_panel(scroll_layout)
+        self._model_source_group.buttonToggled.connect(
+            self._on_pretrained_model_source_changed
+        )
         self.init_dataset_root_panel(scroll_layout)
         self.init_dataset_summary(scroll_layout)
 
@@ -3893,7 +4034,57 @@ class MyTrainDialog(QDialog):
         return getattr(self, "training_backend", "ultralytics") == "custom"
 
     def _custom_probe_require_ultralytics(self) -> bool:
-        return not self._is_custom_training_backend()
+        return False
+
+    def _runtime_environment_summary(self, mode: Optional[str] = None) -> str:
+        mode = (mode or self.train_mode or "local").strip().lower()
+        if mode == "interpreter":
+            profile = self._selected_interp_profile()
+            py = self._selected_interpreter_python() or self.tr("(not set)")
+            name = (
+                local_interp.profile_display_name(profile)
+                if profile
+                else self.tr("(no interpreter)")
+            )
+            return self.tr(
+                "Mode: local interpreter\nProfile: {name}\nPython: {py}"
+            ).format(name=name, py=py)
+        if mode == "remote":
+            profile = self._selected_profile()
+            host = (profile or {}).get("host") or "?"
+            user = (profile or {}).get("username") or "?"
+            runtime = self._remote_runtime_kind()
+            if runtime == "conda":
+                py = (self._remote_python_for_exec() or "").strip()
+                env_name = (profile or {}).get("conda_env_name") or ""
+                return self.tr(
+                    "Mode: remote\nSSH: {user}@{host}\n"
+                    'Runtime: Conda "{env}"\nPython: {py}'
+                ).format(user=user, host=host, env=env_name or "?", py=py or "?")
+            return self.tr(
+                "Mode: remote\nSSH: {user}@{host}\n"
+                "Runtime: login shell (python on remote PATH)"
+            ).format(user=user, host=host)
+        return self.tr("Mode: local\nPython: {exe}").format(exe=sys.executable)
+
+    def _confirm_runtime_before_action(
+        self, action_title: str, *, mode: Optional[str] = None
+    ) -> bool:
+        summary = self._runtime_environment_summary(mode)
+        box = QMessageBox(self)
+        box.setIcon(QMessageBox.Icon.Question)
+        box.setWindowTitle(action_title)
+        box.setText(
+            self.tr(
+                "Training and inference use the environment configured on "
+                "the Data tab.\n\n{summary}\n\nContinue?"
+            ).format(summary=summary)
+        )
+        box.setStandardButtons(
+            QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No
+        )
+        box.setDefaultButton(QMessageBox.StandardButton.Yes)
+        return box.exec() == QMessageBox.StandardButton.Yes
 
     def init_training_backend_selector(self, parent_layout):
         row_widget = QWidget()
@@ -3921,15 +4112,35 @@ class MyTrainDialog(QDialog):
 
         hint = QLabel(
             self.tr(
-                "Basic Settings supply effective paths (after upload/mapping). "
-                "Use placeholders {model}, {data}, {project}, {name}, {run_dir}, "
-                "{device} in your command. Values in the command for those fields "
-                "are ignored. Multi-line commands with a trailing backslash (\\) "
-                "are merged into one line before execution (required on Windows)."
+                "Basic Settings supply paths for placeholders only. Use "
+                "{model}, {data}, {project}, {name}, {run_dir}, {device} where "
+                "needed — nothing is appended if you omit them. Reference "
+                "commands below are for prefill; the text you save runs as-is. "
+                "Multi-line commands ending with \\ are merged before run "
+                "(recommended on Windows)."
             )
         )
         hint.setWordWrap(True)
         custom_layout.addWidget(hint)
+
+        ref_row = QHBoxLayout()
+        ref_row.addWidget(QLabel(self.tr("Reference mode:")))
+        self.custom_ref_mode_combo = CustomComboBox()
+        self.custom_ref_mode_combo.currentIndexChanged.connect(
+            self._on_custom_ref_mode_changed
+        )
+        ref_row.addWidget(self.custom_ref_mode_combo, 1)
+        ref_row.addWidget(QLabel(self.tr("Template:")))
+        self.custom_ref_template_combo = CustomComboBox()
+        ref_row.addWidget(self.custom_ref_template_combo, 1)
+        self.custom_ref_apply_btn = SecondaryButton(self.tr("Use template"))
+        self.custom_ref_apply_btn.clicked.connect(self._apply_custom_ref_template)
+        ref_row.addWidget(self.custom_ref_apply_btn)
+        self.custom_ref_save_btn = SecondaryButton(self.tr("Save as template"))
+        self.custom_ref_save_btn.clicked.connect(self._save_custom_ref_template)
+        ref_row.addWidget(self.custom_ref_save_btn)
+        custom_layout.addLayout(ref_row)
+        self._reload_custom_reference_combos()
 
         custom_layout.addWidget(QLabel(self.tr("Training command:")))
         self.custom_command_edit = QTextEdit()
@@ -3958,6 +4169,128 @@ class MyTrainDialog(QDialog):
 
         self.custom_training_panel.setVisible(False)
         parent_layout.addWidget(self.custom_training_panel)
+
+    def _reload_custom_reference_combos(self) -> None:
+        if not hasattr(self, "custom_ref_mode_combo"):
+            return
+        modes = self._command_presets.get("modes") or []
+        prev_mode = self.custom_ref_mode_combo.currentData()
+        self.custom_ref_mode_combo.blockSignals(True)
+        self.custom_ref_mode_combo.clear()
+        for m in modes:
+            if not isinstance(m, dict):
+                continue
+            mid = str(m.get("id") or "")
+            if not mid:
+                continue
+            self.custom_ref_mode_combo.addItem(str(m.get("label") or mid), mid)
+        self.custom_ref_mode_combo.blockSignals(False)
+        idx = self.custom_ref_mode_combo.findData(prev_mode)
+        if idx >= 0:
+            self.custom_ref_mode_combo.setCurrentIndex(idx)
+        self._on_custom_ref_mode_changed()
+
+    def _on_custom_ref_mode_changed(self, _index: int = 0) -> None:
+        if not hasattr(self, "custom_ref_template_combo"):
+            return
+        mode_id = self.custom_ref_mode_combo.currentData()
+        templates: list = []
+        for m in self._command_presets.get("modes") or []:
+            if isinstance(m, dict) and m.get("id") == mode_id:
+                templates = m.get("templates") or []
+                break
+        prev = self.custom_ref_template_combo.currentData()
+        self.custom_ref_template_combo.clear()
+        for t in templates:
+            if not isinstance(t, dict):
+                continue
+            name = str(t.get("name") or "").strip()
+            if not name:
+                continue
+            self.custom_ref_template_combo.addItem(name, t.get("command") or "")
+        idx = self.custom_ref_template_combo.findData(prev)
+        if idx >= 0:
+            self.custom_ref_template_combo.setCurrentIndex(idx)
+
+    def _apply_custom_ref_template(self) -> None:
+        cmd = self.custom_ref_template_combo.currentData()
+        if not (cmd or "").strip():
+            QMessageBox.information(
+                self,
+                self.tr("Reference command"),
+                self.tr("Select a template with a command first."),
+            )
+            return
+        existing = (
+            self.custom_command_edit.toPlainText().strip()
+            if hasattr(self, "custom_command_edit")
+            else ""
+        )
+        if existing:
+            box = QMessageBox.question(
+                self,
+                self.tr("Reference command"),
+                self.tr("Replace the current command with the selected template?"),
+                QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
+                QMessageBox.StandardButton.No,
+            )
+            if box != QMessageBox.StandardButton.Yes:
+                return
+        self.custom_command_edit.setPlainText(str(cmd))
+
+    def _save_custom_ref_template(self) -> None:
+        cmd = (
+            self.custom_command_edit.toPlainText().strip()
+            if hasattr(self, "custom_command_edit")
+            else ""
+        )
+        if not cmd:
+            QMessageBox.warning(
+                self,
+                self.tr("Reference command"),
+                self.tr("Enter a training command before saving a template."),
+            )
+            return
+        mode_id = self.custom_ref_mode_combo.currentData() or "custom"
+        name, ok = QInputDialog.getText(
+            self,
+            self.tr("Save template"),
+            self.tr("Template name:"),
+        )
+        if not ok:
+            return
+        name = (name or "").strip()
+        if not name:
+            return
+        modes = list(self._command_presets.get("modes") or [])
+        target = None
+        for m in modes:
+            if isinstance(m, dict) and m.get("id") == mode_id:
+                target = m
+                break
+        if target is None:
+            target = {"id": mode_id, "label": mode_id, "templates": []}
+            modes.append(target)
+        templates = list(target.get("templates") or [])
+        replaced = False
+        for t in templates:
+            if isinstance(t, dict) and t.get("name") == name:
+                t["command"] = cmd
+                replaced = True
+                break
+        if not replaced:
+            templates.append({"name": name, "command": cmd})
+        target["templates"] = templates
+        self._command_presets = normalize_presets({"modes": modes})
+        self._reload_custom_reference_combos()
+        idx = self.custom_ref_template_combo.findText(name)
+        if idx >= 0:
+            self.custom_ref_template_combo.setCurrentIndex(idx)
+        QMessageBox.information(
+            self,
+            self.tr("Reference command"),
+            self.tr("Template saved. Use Save Config to persist presets."),
+        )
 
     def _on_training_backend_changed(self, _index: int = 0) -> None:
         data = self.training_backend_combo.currentData()
@@ -4046,21 +4379,19 @@ class MyTrainDialog(QDialog):
         self.config_widgets["name"].setText("exp")
         layout.addRow("Name:", self.config_widgets["name"])
 
-        model_layout = QHBoxLayout()
         self.config_widgets["model"] = CustomLineEdit()
-        model_browse_btn = SecondaryButton(self.tr("Browse"))
-        model_browse_btn.clicked.connect(self.browse_model_file)
-        model_layout.addWidget(self.config_widgets["model"])
-        model_layout.addWidget(model_browse_btn)
-        layout.addRow("Model:", model_layout)
+        self.config_widgets["model"].setReadOnly(True)
+        self.config_widgets["model"].setToolTip(
+            self.tr("Set pretrained weights on the Data tab (dataset section).")
+        )
+        layout.addRow("Model:", self.config_widgets["model"])
 
-        data_layout = QHBoxLayout()
         self.config_widgets["data"] = CustomLineEdit()
-        data_browse_btn = SecondaryButton(self.tr("Browse"))
-        data_browse_btn.clicked.connect(self.browse_data_file)
-        data_layout.addWidget(self.config_widgets["data"])
-        data_layout.addWidget(data_browse_btn)
-        layout.addRow("Data:", data_layout)
+        self.config_widgets["data"].setReadOnly(True)
+        self.config_widgets["data"].setToolTip(
+            self.tr("Generated from the dataset on the Data tab.")
+        )
+        layout.addRow("Data:", self.config_widgets["data"])
 
         pose_config_layout = QHBoxLayout()
         self.config_widgets["pose_config"] = CustomLineEdit()
@@ -4727,6 +5058,15 @@ class MyTrainDialog(QDialog):
             self.custom_command_edit.setPlainText(custom.get("command") or "")
         if hasattr(self, "custom_exec_cwd_edit"):
             self.custom_exec_cwd_edit.setText(custom.get("exec_cwd") or "")
+        presets = config.get("command_presets")
+        if presets:
+            self._command_presets = normalize_presets(presets)
+            self._reload_custom_reference_combos()
+        if hasattr(self, "pretrained_model_edit") and "model" in self.config_widgets:
+            m = (self.config_widgets["model"].text() or "").strip()
+            self.pretrained_model_edit.blockSignals(True)
+            self.pretrained_model_edit.setText(m)
+            self.pretrained_model_edit.blockSignals(False)
 
     def import_config(self):
         file_path, _ = QFileDialog.getOpenFileName(
@@ -4876,6 +5216,7 @@ class MyTrainDialog(QDialog):
                     else ""
                 ),
             },
+            "command_presets": self._command_presets,
         }
 
         return config
@@ -5721,6 +6062,7 @@ class MyTrainDialog(QDialog):
                 and getattr(self.ssh_client, "connected", False)
                 and model_path
                 and os.path.isfile(model_path)
+                and not self._remote_model_use_existing()
             ):
                 remote_project = str(project_path or "").replace("\\", "/")
                 if remote_project:
@@ -5825,7 +6167,11 @@ class MyTrainDialog(QDialog):
         data = train_args.get("data") or ""
         project = train_args.get("project") or ""
         name = train_args.get("name") or "exp"
-        if remote and self.ssh_client.connected:
+        if (
+            remote
+            and self.ssh_client.connected
+            and not self._remote_model_use_existing()
+        ):
             remote_project = project.replace("\\", "/")
             self.ssh_client.mkdir_p(remote_project)
             model = upload_model_if_local(
@@ -5859,16 +6205,12 @@ class MyTrainDialog(QDialog):
         elif remote:
             remote_py = self._remote_python_for_exec() or ""
             if remote_py:
-                before = resolved
-                resolved = bind_remote_command_to_python(resolved, remote_py)
-                if resolved != before:
-                    self.append_training_log(
-                        self.tr(
-                            "Remote: %s is first on PATH so 'yolo' resolves "
-                            "inside this env."
-                        )
-                        % remote_py
+                self.append_training_log(
+                    self.tr(
+                        "Remote Conda Python: %s (PATH prepended when launching)"
                     )
+                    % remote_py
+                )
         exec_cwd = (custom.get("exec_cwd") or "").strip()
         if remote and is_windows_local_path(exec_cwd):
             self.append_training_log(
@@ -5888,8 +6230,8 @@ class MyTrainDialog(QDialog):
         )
         self.append_training_log(
             self.tr(
-                "Basic fields (model, data, project, name, device) in the "
-                "command are replaced by Config values."
+                "Placeholders in the command were filled from Basic Settings; "
+                "no extra CLI arguments were appended."
             )
         )
         self.append_training_log(self.tr("Resolved command: %s") % resolved)
@@ -5912,6 +6254,8 @@ class MyTrainDialog(QDialog):
         }
 
     def start_training_from_train_tab(self):
+        if not self._confirm_runtime_before_action(self.tr("Training")):
+            return
         if self.train_mode == "remote" and not self._ensure_selected_server_ready():
             return
         if (

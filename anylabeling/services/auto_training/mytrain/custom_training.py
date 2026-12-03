@@ -114,12 +114,11 @@ def enforce_basic_cli_overrides(command: str, paths: Dict[str, str]) -> str:
 
 
 def substitute_custom_command(template: str, paths: Dict[str, str]) -> str:
-    """Replace {model}, {data}, … with effective training paths."""
+    """Replace {model}, {data}, … only where the user wrote placeholders."""
     out = template or ""
     for key in CUSTOM_PLACEHOLDERS:
         out = out.replace("{" + key + "}", paths.get(key, ""))
-    out = normalize_custom_shell_command(out)
-    return enforce_basic_cli_overrides(out, paths)
+    return normalize_custom_shell_command(out)
 
 
 def is_windows_local_path(path: str) -> bool:
@@ -184,13 +183,8 @@ def bind_command_to_python(command: str, python_executable: str) -> str:
     )
 
 
-def bind_remote_command_to_python(command: str, remote_python: str) -> str:
-    """Put the remote env's ``bin`` first on PATH so ``yolo`` / ``python`` resolve.
-
-    A non-interactive ``bash -lc`` does not activate a conda env, so a command
-    typed as ``yolo detect train …`` fails with ``yolo: command not found``
-    even when the env has Ultralytics installed.
-    """
+def apply_remote_runtime_path(command: str, remote_python: Optional[str]) -> str:
+    """Prepend remote conda/venv ``bin`` to PATH for ``bash -lc`` runs."""
     cmd = (command or "").strip()
     py = (remote_python or "").strip().replace("\\", "/")
     if not cmd or not py or not py.startswith("/"):
@@ -201,6 +195,11 @@ def bind_remote_command_to_python(command: str, remote_python: str) -> str:
     return "export PATH={bin_}:$PATH && {cmd}".format(
         bin_=shlex.quote(bin_dir), cmd=cmd
     )
+
+
+def bind_remote_command_to_python(command: str, remote_python: str) -> str:
+    """Alias: use configured remote Python env on PATH before the user command."""
+    return apply_remote_runtime_path(command, remote_python)
 
 
 def interpreter_path_env(python_executable: str) -> Dict[str, str]:
@@ -362,8 +361,10 @@ def build_remote_custom_launch(
     *,
     remote_log: str,
     exec_cwd: str = "",
+    remote_python: Optional[str] = None,
 ) -> str:
     """Single remote shell line: optional cd, then user command, via nohup."""
+    command = apply_remote_runtime_path(command, remote_python)
     command = (command or "").strip()
     if not command:
         raise ValueError("Empty command")

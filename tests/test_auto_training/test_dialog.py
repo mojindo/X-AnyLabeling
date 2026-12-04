@@ -1,9 +1,12 @@
 import os
+from pathlib import Path
 from types import SimpleNamespace
+
+import pytest
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
-from PyQt6.QtCore import QEvent, QPoint, QPointF, Qt, QTranslator
+from PyQt6.QtCore import QEvent, QPoint, QPointF, Qt, QTimer, QTranslator
 from PyQt6.QtGui import QPixmap, QWheelEvent
 from PyQt6.QtWidgets import (
     QApplication,
@@ -34,6 +37,61 @@ def test_compiled_chinese_training_translations_are_available():
     assert (
         translator.translate("UltralyticsDialog", "Stop Export") == "停止导出"
     )
+
+
+def test_stop_export_resets_dialog_when_export_already_finished(monkeypatch):
+    actions = []
+    monkeypatch.setattr(
+        QMessageBox, "question", lambda *args: QMessageBox.StandardButton.Yes
+    )
+    dialog = SimpleNamespace(
+        tr=lambda text: text,
+        export_manager=SimpleNamespace(stop_export=lambda: False),
+        export_dialog=SimpleNamespace(
+            action_state="stop",
+            reset_export=lambda: actions.append("dialog")
+        ),
+        append_training_log=lambda text: actions.append(text),
+        reset_export_button=lambda: actions.append("button"),
+    )
+
+    UltralyticsDialog.stop_export(dialog)
+
+    assert actions == ["No export is in progress", "dialog", "button"]
+
+
+def test_stop_confirmation_preserves_completed_export():
+    app = QApplication.instance() or QApplication([])
+    dialog = QWidget()
+    export_dialog = ExportFormatDialog(dialog)
+    export_dialog.set_exporting()
+    dialog.export_dialog = export_dialog
+    dialog.export_manager = SimpleNamespace(stop_export=lambda: False)
+    dialog.export_button = QPushButton("Stop Export")
+    dialog.append_training_log = lambda text: None
+    dialog.reset_export_button = lambda: (
+        UltralyticsDialog.reset_export_button(dialog)
+    )
+
+    def complete_and_confirm():
+        UltralyticsDialog.on_export_event(
+            dialog,
+            "export_completed",
+            {"exported_path": "model.onnx", "format": "onnx"},
+        )
+        message = QApplication.activeModalWidget()
+        message.button(QMessageBox.StandardButton.Yes).click()
+
+    QTimer.singleShot(0, complete_and_confirm)
+    UltralyticsDialog.stop_export(dialog)
+
+    assert export_dialog.action_state == "apply"
+    assert export_dialog.ok_btn.text() == "Apply"
+    assert dialog.exported_onnx_path == "model.onnx"
+    UltralyticsDialog.on_export_event(dialog, "export_stopped", {})
+    assert export_dialog.action_state == "apply"
+    dialog.close()
+    app.processEvents()
 
 
 def test_redetect_resets_state_and_starts_new_probe():
@@ -621,6 +679,46 @@ def test_basic_settings_adds_editable_project_and_environment():
     assert not dialog.config_widgets["project"].isReadOnly()
     assert dialog.config_widgets["env"].text() == "/training/python"
     host.close()
+
+
+@pytest.mark.parametrize(
+    ("initial", "expected"),
+    [
+        ("custom", "custom"),
+        ("detect", "segment"),
+        ("DETECT", "segment" if os.name == "nt" else "DETECT"),
+        (os.path.join("detect", "."), "segment"),
+        ("", "segment"),
+        (" ", "segment"),
+    ],
+)
+def test_next_preserves_custom_training_project(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    initial: str,
+    expected: str,
+) -> None:
+    """Keep a custom project when Next opens the training settings."""
+    paths = [os.path.join(str(tmp_path), initial) if initial.strip() else initial]
+    project = SimpleNamespace(text=lambda: paths[-1], setText=paths.append)
+    monkeypatch.setattr(
+        "anylabeling.views.training.ultralytics_dialog.get_default_project_dir",
+        lambda: str(tmp_path),
+    )
+    tabs = []
+    dialog = SimpleNamespace(
+        selected_task_type="Segment",
+        image_list=[],
+        output_dir=None,
+        ensure_config_tab_initialized=lambda: None,
+        config_widgets={"project": project},
+        go_to_specific_tab=tabs.append,
+    )
+
+    UltralyticsDialog.proceed_to_config(dialog)
+
+    assert paths[-1] == str(tmp_path / expected)
+    assert tabs == [1]
 
 
 def test_configuring_environment_updates_training_and_export_managers():

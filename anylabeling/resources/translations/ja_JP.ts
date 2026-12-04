@@ -1310,99 +1310,99 @@ Example: person.car.bicycle</source>
 </context><context>
     <name>Canvas</name>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="292" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="295" />
         <source>Loading...</source>
         <translation>読み込み中...</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1702" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1714" />
         <source>Auto Labeling</source>
         <translation>自動ラベリング</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1705" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1717" />
         <source>Magic Wand</source>
         <translation>マジックワンド</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1706" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1718" />
         <source>Drawing</source>
         <translation>描画</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1708" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1720" />
         <source>Editing</source>
         <translation>編集中</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1710" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1722" />
         <source>Unknown</source>
         <translation>不明</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1794" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="1806" />
         <source>Click &amp; drag to erase points of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の頂点を消去</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="1999" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2011" />
         <source>Click or drag to rotate shape '%s'</source>
         <translation>クリックまたはドラッグして図形「%s」を回転</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2598" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2611" />
         <source>Click &amp; drag to adjust cuboid depth of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の直方体の奥行きを調整</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2605" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2618" />
         <source>Click &amp; drag to adjust rear edge of cuboid shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の直方体の後端を調整</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2682" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2612" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2695" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2625" />
         <source>Click &amp; drag to move point of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の頂点を移動</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2742" />
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2630" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2755" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2643" />
         <source>Click &amp; drag to move shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' を移動</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2650" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2663" />
         <source>Click &amp; drag to adjust cuboid %s face of shape '%s'</source>
         <translation>クリックしてドラッグし、図形 '%s' の直方体の %s 面を調整</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2704" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2717" />
         <source>Click to create point of shape '%s'</source>
         <translation>クリックして図形 '%s' の頂点を作成</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2734" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2747" />
         <source>Locked shape '%s'</source>
         <translation>図形「%s」はロックされています</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="2737" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="2750" />
         <source>Click &amp; drag to move shape '%s %s'</source>
         <translation>クリックしてドラッグし、図形「%s %s」を移動</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3841" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3856" />
         <source>Group %s · %d shapes</source>
         <translation>グループ %s · %d 個のオブジェクト</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3843" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3858" />
         <source>Locked %s</source>
         <translation>%s はロックされています</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\widgets\canvas.py" line="3845" />
+        <location filename="..\..\views\labeling\widgets\canvas.py" line="3860" />
         <source>Click &amp; drag to move %s</source>
         <translation>クリックしてドラッグし、%s を移動</translation>
     </message>
@@ -7267,7 +7267,7 @@ Continue?</source>
         <translation>ラベル</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\label_widget.py" line="8759" />
+        <location filename="..\..\views\labeling\label_widget.py" line="8761" />
         <location filename="..\..\views\labeling\label_widget.py" line="390" />
         <source>Description</source>
         <translation>説明</translation>
@@ -8917,7 +8917,7 @@ Enter キーを押して検索します。</translation>
         <translation>すべての図形を表示</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\label_widget.py" line="8660" />
+        <location filename="..\..\views\labeling\label_widget.py" line="8662" />
         <location filename="..\..\views\labeling\label_widget.py" line="6737" />
         <location filename="..\..\views\labeling\label_widget.py" line="5393" />
         <location filename="..\..\views\labeling\label_widget.py" line="5300" />
@@ -9150,7 +9150,7 @@ This warning will only be shown once. Do you want to continue?</source>
 この警告は一度だけ表示されます。続行しますか？</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\label_widget.py" line="8661" />
+        <location filename="..\..\views\labeling\label_widget.py" line="8663" />
         <location filename="..\..\views\labeling\label_widget.py" line="6738" />
         <location filename="..\..\views\labeling\label_widget.py" line="5394" />
         <location filename="..\..\views\labeling\label_widget.py" line="5301" />
@@ -9245,8 +9245,8 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>%s の読み取りエラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\label_widget.py" line="8751" />
-        <location filename="..\..\views\labeling\label_widget.py" line="8460" />
+        <location filename="..\..\views\labeling\label_widget.py" line="8753" />
+        <location filename="..\..\views\labeling\label_widget.py" line="8462" />
         <location filename="..\..\views\labeling\label_widget.py" line="7362" />
         <source>Image Description</source>
         <translation>画像の説明</translation>
@@ -9366,7 +9366,7 @@ This warning will only be shown once. Do you want to continue?</source>
         <translation>%s - ディレクトリを開く</translation>
     </message>
     <message>
-        <location filename="..\..\views\labeling\label_widget.py" line="8745" />
+        <location filename="..\..\views\labeling\label_widget.py" line="8747" />
         <source>Object Description</source>
         <translation>オブジェクトの説明</translation>
     </message>
@@ -10017,7 +10017,7 @@ Results have been saved to:
         <location filename="..\..\services\auto_labeling\rfdetr.py" line="39" />
         <location filename="..\..\services\auto_labeling\remote_server.py" line="30" />
         <location filename="..\..\services\auto_labeling\pulc_attribute.py" line="31" />
-        <location filename="..\..\services\auto_labeling\ppocr_v4.py" line="39" />
+        <location filename="..\..\services\auto_labeling\ppocr_v4.py" line="38" />
         <location filename="..\..\services\auto_labeling\open_vision.py" line="69" />
         <location filename="..\..\services\auto_labeling\model.py" line="108" />
         <location filename="..\..\services\auto_labeling\internimage_cls.py" line="30" />
@@ -17214,226 +17214,227 @@ Changes will not be saved until you click Save.</source>
 </context><context>
     <name>UltralyticsDialog</name>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="241" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="242" />
         <source>Data</source>
         <translation>データ</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="242" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="243" />
         <source>Config</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="243" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="244" />
         <source>Train</source>
         <translation>訓練</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="340" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="341" />
         <source>Background Task Running</source>
         <translation>バックグラウンドタスクを実行中</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="341" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="342" />
         <source>A training or export task is still running. Stop it and exit?</source>
         <translation>トレーニングまたはエクスポートタスクが実行中です。停止して終了しますか？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="436" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="437" />
         <source>Task Type:</source>
         <translation>タスクタイプ：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="475" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="476" />
         <source>Valid Images:</source>
         <translation>有効な画像：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="476" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="477" />
         <source>Required:</source>
         <translation>必要数：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="567" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="568" />
         <source>Dataset Summary:</source>
         <translation>データセット概要：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="570" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="571" />
         <source>No images loaded. Select a task and click Next to train with an existing dataset.</source>
         <translation>画像が読み込まれていません。タスクを選択して「次へ」をクリックし、既存のデータセットでトレーニングしてください。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1676" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1596" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1585" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="591" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1700" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1620" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1609" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1601" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="592" />
         <source>Validation Error</source>
         <translation>検証エラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="606" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="617" />
         <source>Load Images</source>
         <translation>画像を読み込む</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1736" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="611" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1760" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="622" />
         <source>Next</source>
         <translation>次へ</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="637" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="648" />
         <source>Select Model File</source>
         <translation>モデルファイルを選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="647" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="658" />
         <source>Select Classification Dataset Directory</source>
         <translation>分類データセットディレクトリを選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="654" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="665" />
         <source>Select Data File</source>
         <translation>データファイルを選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="666" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="677" />
         <source>Invalid Data File</source>
         <translation>無効なデータファイル</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="674" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="685" />
         <source>Select Pose Config File</source>
         <translation>ポーズ設定ファイルを選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="685" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="696" />
         <source>Select Python Executable</source>
         <translation>Python 実行ファイルを選択</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="687" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="698" />
         <source>All Files (*)</source>
         <translation>すべてのファイル (*)</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="792" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="803" />
         <source>Unavailable</source>
         <translation>利用不可</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="794" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="805" />
         <source>Detecting...</source>
         <translation>検出中...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="835" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="846" />
         <source>Basic Settings</source>
         <translation>基本設定</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="945" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="956" />
         <source>Train Settings</source>
         <translation>訓練設定</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="949" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="960" />
         <source>Basic</source>
         <translation>基本</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="985" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="996" />
         <source>Class indices (e.g., 0,1,2) or leave empty for all</source>
         <translation>クラスインデックス（例：0,1,2）またはすべての場合は空白</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1008" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1019" />
         <source>Advanced Settings</source>
         <translation>詳細設定</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1723" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1422" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1747" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1433" />
         <source>Import Config</source>
         <translation>設定をインポート</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1547" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1432" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1558" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1443" />
         <source>Success</source>
         <translation>成功</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1433" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1444" />
         <source>Config imported successfully</source>
         <translation>設定が正常にインポートされました</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2477" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1694" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1684" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1550" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1437" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2505" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1718" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1708" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1561" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1448" />
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1437" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1448" />
         <source>Failed to import config</source>
         <translation>設定のインポートに失敗しました</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1545" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1556" />
         <source>Configuration saved successfully to %s</source>
         <translation>設定が %s に正常に保存されました</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1562" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1581" />
         <source>Training in Progress</source>
         <translation>訓練進行中</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1563" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1582" />
         <source>Training is currently in progress. Please stop the training first if you need to reconfigure.</source>
         <translation>訓練が進行中です。再設定する場合は最初に訓練を停止してください。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2324" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1572" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2349" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1591" />
         <source>Training environment detection is still in progress</source>
         <translation>トレーニング環境を検出中です</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2327" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1575" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2352" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1594" />
         <source>Environment Error</source>
         <translation>環境エラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1590" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1614" />
         <source>When no images are loaded, the data file must reference existing train and val directories.</source>
         <translation>画像が読み込まれていない場合、データファイルは既存の train および val ディレクトリを参照する必要があります。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1603" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1627" />
         <source>Training data directory is not writable: {path}
 {error}</source>
         <translation>トレーニングデータディレクトリに書き込めません: {path}
 {error}</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1607" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1631" />
         <source>Training Directory Error</source>
         <translation>トレーニングディレクトリエラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1623" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1647" />
         <source>Existing Model Detected</source>
         <translation>既存のモデルが検出されました</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1624" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1648" />
         <source>A trained model already exists at this location.
 
 Do you want to:
@@ -17446,250 +17447,250 @@ No - Continue to retrain (will overwrite)</source>
 いいえ - 再トレーニングを続行（元のモデルを上書きします）</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1654" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1678" />
         <source>Directory Exists</source>
         <translation>ディレクトリが既に存在します</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1655" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1679" />
         <source>Project directory already exists! Do you want to overwrite it?
 If not, please manually modify the `Name` field value.</source>
         <translation>プロジェクトディレクトリが既に存在します！上書きしますか？
 上書きしたくない場合は、「Name」フィールドの値を手動で変更してください。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1685" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1709" />
         <source>Please select a task type first</source>
         <translation>最初にタスクタイプを選択してください</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1695" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1719" />
         <source>Please select a valid pose configuration file for pose detection tasks</source>
         <translation>ポーズ検出タスクに有効なポーズ設定ファイルを選択してください</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1704" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1728" />
         <source>Reset Training</source>
         <translation>訓練をリセット</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1705" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1729" />
         <source>Training traces detected. Do you want to reset the training tab?</source>
         <translation>訓練の記録が検出されました。訓練タブをリセットしますか？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1727" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1751" />
         <source>Save Config</source>
         <translation>設定を保存</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2377" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1732" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2402" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1756" />
         <source>Previous</source>
         <translation>前へ</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2613" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2645" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1925" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1912" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1907" />
         <location filename="..\..\views\training\ultralytics_dialog.py" line="1901" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1888" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1883" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1877" />
         <source>No image</source>
         <translation>画像なし</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1968" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="1992" />
         <source>Training is about to start...</source>
         <translation>訓練が開始されます...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="1981" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2005" />
         <source>Training completed successfully!</source>
         <translation>訓練が正常に完了しました！</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2003" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2027" />
         <source>Training stopped by user</source>
         <translation>訓練がユーザーによって停止されました</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2019" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2043" />
         <source>Training Status</source>
         <translation>訓練状態</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2022" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2046" />
         <source>Ready to train</source>
         <translation>訓練の準備ができています</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2027" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2051" />
         <source>Progress:</source>
         <translation>進行状況：</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2041" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2065" />
         <source>Clear Logs</source>
         <translation>ログをクリア</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2042" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2066" />
         <source>Are you sure you want to clear all training logs?</source>
         <translation>すべての訓練ログをクリアしてもよろしいですか？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2062" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2086" />
         <source>Training Logs</source>
         <translation>訓練ログ</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2084" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2108" />
         <source>Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2092" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2116" />
         <source>Clear</source>
         <translation>クリア</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2105" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2129" />
         <source>Training Images</source>
         <translation>訓練画像</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2216" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2210" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2240" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2234" />
         <source>Info</source>
         <translation>情報</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2217" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2241" />
         <source>No training directory available</source>
         <translation>利用可能な訓練ディレクトリがありません</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2588" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2223" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2616" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2247" />
         <source>Confirm Stop</source>
         <translation>停止を確認</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2224" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2248" />
         <source>Are you sure you want to stop the training?</source>
         <translation>訓練を停止してもよろしいですか？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2232" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2256" />
         <source>Stopping training...</source>
         <translation>訓練を停止中...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2234" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2258" />
         <source>Cancel to stop training</source>
         <translation>キャンセルして訓練を停止</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2340" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2365" />
         <source>Using workspace snapshot: {count} images</source>
         <translation>ワークスペースのスナップショットを使用中: {count} 枚の画像</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2345" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2370" />
         <source>Changes made during training will be used in the next run.</source>
         <translation>トレーニング中の変更は次回の実行で使用されます。</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2349" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2374" />
         <source>Preparing training...</source>
         <translation>訓練を準備中...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2362" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2356" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2387" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2381" />
         <source>Training Error</source>
         <translation>訓練エラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2367" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2392" />
         <source>Open Directory</source>
         <translation>ディレクトリを開く</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2372" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2397" />
         <source>Stop Training</source>
         <translation>訓練を停止</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2384" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2409" />
         <source>Start Training</source>
         <translation>訓練を開始</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2582" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2391" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2610" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2416" />
         <source>Export</source>
         <translation>エクスポート</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2422" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2447" />
         <source>Export started...</source>
         <translation>エクスポートを開始しました...</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2427" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2452" />
         <source>Stop Export</source>
         <translation>エクスポートを停止</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2446" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2471" />
         <source>Export Successful</source>
         <translation>エクスポート成功</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2529" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2457" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2557" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2482" />
         <source>Export Error</source>
         <translation>エクスポートエラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2463" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2488" />
         <source>Export stopped by user</source>
         <translation>ユーザーがエクスポートを停止しました</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2478" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2506" />
         <source>No training project available for export</source>
         <translation>エクスポートに利用可能な訓練プロジェクトがありません</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2488" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2516" />
         <source>Model Not Found</source>
         <translation>モデルが見つかりません</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2489" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2517" />
         <source>Model weights not found at: %s</source>
         <translation>モデルの重みが見つかりません: %s</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2563" />
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2546" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2591" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2574" />
         <source>Apply Error</source>
         <translation>適用エラー</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2564" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2592" />
         <source>Failed to load the exported model</source>
         <translation>エクスポートしたモデルを読み込めませんでした</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2589" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2617" />
         <source>Are you sure you want to stop the export?</source>
         <translation>エクスポートを停止してもよろしいですか？</translation>
     </message>
     <message>
-        <location filename="..\..\views\training\ultralytics_dialog.py" line="2596" />
+        <location filename="..\..\views\training\ultralytics_dialog.py" line="2624" />
         <source>No export is in progress</source>
         <translation>進行中のエクスポートはありません</translation>
     </message>

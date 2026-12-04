@@ -1,15 +1,42 @@
 # X-AnyLabeling Changelog
 
-## Fork notes (mojindo / `dev`, Nov 2026)
+## Fork notes (mojindo / `dev`, Dec 2026)
 
-Local major features layered on upstream `v4.3.2` (kept separately so upstream syncs retain both histories):
+Local major features on upstream `v4.3.4` (kept separately so upstream syncs retain both histories):
 
 ### 🚀 New Features
 
-- Advanced menu (no license): dataset statistics/split/rename, batch annotation check, annotation compare & model-eval review, sticker paste (HBB/OBB/polygon), annotation filter, jump-by-label.
+- Advanced menu (no license): dataset statistics/split/rename, batch annotation check, annotation compare & model-eval review (merged YOLO mapping, image range, prediction edge filter), sticker paste (HBB/OBB/polygon), annotation filter, jump-by-label.
 - Labels panel management: delete/merge/rename; reset and preload labels from the opened dataset.
 - Continuous drawing unified across create tools; keep current create mode after finishing a shape by default.
-- MyTrain fork: wizard training through the YOLO CLI, remote SSH training with Conda runtime, uploaded dataset/model caching, and persisted server settings.
+- MyTrain fork: wizard training through the YOLO CLI, remote SSH training with Conda runtime, uploaded dataset/model caching, persisted server settings, and custom-command training without forced CLI overrides.
+
+### 🛠️ Improvements (fork)
+
+- Stratified dataset split with rare-class quotas and train coverage hints.
+- Compare / model-eval review i18n and unified yellow/red review styling.
+
+## `v4.3.4` (Nov 27, 2026)
+
+X-AnyLabeling 4.3.4 adds optional boundary reset for rotation boxes and improves OCR geometry, training dataset validation, and model export reliability.
+
+### 🚀 New Features
+
+- Optionally reset out-of-bounds rotation boxes after editing and auto-labeling. (#1502)
+
+### 🐛 Bug Fixes
+
+- Preserve tilted PPOCR detection boxes. (#1508)
+- Restore Ultralytics ONNX export and support the legacy end-to-end API.
+- Preserve custom training project directories and normalize default project paths. (#1507)
+- Accept list and text-file dataset splits, and report invalid custom datasets instead of falling back to annotation snapshots. (#1510)
+- Recover model export state after errors and completion races. (#1505)
+
+### 🌟 Contributors
+
+A total of 3 developers contributed to this release.
+
+Thank @CVHub520, @gezerui888 and @SajjadPSavoji
 
 ## `v4.3.3` (Nov 15, 2026)
 

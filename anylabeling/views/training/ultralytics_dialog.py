@@ -36,6 +36,7 @@ from anylabeling.views.labeling.utils.theme import get_theme
 from anylabeling.views.training.widgets.ultralytics_widgets import *
 from anylabeling.services.auto_training.ultralytics._io import *
 from anylabeling.services.auto_training.ultralytics.config import *
+from anylabeling.services.auto_training.ultralytics.config import TASK_TYPES
 from anylabeling.services.auto_training.ultralytics.exporter import (
     ExportEventRedirector,
     ExportLogRedirector,
@@ -49,10 +50,10 @@ from anylabeling.services.auto_training.ultralytics.environment import (
     resolve_training_data_directory,
     resolve_training_python,
 )
+from anylabeling.services.auto_training.ultralytics._io import load_yaml_config
 from anylabeling.services.auto_training.ultralytics.general import (
     create_yolo_dataset,
     format_classes_display,
-    is_prepared_dataset,
     parse_string_to_digit_list,
     resolve_prepared_dataset,
 )
@@ -593,10 +594,20 @@ class UltralyticsDialog(QDialog):
             return
 
         self.ensure_config_tab_initialized()
-        project = os.path.join(
-            get_default_project_dir(), self.selected_task_type.lower()
-        )
-        self.config_widgets["project"].setText(project)
+        project = self.config_widgets["project"]
+        current = project.text().strip()
+        default_dir = get_default_project_dir()
+        normalized_current = os.path.normcase(os.path.normpath(current))
+        if not current or any(
+            normalized_current
+            == os.path.normcase(
+                os.path.normpath(os.path.join(default_dir, task.lower()))
+            )
+            for task in TASK_TYPES
+        ):
+            project.setText(
+                os.path.join(default_dir, self.selected_task_type.lower())
+            )
 
         self.go_to_specific_tab(1)
 
@@ -1551,9 +1562,17 @@ class UltralyticsDialog(QDialog):
             )
 
     def _uses_existing_dataset(self, data_path):
-        return (
-            self.selected_task_type == "Classify" and os.path.isdir(data_path)
-        ) or is_prepared_dataset(data_path)
+        if self.selected_task_type == "Classify" and os.path.isdir(data_path):
+            return True
+        resolved_path, error = resolve_prepared_dataset(data_path)
+        if resolved_path:
+            return True
+        data = load_yaml_config(data_path)
+        if not isinstance(data, dict) or any(
+            key in data for key in ("path", "train", "val", "test")
+        ):
+            raise ValueError(error)
+        return False
 
     def start_training(self):
         if self.training_status == "training":
@@ -1576,7 +1595,12 @@ class UltralyticsDialog(QDialog):
             return
 
         data_path = config["basic"].get("data", "").strip()
-        existing_dataset = self._uses_existing_dataset(data_path)
+        try:
+            existing_dataset = self._uses_existing_dataset(data_path)
+        except ValueError as error:
+            QMessageBox.warning(self, self.tr("Validation Error"), str(error))
+            self.append_training_log(f"Validation Error: {error}")
+            return
         if not (
             self.selected_task_type == "Classify" and os.path.isdir(data_path)
         ):
@@ -2255,9 +2279,10 @@ class UltralyticsDialog(QDialog):
                 else:
                     data_path = os.path.join(temp_dir, "data.yaml")
             elif self.selected_task_type != "Classify":
-                resolved_data_path, _ = resolve_prepared_dataset(data_path)
-                if resolved_data_path:
-                    data_path = resolved_data_path
+                resolved_data_path, error = resolve_prepared_dataset(data_path)
+                if not resolved_data_path:
+                    raise ValueError(error)
+                data_path = resolved_data_path
 
             device_value = config["basic"]["device"]
             if device_value == "cuda" and hasattr(self, "device_checkboxes"):
@@ -2462,7 +2487,10 @@ class UltralyticsDialog(QDialog):
         elif event_type == "export_stopped":
             self.append_training_log(self.tr("Export stopped by user"))
             export_dialog = getattr(self, "export_dialog", None)
-            if export_dialog is not None:
+            if export_dialog is not None and export_dialog.action_state in {
+                "stop",
+                "exporting",
+            }:
                 export_dialog.reset_export()
             self.reset_export_button()
         elif event_type == "export_log":
@@ -2594,6 +2622,10 @@ class UltralyticsDialog(QDialog):
             return
         if not self.export_manager.stop_export():
             self.append_training_log(self.tr("No export is in progress"))
+            if self.export_dialog is not None and (
+                self.export_dialog.action_state in {"stop", "exporting"}
+            ):
+                self.export_dialog.reset_export()
             self.reset_export_button()
 
     def reset_train_tab(self):

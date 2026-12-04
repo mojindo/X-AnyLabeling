@@ -11,7 +11,10 @@ from PyQt6.QtCore import Qt
 
 from anylabeling.views.labeling import utils
 from anylabeling.views.labeling.advanced.ops.dataset_split_engine import (
+    SplitSetStats,
+    classes_missing_from_train,
     compute_split_stats,
+    load_all_image_labels,
     move_test_set_to_directory,
     paths_for_all_list,
     run_split,
@@ -49,56 +52,128 @@ def _label_output_dir(parent) -> Optional[str]:
     return None
 
 
-class _ClassStatsTable(QtWidgets.QTableWidget):
+class _SplitCompareTable(QtWidgets.QTableWidget):
+    """One table: each class row shows train / val / test image and box counts."""
+
     def __init__(
         self,
-        tr_func,
         parent: Optional[QtWidgets.QWidget] = None,
     ) -> None:
         super().__init__(parent)
-        self._tr = tr_func
-        self.setColumnCount(3)
+        self.setColumnCount(7)
         self.setHorizontalHeaderLabels(
             [
-                self._tr("Class"),
-                self._tr("Images"),
-                self._tr("Boxes"),
+                self.tr("Class"),
+                self.tr("Train images"),
+                self.tr("Val images"),
+                self.tr("Test images"),
+                self.tr("Train boxes"),
+                self.tr("Val boxes"),
+                self.tr("Test boxes"),
             ]
         )
-        self.horizontalHeader().setStretchLastSection(True)
-        self.horizontalHeader().setSectionResizeMode(
-            0, QtWidgets.QHeaderView.ResizeMode.Stretch
-        )
+        header = self.horizontalHeader()
+        header.setStretchLastSection(False)
+        header.setSectionResizeMode(0, QtWidgets.QHeaderView.ResizeMode.Stretch)
+        for col in range(1, 7):
+            header.setSectionResizeMode(
+                col, QtWidgets.QHeaderView.ResizeMode.ResizeToContents
+            )
         self.verticalHeader().setVisible(False)
         self.setEditTriggers(QtWidgets.QAbstractItemView.EditTrigger.NoEditTriggers)
         self.setSelectionMode(QtWidgets.QAbstractItemView.SelectionMode.NoSelection)
         self.setAlternatingRowColors(True)
 
-    def fill(self, *, image_count: int, unlabeled: int, rows: List[Tuple[str, int, int]]) -> None:
-        self.setRowCount(len(rows) + (1 if unlabeled > 0 else 0) + 1)
+    def fill(
+        self,
+        train: SplitSetStats,
+        val: SplitSetStats,
+        test: SplitSetStats,
+    ) -> None:
+        names = sorted(
+            {
+                name
+                for stats in (train, val, test)
+                for name, _, _ in stats.sorted_rows()
+            }
+        )
+        show_unlabeled = any(
+            s.unlabeled_images > 0 for s in (train, val, test)
+        )
+        self.setRowCount(1 + (1 if show_unlabeled else 0) + len(names))
+
         summary = QtWidgets.QTableWidgetItem(
-            self._tr("Total images: %d (unlabeled: %d)") % (image_count, unlabeled)
+            self.tr(
+                "Images — train {train} (unlabeled {train_u}), "
+                "val {val} (unlabeled {val_u}), "
+                "test {test} (unlabeled {test_u})"
+            ).format(
+                train=train.image_count,
+                train_u=train.unlabeled_images,
+                val=val.image_count,
+                val_u=val.unlabeled_images,
+                test=test.image_count,
+                test_u=test.unlabeled_images,
+            )
         )
         summary.setFlags(Qt.ItemFlag.ItemIsEnabled)
         self.setItem(0, 0, summary)
-        self.setSpan(0, 0, 1, 3)
+        self.setSpan(0, 0, 1, 7)
+
         row_idx = 1
-        if unlabeled > 0:
-            self._set_row(
+        if show_unlabeled:
+            self._set_counts(
                 row_idx,
-                self._tr("(no labels)"),
-                unlabeled,
+                self.tr("(no labels)"),
+                train.unlabeled_images,
+                0,
+                val.unlabeled_images,
+                0,
+                test.unlabeled_images,
                 0,
             )
             row_idx += 1
-        for name, img_n, box_n in rows:
-            self._set_row(row_idx, name, img_n, box_n)
+
+        def _pair(stats: SplitSetStats, name: str) -> Tuple[int, int]:
+            return (
+                int(stats.per_class_images.get(name, 0)),
+                int(stats.per_class_boxes.get(name, 0)),
+            )
+
+        for name in names:
+            tr_i, tr_b = _pair(train, name)
+            va_i, va_b = _pair(val, name)
+            te_i, te_b = _pair(test, name)
+            self._set_counts(row_idx, name, tr_i, tr_b, va_i, va_b, te_i, te_b)
             row_idx += 1
 
-    def _set_row(self, row: int, name: str, images: int, boxes: int) -> None:
-        self.setItem(row, 0, QtWidgets.QTableWidgetItem(name))
-        self.setItem(row, 1, QtWidgets.QTableWidgetItem(str(images)))
-        self.setItem(row, 2, QtWidgets.QTableWidgetItem(str(boxes)))
+    def _set_counts(
+        self,
+        row: int,
+        name: str,
+        train_images: int,
+        train_boxes: int,
+        val_images: int,
+        val_boxes: int,
+        test_images: int,
+        test_boxes: int,
+    ) -> None:
+        values = (
+            name,
+            train_images,
+            val_images,
+            test_images,
+            train_boxes,
+            val_boxes,
+            test_boxes,
+        )
+        for col, value in enumerate(values):
+            item = QtWidgets.QTableWidgetItem(str(value))
+            if col:
+                item.setTextAlignment(
+                    Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
+                )
+            self.setItem(row, col, item)
 
 
 class DatasetSplitDialog(QtWidgets.QDialog):
@@ -110,7 +185,7 @@ class DatasetSplitDialog(QtWidgets.QDialog):
 
         self.setWindowTitle(self.tr("Dataset Split"))
         self.setModal(True)
-        self.setMinimumSize(620, 520)
+        self.setMinimumSize(860, 560)
         self.setWindowFlags(
             self.windowFlags() & ~Qt.WindowType.WindowContextHelpButtonHint
         )
@@ -137,10 +212,27 @@ class DatasetSplitDialog(QtWidgets.QDialog):
         self.val_spin.setValue(2)
         self.test_spin.setValue(1)
 
+        self.rare_threshold_spin = QtWidgets.QSpinBox()
+        self.rare_threshold_spin.setRange(1, 1_000_000)
+        self.rare_threshold_spin.setValue(10)
+        self.rare_threshold_spin.setStyleSheet(get_spinbox_style())
+        self.rare_threshold_spin.setToolTip(
+            self.tr(
+                "When stratifying: classes with image count below this value "
+                "keep at least one image in train, val, and test (when there "
+                "are enough images). Larger classes follow the train/val/test "
+                "ratio. Assignments proceed from the scarcest classes first."
+            )
+        )
+
         ratio_form = QtWidgets.QFormLayout()
         ratio_form.addRow(self.tr("Train weight:"), self.train_spin)
         ratio_form.addRow(self.tr("Val weight:"), self.val_spin)
         ratio_form.addRow(self.tr("Test weight:"), self.test_spin)
+        self._rare_thresh_label = QtWidgets.QLabel(
+            self.tr("Rare-class threshold (images):")
+        )
+        ratio_form.addRow(self._rare_thresh_label, self.rare_threshold_spin)
 
         self.stratify_cb = QtWidgets.QCheckBox(self.tr("Stratify by labels"))
         self.stratify_cb.setChecked(True)
@@ -148,6 +240,9 @@ class DatasetSplitDialog(QtWidgets.QDialog):
             self.tr(
                 "Balance classes across splits: each image is assigned once, "
                 "but every class on that image is counted when balancing. "
+                "Every class is guaranteed at least one train image. "
+                "Classes with fewer images than the rare threshold reserve most "
+                "images for train and at least one for val/test when possible. "
                 "Images without any label (no shapes/flags) are stratified "
                 "with the same train/val/test ratio in a separate pass."
             )
@@ -222,13 +317,7 @@ class DatasetSplitDialog(QtWidgets.QDialog):
             Qt.TextInteractionFlag.TextSelectableByMouse
         )
 
-        self._stats_tabs = QtWidgets.QTabWidget()
-        self._table_train = _ClassStatsTable(self.tr, self)
-        self._table_val = _ClassStatsTable(self.tr, self)
-        self._table_test = _ClassStatsTable(self.tr, self)
-        self._stats_tabs.addTab(self._table_train, self.tr("Train"))
-        self._stats_tabs.addTab(self._table_val, self.tr("Val"))
-        self._stats_tabs.addTab(self._table_test, self.tr("Test"))
+        self._compare_table = _SplitCompareTable(self)
 
         self._stats_hint = QtWidgets.QLabel(
             self.tr("Click Preview split to compute class counts per list (labels from JSON).")
@@ -264,7 +353,7 @@ class DatasetSplitDialog(QtWidgets.QDialog):
         main.addWidget(self.preview_label)
         main.addWidget(QtWidgets.QLabel(self.tr("Class distribution:")))
         main.addWidget(self._stats_hint)
-        main.addWidget(self._stats_tabs, 1)
+        main.addWidget(self._compare_table, 1)
         main.addLayout(btn_row)
 
         init_dir = _default_image_folder(parent) if parent else ""
@@ -277,6 +366,7 @@ class DatasetSplitDialog(QtWidgets.QDialog):
         self.val_spin.valueChanged.connect(lambda _: self._invalidate_preview())
         self.test_spin.valueChanged.connect(lambda _: self._invalidate_preview())
         self.stratify_cb.toggled.connect(lambda _: self._invalidate_preview())
+        self.rare_threshold_spin.valueChanged.connect(lambda _: self._invalidate_preview())
         self.shuffle_cb.toggled.connect(lambda _: self._invalidate_preview())
         self.seed_spin.valueChanged.connect(lambda _: self._invalidate_preview())
         self.isolate_test_cb.toggled.connect(lambda _: self._invalidate_preview())
@@ -304,6 +394,8 @@ class DatasetSplitDialog(QtWidgets.QDialog):
 
     def _on_stratify_toggled(self, on: bool) -> None:
         self.shuffle_cb.setEnabled(not on)
+        self.rare_threshold_spin.setEnabled(on)
+        self._rare_thresh_label.setEnabled(on)
         if on:
             self.shuffle_cb.setToolTip(
                 self.tr("Stratified mode uses the random seed for assignment order only.")
@@ -422,6 +514,7 @@ class DatasetSplitDialog(QtWidgets.QDialog):
             shuffle=bool(self.shuffle_cb.isChecked()),
             seed=int(self.seed_spin.value()),
             output_dir=self._label_dir,
+            rare_threshold=int(self.rare_threshold_spin.value()),
         )
         return part_train, part_val, part_test, paths
 
@@ -432,19 +525,11 @@ class DatasetSplitDialog(QtWidgets.QDialog):
         part_test: List[str],
     ) -> None:
         out = self._label_dir
-
-        def _fill(table: _ClassStatsTable, paths: List[str]) -> None:
-            st = compute_split_stats(paths, output_dir=out)
-            rows = st.sorted_rows()
-            table.fill(
-                image_count=st.image_count,
-                unlabeled=st.unlabeled_images,
-                rows=rows,
-            )
-
-        _fill(self._table_train, part_train)
-        _fill(self._table_val, part_val)
-        _fill(self._table_test, part_test)
+        self._compare_table.fill(
+            compute_split_stats(part_train, output_dir=out),
+            compute_split_stats(part_val, output_dir=out),
+            compute_split_stats(part_test, output_dir=out),
+        )
 
     def _on_preview(self) -> None:
         folder = self.folder_edit.text().strip()
@@ -477,6 +562,24 @@ class DatasetSplitDialog(QtWidgets.QDialog):
         part_train, part_val, part_test, all_paths = computed
         self._cached_parts = (part_train, part_val, part_test)
         self._update_stats_tables(part_train, part_val, part_test)
+        if self.stratify_cb.isChecked():
+            infos = load_all_image_labels(all_paths, output_dir=self._label_dir)
+            missing = classes_missing_from_train(
+                part_train, output_dir=self._label_dir, all_infos=infos
+            )
+            if missing:
+                preview_names = ", ".join(missing[:12])
+                if len(missing) > 12:
+                    preview_names += self.tr(" …")
+                self._stats_hint.setStyleSheet("color: #b45309; font-size: 11px;")
+                self._stats_hint.setText(
+                    self.tr(
+                        "Warning: {n} class(es) still absent from train "
+                        "(train cap may be too small): {names}"
+                    ).format(n=len(missing), names=preview_names)
+                )
+                return
+        self._stats_hint.setStyleSheet("color: #666; font-size: 11px;")
         all_n = len(
             paths_for_all_list(
                 all_paths,

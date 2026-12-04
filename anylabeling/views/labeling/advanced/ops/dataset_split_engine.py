@@ -157,39 +157,174 @@ def random_split_paths(
     return part_train, part_val, part_test
 
 
-def _stratified_assign_group(
-    infos: Sequence[ImageLabelInfo],
+@dataclass(frozen=True)
+class _ClassTarget:
+    train_min: int
+    val_min: int
+    test_min: int
+    is_rare: bool
+    train_target: int
+    val_target: int
+    test_target: int
+
+
+def _class_target(
+    n: int,
+    rare_threshold: int,
     *,
-    caps: Dict[str, int],
     w_train: int,
     w_val: int,
     w_test: int,
+) -> _ClassTarget:
+    """Per-class image quotas.
+
+    Rare classes (image count below the threshold) keep most images in train
+    and reserve one image for val and test when the class is large enough.
+    Other classes follow the train/val/test weights, with train at least 1.
+    """
+    if n <= 0:
+        return _ClassTarget(0, 0, 0, False, 0, 0, 0)
+    is_rare = n < rare_threshold
+    if is_rare:
+        val_min = test_min = 0
+        if n >= 3:
+            val_min = test_min = 1
+        elif n == 2:
+            val_min = 1
+        train_target = n - val_min - test_min
+        return _ClassTarget(
+            1,
+            val_min,
+            test_min,
+            True,
+            train_target,
+            val_min,
+            test_min,
+        )
+    train_target, val_target, test_target = split_sizes(n, w_train, w_val, w_test)
+    if train_target < 1:
+        if test_target >= val_target and test_target > 0:
+            test_target -= 1
+            train_target += 1
+        elif val_target > 0:
+            val_target -= 1
+            train_target += 1
+    return _ClassTarget(
+        1, 0, 0, False, train_target, val_target, test_target
+    )
+
+
+def classes_missing_from_train(
+    train_paths: Sequence[str],
+    *,
+    output_dir: Optional[str] = None,
+    all_infos: Optional[Sequence[ImageLabelInfo]] = None,
+) -> List[str]:
+    """Class names that appear in the dataset but not in any train image."""
+    if all_infos is None:
+        return []
+    all_classes: Set[str] = set()
+    train_classes: Set[str] = set()
+    for info in all_infos:
+        all_classes |= set(info.labels)
+    for p in train_paths:
+        info = load_image_label_info(p, output_dir=output_dir)
+        train_classes |= set(info.labels)
+    return sorted(all_classes - train_classes)
+
+
+def _pick_image_for_label(
+    unassigned: Sequence[ImageLabelInfo],
+    label: str,
+    class_totals: Dict[str, int],
+) -> Optional[ImageLabelInfo]:
+    candidates = [info for info in unassigned if label in info.label_set]
+    if not candidates:
+        return None
+
+    def _rank(info: ImageLabelInfo) -> Tuple[int, int, str]:
+        others = [lb for lb in info.label_set if lb != label]
+        load = sum(class_totals.get(lb, 0) for lb in others)
+        return (len(info.label_set), load, info.path)
+
+    candidates.sort(key=_rank)
+    return candidates[0]
+
+
+def _commit_image(
+    info: ImageLabelInfo,
+    split: str,
+    *,
+    assignments: Dict[str, List[str]],
+    sizes: Dict[str, int],
+    counts: Dict[str, Dict[str, int]],
+) -> None:
+    assignments[split].append(info.path)
+    sizes[split] += 1
+    for lb in info.label_set:
+        counts[lb][split] += 1
+
+
+def _satisfy_split_minimums(
+    unassigned: List[ImageLabelInfo],
+    *,
+    split: str,
+    cap: int,
+    sizes: Dict[str, int],
+    counts: Dict[str, Dict[str, int]],
+    class_totals: Dict[str, int],
+    targets: Dict[str, _ClassTarget],
+    assignments: Dict[str, List[str]],
+    rare_only: bool,
+    get_min,
+) -> None:
+    """Reserve images so each class meets per-split minimum counts (rarest first)."""
+    classes = sorted(
+        class_totals.keys(),
+        key=lambda lb: (class_totals[lb], lb),
+    )
+    progress = True
+    while progress:
+        progress = False
+        for lb in classes:
+            target = targets[lb]
+            if rare_only and not target.is_rare:
+                continue
+            need = get_min(target) - counts[lb][split]
+            if need <= 0:
+                continue
+            if sizes[split] >= cap:
+                break
+            info = _pick_image_for_label(unassigned, lb, class_totals)
+            if info is None:
+                continue
+            unassigned.remove(info)
+            _commit_image(
+                info,
+                split,
+                assignments=assignments,
+                sizes=sizes,
+                counts=counts,
+            )
+            progress = True
+
+
+def _greedy_balance_remainder(
+    unassigned: Sequence[ImageLabelInfo],
+    *,
+    caps: Dict[str, int],
+    sizes: Dict[str, int],
+    counts: Dict[str, Dict[str, int]],
+    class_totals: Dict[str, int],
+    targets: Dict[str, _ClassTarget],
+    assignments: Dict[str, List[str]],
     rng: random.Random,
-) -> Dict[str, List[str]]:
-    """Greedy class balancing within fixed per-split capacity caps."""
-    assignments: Dict[str, List[str]] = {"train": [], "val": [], "test": []}
-    if not infos:
-        return assignments
-
-    sizes = {"train": 0, "val": 0, "test": 0}
-    class_totals: Counter[str] = Counter()
-    for info in infos:
-        for lb in info.label_set:
-            class_totals[lb] += 1
-
-    total_w = w_train + w_val + w_test
-    fracs = {
-        "train": w_train / total_w,
-        "val": w_val / total_w,
-        "test": w_test / total_w,
-    }
-    counts: Dict[str, Dict[str, int]] = {
-        lb: {"train": 0, "val": 0, "test": 0} for lb in class_totals
-    }
-
-    order = list(infos)
+) -> None:
+    order = list(unassigned)
     rng.shuffle(order)
-    order.sort(key=lambda info: min(class_totals[lb] for lb in info.label_set))
+    order.sort(
+        key=lambda info: min(class_totals[lb] for lb in info.label_set)
+    )
 
     for info in order:
         labs = info.label_set
@@ -199,12 +334,24 @@ def _stratified_assign_group(
             if sizes[split] >= caps[split]:
                 continue
             score = 0.0
+            quota = {
+                "train": "train_target",
+                "val": "val_target",
+                "test": "test_target",
+            }[split]
             for lb in labs:
-                target = class_totals[lb] * fracs[split]
+                target_cfg = targets[lb]
+                target = getattr(target_cfg, quota)
                 projected = counts[lb][split] + 1
-                score += (projected - target) ** 2
-            fill = sizes[split] / max(1, caps[split])
-            score += 0.001 * fill
+                # Compare fill ratios, not raw shortages. Train's quota is the
+                # largest, so "biggest shortage" kept every image in train until
+                # the train cap was gone and val/test stayed near zero.
+                # projected/target stays aligned across splits (about 7:2:1).
+                if target <= 0:
+                    score += 10.0 + projected
+                else:
+                    score += projected / target
+            score += 0.001 * sizes[split] / max(1, caps[split])
             if best_score is None or score < best_score:
                 best_score = score
                 best_split = split
@@ -217,10 +364,100 @@ def _stratified_assign_group(
         if best_split is None:
             best_split = "train"
 
-        assignments[best_split].append(info.path)
-        sizes[best_split] += 1
-        for lb in labs:
-            counts[lb][best_split] += 1
+        _commit_image(
+            info,
+            best_split,
+            assignments=assignments,
+            sizes=sizes,
+            counts=counts,
+        )
+
+
+def _stratified_assign_group(
+    infos: Sequence[ImageLabelInfo],
+    *,
+    caps: Dict[str, int],
+    w_train: int,
+    w_val: int,
+    w_test: int,
+    rng: random.Random,
+    rare_threshold: int = 10,
+) -> Dict[str, List[str]]:
+    """Stratified split with train coverage and tail-class protection."""
+    assignments: Dict[str, List[str]] = {"train": [], "val": [], "test": []}
+    if not infos:
+        return assignments
+
+    sizes = {"train": 0, "val": 0, "test": 0}
+    class_totals: Counter[str] = Counter()
+    for info in infos:
+        for lb in info.label_set:
+            class_totals[lb] += 1
+
+    counts: Dict[str, Dict[str, int]] = {
+        lb: {"train": 0, "val": 0, "test": 0} for lb in class_totals
+    }
+    targets = {
+        lb: _class_target(
+            class_totals[lb],
+            rare_threshold,
+            w_train=w_train,
+            w_val=w_val,
+            w_test=w_test,
+        )
+        for lb in class_totals
+    }
+
+    unassigned = list(infos)
+
+    _satisfy_split_minimums(
+        unassigned,
+        split="train",
+        cap=caps["train"],
+        sizes=sizes,
+        counts=counts,
+        class_totals=dict(class_totals),
+        targets=targets,
+        assignments=assignments,
+        rare_only=False,
+        get_min=lambda t: t.train_min,
+    )
+    _satisfy_split_minimums(
+        unassigned,
+        split="val",
+        cap=caps["val"],
+        sizes=sizes,
+        counts=counts,
+        class_totals=dict(class_totals),
+        targets=targets,
+        assignments=assignments,
+        rare_only=True,
+        get_min=lambda t: t.val_min,
+    )
+    _satisfy_split_minimums(
+        unassigned,
+        split="test",
+        cap=caps["test"],
+        sizes=sizes,
+        counts=counts,
+        class_totals=dict(class_totals),
+        targets=targets,
+        assignments=assignments,
+        rare_only=True,
+        get_min=lambda t: t.test_min,
+    )
+
+    if unassigned:
+        _greedy_balance_remainder(
+            unassigned,
+            caps=caps,
+            sizes=sizes,
+            counts=counts,
+            class_totals=dict(class_totals),
+            targets=targets,
+            assignments=assignments,
+            rng=rng,
+        )
 
     return assignments
 
@@ -232,6 +469,7 @@ def stratified_split_paths(
     w_val: int,
     w_test: int,
     seed: int,
+    rare_threshold: int = 10,
 ) -> Tuple[List[str], List[str], List[str]]:
     """
     Assign each image once to train/val/test while balancing class presence
@@ -255,10 +493,22 @@ def stratified_split_paths(
     caps_u = {"train": tr_u, "val": va_u, "test": te_u}
 
     part_l = _stratified_assign_group(
-        labeled, caps=caps_l, w_train=w_train, w_val=w_val, w_test=w_test, rng=rng
+        labeled,
+        caps=caps_l,
+        w_train=w_train,
+        w_val=w_val,
+        w_test=w_test,
+        rng=rng,
+        rare_threshold=rare_threshold,
     )
     part_u = _stratified_assign_group(
-        unlabeled, caps=caps_u, w_train=w_train, w_val=w_val, w_test=w_test, rng=rng
+        unlabeled,
+        caps=caps_u,
+        w_train=w_train,
+        w_val=w_val,
+        w_test=w_test,
+        rng=rng,
+        rare_threshold=rare_threshold,
     )
 
     def _merge(split: str) -> List[str]:
@@ -279,11 +529,17 @@ def run_split(
     shuffle: bool,
     seed: int,
     output_dir: Optional[str] = None,
+    rare_threshold: int = 10,
 ) -> Tuple[List[str], List[str], List[str]]:
     if stratify:
         infos = load_all_image_labels(paths, output_dir=output_dir)
         return stratified_split_paths(
-            infos, w_train=w_train, w_val=w_val, w_test=w_test, seed=seed
+            infos,
+            w_train=w_train,
+            w_val=w_val,
+            w_test=w_test,
+            seed=seed,
+            rare_threshold=max(1, int(rare_threshold)),
         )
     return random_split_paths(
         paths,

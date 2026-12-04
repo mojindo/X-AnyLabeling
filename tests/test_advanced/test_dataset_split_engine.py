@@ -4,6 +4,7 @@ import tempfile
 
 from anylabeling.views.labeling.advanced.ops.dataset_split_engine import (
     ImageLabelInfo,
+    classes_missing_from_train,
     load_image_label_info,
     paths_for_all_list,
     run_split,
@@ -122,6 +123,87 @@ def test_run_split_stratify_is_deterministic():
             seed=99,
         )
         assert a == b
+
+
+def test_frequent_class_follows_ratio_not_test_dump():
+    """A non-rare class must not stay at one train image while test grows."""
+    with tempfile.TemporaryDirectory() as td:
+        infos = []
+        for i in range(30):
+            p = os.path.join(td, f"helmet_{i}.jpg")
+            open(p, "wb").close()
+            _write_label(p, ["helmet"])
+            infos.append(load_image_label_info(p))
+
+        tr, va, te = stratified_split_paths(
+            infos, w_train=7, w_val=2, w_test=1, seed=1, rare_threshold=10
+        )
+
+        def _n(split, cls="helmet"):
+            return sum(1 for p in split if cls in load_image_label_info(p).labels)
+
+        train_n, val_n, test_n = _n(tr), _n(va), _n(te)
+        assert train_n + val_n + test_n == 30
+        assert train_n >= val_n
+        assert train_n > test_n
+        assert train_n >= 18
+        assert val_n >= 4
+        assert test_n >= 2
+
+
+def test_frequent_class_keeps_val_share_when_mixed_with_rare():
+    """Co-occurring rare labels must not pull a frequent class entirely into train."""
+    with tempfile.TemporaryDirectory() as td:
+        infos = []
+        for i in range(40):
+            p = os.path.join(td, f"only_{i}.jpg")
+            open(p, "wb").close()
+            _write_label(p, ["excavator"])
+            infos.append(load_image_label_info(p))
+        for i in range(8):
+            p = os.path.join(td, f"mix_{i}.jpg")
+            open(p, "wb").close()
+            _write_label(p, ["excavator", f"rare_{i % 4}"])
+            infos.append(load_image_label_info(p))
+
+        tr, va, te = stratified_split_paths(
+            infos, w_train=7, w_val=2, w_test=1, seed=2, rare_threshold=10
+        )
+
+        def _n(split, cls):
+            return sum(1 for p in split if cls in load_image_label_info(p).labels)
+
+        train_n, val_n, test_n = _n(tr, "excavator"), _n(va, "excavator"), _n(te, "excavator")
+        assert train_n + val_n + test_n == 48
+        assert val_n + test_n >= 8
+        assert not classes_missing_from_train(tr, all_infos=infos)
+
+
+def test_every_class_present_in_train_with_tail_and_head():
+    """Tail class only co-occurs with a frequent head class."""
+    with tempfile.TemporaryDirectory() as td:
+        infos = []
+        for i in range(40):
+            p = os.path.join(td, f"head_{i}.jpg")
+            open(p, "wb").close()
+            _write_label(p, ["head"])
+            infos.append(load_image_label_info(p))
+        for i in range(8):
+            p = os.path.join(td, f"mix_{i}.jpg")
+            open(p, "wb").close()
+            _write_label(p, ["head", "tail"])
+            infos.append(load_image_label_info(p))
+
+        tr, va, te = stratified_split_paths(
+            infos, w_train=7, w_val=2, w_test=1, seed=3, rare_threshold=10
+        )
+        assert not classes_missing_from_train(tr, all_infos=infos)
+        tail_in_train = sum(
+            1
+            for p in tr
+            if "tail" in load_image_label_info(p).labels
+        )
+        assert tail_in_train >= 1
 
 
 def test_paths_for_all_list_excludes_test_when_isolated():

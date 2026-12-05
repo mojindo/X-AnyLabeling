@@ -25,6 +25,9 @@ from .custom_training import (
 )
 from .logging_bridge import emit_train_log
 
+# Max bytes read from the start of remote train_run.log for UI snapshot refresh.
+REMOTE_TRAIN_LOG_SNAPSHOT_CAP = 50_000_000
+
 
 class TrainingEventRedirector(QObject):
     """Thread-safe training event redirector"""
@@ -853,7 +856,7 @@ class TrainingManager:
         size = ssh_client.file_size(remote_log)
         if size <= 0:
             return
-        cap = 2_000_000
+        cap = REMOTE_TRAIN_LOG_SNAPSHOT_CAP
         data = ssh_client.read_bytes_from(
             remote_log, offset=0, max_bytes=min(size, cap)
         )
@@ -933,7 +936,7 @@ class TrainingManager:
 
                 try:
                     # Incremental byte-offset read. Previously we always read
-                    # from the start with a 2MB cap, so once train_run.log grew
+                    # from the start with a snapshot cap, so once train_run.log grew
                     # past that, UI progress (results.csv) kept updating but
                     # the log stream froze.
                     last_size = self._emit_remote_log_delta(
